@@ -13,6 +13,9 @@ Versions of SMB and CIFS span from the original 1.0 specification developed in 1
 
 Samba was originally developed by Andrew Tridgell via his analysis of the existing proprietary versions, and now sees active development by many individuals and companies around the world as one of the leading local area network file systems used in homes and businesses.
 
+The main project page is here:
+* [https://www.samba.org](https://www.samba.org)
+
 ## Supported clients
 
 Samba supports numerous clients, and RetroNAS configures Samba to dynamically support the oldest versions of the protocol right through to newer versions.  This happens automatically when the client asks to connect to the Samba server, and the protocol versions are negotiated. 
