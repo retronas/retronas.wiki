@@ -9,7 +9,7 @@ See the main project wiki here:
 
 ## Install RetroNAS Services
 
-MiSTer FPGA can mount a CIFS share to load ROM, ISO, BIN/CUE, VHD and numerous other images from a network share.
+MiSTer FPGA can mount a CIFS share (provided by [Samba](Samba)) to load ROM, ISO, BIN/CUE, VHD and numerous other images from a network share.
 
 Run RetroNAS, navigate to "Install things" -> "MiSTer FPGA CIFS config".  This will install Samba automatically as a prerequisite.
 
