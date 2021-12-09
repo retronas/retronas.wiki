@@ -31,7 +31,7 @@ For regular SMB/CIFS installation, Run the "Install things" option in RetroNAS, 
 
 To extend this for PlayStation 2, choose "Sony PS2 OpenPS2Loader SMB Config".  This will create a "ps2" share that OpenPS2Loader ("OPL2") can use directly, and below it the following shares needed for OPL2.  See the [OpenPS2Loader](OpenPS2Loader) wiki page for specifics.
 
-## Usernames and passwords:
+## Usernames and passwords
 
 The default username for all RetroNAS shares is "pi", which is the default username for RPiOS.  It is recommended to keep this as default, however if required you can change it in RetroNAS by following the menus to "Global Configuration" -> "Configure RetroNAS User".  If this is changed, you will also need to run the "Fix on-disk permissions" item, as well as re-install most of your services.
 
