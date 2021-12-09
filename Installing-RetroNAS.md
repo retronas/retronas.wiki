@@ -1,0 +1,41 @@
+# Installing RetroNAS
+
+## SECURITY WARNING
+
+RetroNAS installs and enables numerous legacy protocols, many of which are highly insecure by design.  These protocols frequently have known, unfixable exploits due to their legacy nature, and often transmit information such as your Raspberry Pi's usernames and passwords in cleartext (unencrypted).
+
+Please take every effort to keep RetroNAS behind a router/firewall, and never put it on a device with a public IP address.
+
+All RetroNAS installers run as the "root" (admin) user on your Raspberry Pi in order to make changes to your system. While we intend to make our software as bug-free as possible, this does have the potential to delete your data.  Please ensure you have everything backed up before installing any RetroNAS component.  All RetroNAS code is open source and available in GitHub should you wish to inspect it yourself.
+
+## Install Rasberry Pi OS
+
+See [Supported hardware](Supported-hardware) for a list of supported Raspberry Pi devices and operating systems. 
+
+Install Raspberry Pi OS (RPiOS) as per the official RPi Foundation guides:
+* [https://www.raspberrypi.com/documentation/computers/getting-started.html](https://www.raspberrypi.com/documentation/computers/getting-started.html)
+
+RetroNAS does not require a desktop environment to run.  You may install one if you wish, however RetroNAS provides a "TUI" menu-driven interface that works via the command line or over SSH, but requires minimal Linux admin or command line skills to operate.
+
+After installation, ensure you run `raspi-config` and do the following:
+* Set up any networking or WiFi (physical wired Ethernet is recommended)
+* Set up the RPi's hostname
+* Set up the password for both the "root" (admin) and "pi" (standard unprivileged account) users
+* Enable SSH access if you wish to admin RetroNAS from another machine (highly recommended).  This also enables SCP/SFTP (file copy over SSH) which is handy.
+
+A full guide to `raspi-config` is provided by the Raspberry Pi Foundation:
+* [https://www.raspberrypi.com/documentation/computers/configuration.html](https://www.raspberrypi.com/documentation/computers/configuration.html)
+
+## Install RetroNAS
+
+One RPiOS is installed and configured, download the RetroNAS installer.  You can either save it in a browser and copy it across via SFTP/SCP, or download it directly on the RPi with the following command:
+
+`curl -O https://raw.githubusercontent.com/danmons/retronas/main/install_retronas.sh`
+
+Once downloaded, run the script:
+
+`sudo ./install_retronas.sh`
+
+This will create the `/opt/retronas` folder, and place the latest version of RetroNAS within.  Once successful, you can run the RetroNAS main interface with the command: 
+
+`sudo /opt/retronas/retronas.sh`
