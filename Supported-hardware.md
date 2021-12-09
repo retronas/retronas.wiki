@@ -1,5 +1,7 @@
 # Supported hardware
 
+## Raspberry Pi models and RPiOS
+
 RetroNAS currently supports any Raspberry Pi that runs Raspberry Pi OS 11, based on Debian 11 "Bullseye", initially released October 2021. 
 
 You can find Raspberry Pi OS ("RPiOS") downloads on the Raspberry Pi foundation's official website:
@@ -8,7 +10,15 @@ You can find Raspberry Pi OS ("RPiOS") downloads on the Raspberry Pi foundation'
 
 Older versions (10 Buster, etc) may work for certain features, however they remain untested and unsupported. Similarly OSes such as Ubuntu may work, but also remain untested and unsupported.
 
+## Network hardware and WiFi
+
 For best network performance, a Raspberry Pi model 4 with gigabit Ethernet is recommend. Older models have limited Ethernet speeds either due to the Ethernet hardware being connected to the USB bus of the device, and also much older models only including 10/100Mbps Ethernet.
+
+Wireless/WiFi networks can work for certain features, however obviously performance will be much lower. 
+
+Please note that specific protocols/tools such EtherDFS utilise unique features such as layer 2 communication (non-IP), which almost certainly will not work on WiFi.  It is highly recommended to keep systems using this protocol on wired Ethernet, as well as on the same physical switch in order to avoid any potential issues with packets traversing different physical network switches/bridges. 
+
+## 32bit and 64bit
 
 Either 32bit or 64bit RPiOS will work fine, however RPiOS 64bit is also recommended for performance.  At time of writing this is in beta testing by the RPi Foundation, however you can find 64bit images here:
 
