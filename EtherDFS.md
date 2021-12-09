@@ -61,7 +61,7 @@ From your MS-DOS/FreeDOS machine, use the ETHERDFS.EXE client to map a drive.  F
 
 `ETHERDFS.EXE dc:a6:32:cc:2b:28 C-X`
 
-Which will map my server (on MAC address dc:a6:32:cc:2b:28) and it's exported "C" drive to a virtual "X" drive on the DOS machine.  The drive can be accessed with the standard "X:" command. 
+Which will map my server (on MAC address dc:a6:32:cc:2b:28) and it's exported "C" drive to a virtual "X" drive on the DOS machine.  The drive can be accessed with the standard DOS `X:` command, and then accessing it as a standard DOS drive. 
 
 Alternatively, ETHERDFS.EXE can simply scan the network for any listening server with the following shortcut command:
 
