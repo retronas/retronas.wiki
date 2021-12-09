@@ -1,0 +1,72 @@
+# EtherDFS
+
+## About
+
+EtherDFS is written by Brian Holdsworth.  Find the main project here:
+* [EtherDFS Client](https://github.com/BrianHoldsworth/etherdfs-client)
+* [EtherDFS Server](https://github.com/BrianHoldsworth/etherdfs-server)
+
+EtherDFS is a lightweight layer 2 file sharing and drive mapping protocol for MS-DOS. 
+
+## Supported clients
+
+EtherDFS supports the EtherDFS client for MS-DOS, and runs on MS-DOS 5.x - 7.x, as well as clones like FreeDOS 1.x.
+
+The client project page is here, and `ETHERDFS.EXE` is available in the "bin" directory:
+* [EtherDFS Client](https://github.com/BrianHoldsworth/etherdfs-client)
+
+## A note on Networking and WiFi
+
+EtherDFS is a very lightweight protocol, and exists in Layer 2 of the [OSI model](https://en.wikipedia.org/wiki/OSI_model).  This has no concept of things like TCP, UDP or even IP, and communicates directly between devices identified by MAC address.
+
+For best results, ensure your Raspberry Pi and MS-DOS/FreeDOS machine are both on physically wired Ethernet, and are connected to the same switch/hub/bridge. 
+
+WiFi connections (either Ethernet to WiFi bridges, or WiFi from your Raspberry Pi) will very likely NOT work, due to the nature of how this software is designed.
+
+## Installation 
+
+RetroNAS provides the EtherDFS Server component of EtherDFS.  To install it, simply navigate to the "Install things" menu in RetroNAS, and choose "EtherDFS".
+
+If successfully installed, EtherDFS will be running as a listening service. To check, either use [Cockpit](Cockpit) or run from the commandline:
+
+`systemctl status etherdfs`
+
+An output should appear similar to the following:
+
+```
+● etherdfs.service - EtherDFS lightweight file server for MS-DOS
+     Loaded: loaded (/lib/systemd/system/etherdfs.service; enabled; vendor preset: enabled)
+     Active: active (running) since Thu 2021-12-09 17:14:45 AEST; 1h 14min ago
+   Main PID: 31055 (ethersrv-linux)
+      Tasks: 1 (limit: 8987)
+        CPU: 37ms
+     CGroup: /system.slice/etherdfs.service
+             └─31055 /opt/retronas/bin/ethersrv-linux -f eth0 /data/retronas/dos
+
+Dec 09 17:14:45 rpi4-bullseye-64 systemd[1]: Started EtherDFS lightweight file server for MS-DOS.
+```
+
+## Usage
+
+For full client documentation, please refer to the EtherDFS Client github page:
+* [EtherDFS Client](https://github.com/BrianHoldsworth/etherdfs-client)
+
+RetroNAS exports the "dos" folder underneath the root RetroNAS directory as the virtual "C:\" drive for EtherDFS Server.
+
+The EtherDFS Client can then map this as a virtual drive letter.  You will need to to have a NIC (Network Interface Card) in your MS-DOS machine and matching packet driver (you don't need full TCP/IP or DHCP). 
+
+You may need to know your RPi's Ethernet MAC address, which can either be found in [Cockpit](Cockpit) or by running `ip a` from the command line, and looking for the "link/ether" section of your matching interface. Your MAC address will look something like this (this is mine, yours will be different) - "dc:a6:32:cc:2b:28"
+
+From your MS-DOS/FreeDOS machine, use the ETHERDFS.EXE client to map a drive.  For example, I can run:
+
+`ETHERDFS.EXE dc:a6:32:cc:2b:28 C-X`
+
+Which will map my server (on MAC address dc:a6:32:cc:2b:28) and it's exported "C" drive to a virtual "X" drive on the DOS machine.  The drive can be accessed with the standard "X:" command. 
+
+Alternatively, ETHERDFS.EXE can simply scan the network for any listening server with the following shortcut command:
+
+`ETHERDFS :: C-X`
+
+To unload the EtherDFS Client/TSR and unmount all virtual drive letters, run
+
+`ETHERDFS /u`
