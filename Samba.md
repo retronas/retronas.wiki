@@ -1,0 +1,46 @@
+# Samba
+
+## About
+
+Samba is an open source implementation of the family of protocols spanning across
+* LANMan (Local Area Network Manager)
+* NetBIOS (Network Basic Input/Output System)
+* NetBEUI (NetBIOS Extended User Interface)
+* SMB (Server Message Block)
+* CIFS (Common Internet File System)
+
+Versions of SMB and CIFS span from the original 1.0 specification developed in 1983 and available in Windows 95 and 98, right through to the current SMB 3.1.1 available in Windows 11.
+
+Samba was originally developed by Andrew Tridgell via his analysis of the existing proprietary versions, and now sees active development by many individuals and companies around the world as one of the leading local area network file systems used in homes and businesses.
+
+## Supported clients
+
+Samba supports numerous clients, and RetroNAS configures Samba to dynamically support the oldest versions of the protocol right through to newer versions.  This happens automatically when the client asks to connect to the Samba server, and the protocol versions are negotiated. 
+
+Windows 95 and newer natively support SMB via the Windows UNC notation, which can be used in Windows Explorer, in the Windows "run" dialogue box (accessed with the Windows+R key combination), or via Windows command line tools like `net use`.
+
+Apple Mac OSX from 10.1 supports SMB connections via the "Go -> Connect to server" menu, and using the "smb://ipaddress/share" or "smb://hostname/share" (if your internal DNS works properly) notation.
+
+Apple Mac OSX 10.9 differentiates between CIFS/SMBv1 and SMBv2 by using the slightly different URIs "cifs://ipaddress/share" for CIFS/SMBv1 and "smb://ipaddress/share".
+
+Sony PlayStation 2 running the OpenPS2Loader homebrew can read PS2 ISO game images over SMBv1. **DOCUMENTATION/LINKS TO BE ADDED**
+
+## Installation
+
+For regular SMB/CIFS installation, Run the "Install things" option in RetroNAS, and then "Samba" from the menu.  This will share the top level configure RetroNAS directory
+
+To extend this for PlayStation 2, choose "Sony PS2 OpenPS2Loader SMB Config".  This will create a "ps2" share that OpenPS2Loader ("OPL2") can use directly, and below it the following shares needed for OPL2.  See the [OpenPS2Loader](OpenPS2Loader) wiki page for specifics.
+
+## Usernames and passwords:
+
+The default username for all RetroNAS shares is "pi", which is the default username for RPiOS.  It is recommended to keep this as default, however if required you can change it in RetroNAS by following the menus to "Global Configuration" -> "Configure RetroNAS User".  If this is changed, you will also need to run the "Fix on-disk permissions" item, as well as re-install most of your services.
+
+It's advised to manually sync the user that all RetroNAS shares are exported as (defaulted to "pi", the default RPiOS user) so that RPiOS/Llinux and Samba match.  You can use either the `passwd` command from the RPiOS command line, or [Cockpit](Cockpit) to set the Linux password, and browse to "Global Configuration" -> "Configure RetroNAS Password" to set the SMB password.
+
+## Usage
+
+Windows 95 and newer natively support SMB via the Windows UNC notation, which can be used in Windows Explorer, in the Windows "run" dialogue box (accessed with the Windows+R key combination), or via Windows command line tools like `net use`.
+
+Apple Mac OSX from 10.1 supports SMB connections via the "Go -> Connect to server" menu, and using the "smb://ipaddress/share" or "smb://hostname/share" (if your internal DNS works properly) notation.
+
+Apple Mac OSX 10.9 differentiates between CIFS/SMBv1 and SMBv2 by using the slightly different URIs "cifs://ipaddress/share" for CIFS/SMBv1 and "smb://ipaddress/share".
