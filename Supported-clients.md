@@ -1,0 +1,44 @@
+# Supported clients
+
+This list of supported clients is incomplete. If you find other systems that work well with RetroNAS, please contact the authors.
+
+For each item in the list, a link is provided to the specific tool/service documentation
+
+* MS-DOS 5.x - 7.x, FreeDOS 1.0 - 1.3
+  * [EtherDFS](EtherDFS) - lightweight layer2 file sharing for MS-DOS
+  * [Samba](Samba) - LANman, SMB, CIFS file sharing
+  * [FTP](FTP) - File Transfer Protocol
+  * [HTTP](HTTP) - Hyper Text Transfer Protocol
+  * [WebOne](WebOne) - HTTP 1.x proxy for web browsing on old browsers
+
+* Microsoft Windows 95 - 11
+  * [Samba](Samba) - LANman, SMB, CIFS file sharing
+  * [FTP](FTP) - File Transfer Protocol
+  * [HTTP](HTTP) - Hyper Text Transfer Protocol
+  * [WebOne](WebOne) - HTTP 1.x proxy for web browsing on old browsers
+
+* Classic Mac OS 8 - 9
+  * [Netatalk](Netatalk) - AFP, AppleTalk file sharing
+  * [FTP](FTP) - File Transfer Protocol
+  * [HTTP](HTTP) - Hyper Text Transfer Protocol
+  * [WebOne](WebOne) - HTTP 1.x proxy for web browsing on old browsers
+
+* MacOSX 10.0 - 10.7, OSX 10.8 - 10.12, macOS 10.13 - 10.15, macOS 11 - 12
+  * [Netatalk](Netatalk) - AFP, AppleTalk file sharing
+  * [Samba](Samba) - LANman, SMB, CIFS file sharing
+  * [FTP](FTP) - File Transfer Protocol
+  * [HTTP](HTTP) - Hyper Text Transfer Protocol
+  * [WebOne](WebOne) - HTTP 1.x proxy for web browsing on old browsers
+
+* Sony PlayStation 2 with OpenPS2Loader
+  * [Samba](Samba) - LANman, SMB, CIFS file sharing
+
+* Sony PlayStation 3 with CFW/HEN and webMAN-MOD
+  * [ps3netsrv](ps3netsrv) - PlayStation 3 file streaming
+
+* MiSTer FPGA
+  * [Samba](Samba) - LANman, SMB, CIFS file sharing
+
+* Nintendo 2DS and 3DS, New Nintendo 2DS and 3DS, with FBI
+  * [3DS QR Codes](3DS-QR-Codes)
+
