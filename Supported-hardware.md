@@ -12,7 +12,7 @@ Older versions (10 Buster, etc) may work for certain features, however they rema
 
 ## Network hardware and WiFi
 
-For best network performance, a Raspberry Pi model 4 with gigabit Ethernet is recommend. Older models have limited Ethernet speeds either due to the Ethernet hardware being connected to the USB bus of the device, and also much older models only including 10/100Mbps Ethernet.
+For best network performance, a Raspberry Pi model 4B or 400 with gigabit Ethernet is recommend. Older models have limited Ethernet speeds either due to the Ethernet hardware being connected to the USB bus of the device, and also much older models only including 10/100Mbps Ethernet.
 
 Wireless/WiFi networks can work for certain features, however obviously performance will be much lower. 
 
@@ -30,3 +30,6 @@ Note that 64bit Raspberry Pi OS will only work on models that come with 64bit CP
 * RPi Model 4B and 400
 * RPi Zero 2W
 
+## Memory requirements
+
+RetroNAS testing has shown that even with all features enabled on top of a full graphical RPiOS install, less than 500MB of RAM is utilised. This could potentially rise as more systems connect, however there should be no issues with memory requirements for this project even on older RPi models.
