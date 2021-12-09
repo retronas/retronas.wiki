@@ -54,7 +54,9 @@ To confirm Samba is installed and running, run RetroNAS and navigate to "Check s
              └─1335 /usr/sbin/smbd --foreground --no-process-group
 ```
 
-To extend this for PlayStation 2, choose "Sony PS2 OpenPS2Loader SMB Config".  This will create a "ps2" share that OpenPS2Loader ("OPL2") can use directly, and below it the following shares needed for OPL2.  See the [OpenPS2Loader](OpenPS2Loader) wiki page for specifics.
+To extend this for PlayStation 2, choose "Sony PS2 OpenPS2Loader SMB Config".  This will create a "ps2" share that OpenPS2Loader ("OPL2") can use directly, and below it the following shares needed for OPL2.  See the [OpenPS2Loader](OpenPS2Loader) wiki page for details.
+
+To extend this for the MiSTer FPGA, choose "MiSTer FPGA CIFS config".  This will create a "mister" share that can be accessed via the MiSTer cores when loading games and software.  See the [MiSTer FPGA](MiSTer-FPGA) wiki page for more details.
 
 ## Usernames and passwords
 
