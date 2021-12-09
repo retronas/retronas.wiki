@@ -32,12 +32,14 @@ For each item in the list, a link is provided to the specific tool/service docum
 
 * Sony PlayStation 2 with OpenPS2Loader
   * [Samba](Samba) - LANman, SMB, CIFS file sharing
+  * [OpenPS2Loader](OpenPS2Loader) specific configuration
 
 * Sony PlayStation 3 with CFW/HEN and webMAN-MOD
   * [ps3netsrv](ps3netsrv) - PlayStation 3 file streaming
 
 * MiSTer FPGA
   * [Samba](Samba) - LANman, SMB, CIFS file sharing
+  * [MiSTer FPGA](MiSTer-FPGA) specific configuration
 
 * Nintendo 2DS and 3DS, New Nintendo 2DS and 3DS, with FBI
   * [3DS QR Codes](3DS-QR-Codes)
