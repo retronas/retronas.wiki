@@ -26,7 +26,9 @@ Apple Mac OSX from 10.1 supports SMB connections via the "Go -> Connect to serve
 
 Apple Mac OSX 10.9 differentiates between CIFS/SMBv1 and SMBv2 by using the slightly different URIs "cifs://ipaddress/share" for CIFS/SMBv1 and "smb://ipaddress/share".
 
-Sony PlayStation 2 running the OpenPS2Loader homebrew can read PS2 ISO game images over SMBv1. **DOCUMENTATION/LINKS TO BE ADDED**
+Sony PlayStation 2 running the [OpenPS2Loader](OpenPS2Loader) homebrew can read PS2 ISO game images over SMBv1.
+
+[MiSTer FPGA](MiSTer-FPGA) can mount CIFS shares and load ROM, ISO, BIN/CUE, VHD and many more image formats. 
 
 ## Installation
 
@@ -60,10 +62,3 @@ The default username for all RetroNAS shares is "pi", which is the default usern
 
 It's advised to manually sync the user that all RetroNAS shares are exported as (defaulted to "pi", the default RPiOS user) so that RPiOS/Llinux and Samba match.  You can use either the `passwd` command from the RPiOS command line, or [Cockpit](Cockpit) to set the Linux password, and browse to "Global Configuration" -> "Configure RetroNAS Password" to set the SMB password.
 
-## Usage
-
-Windows 95 and newer natively support SMB via the Windows UNC notation, which can be used in Windows Explorer, in the Windows "run" dialogue box (accessed with the Windows+R key combination), or via Windows command line tools like `net use`.
-
-Apple Mac OSX from 10.1 supports SMB connections via the "Go -> Connect to server" menu, and using the "smb://ipaddress/share" or "smb://hostname/share" (if your internal DNS works properly) notation.
-
-Apple Mac OSX 10.9 differentiates between CIFS/SMBv1 and SMBv2 by using the slightly different URIs "cifs://ipaddress/share" for CIFS/SMBv1 and "smb://ipaddress/share".
