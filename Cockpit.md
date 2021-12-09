@@ -11,7 +11,7 @@ See the main project page here:
 
 Open RetroNAS and navigate to "Install things" -> "Cockpit web based Linux system manager".
 
-To verify Cockpit installed and running, run `systemctl status cockpit` from the command line. You should see something like the following confirming it's running:
+To verify Cockpit installed and running, run RetroNAS and navigate to "Check services" -> "Cockpit". You should see something like the following confirming it's running:
 
 ```
 ● cockpit.service - Cockpit Web Service
