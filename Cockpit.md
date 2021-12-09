@@ -11,6 +11,22 @@ See the main project page here:
 
 Open RetroNAS and navigate to "Install things" -> "Cockpit web based Linux system manager".
 
+To verify Cockpit installed and running, run `systemctl status cockpit` from the command line. You should see something like the following confirming it's running:
+
+```
+● cockpit.service - Cockpit Web Service
+     Loaded: loaded (/lib/systemd/system/cockpit.service; static)
+     Active: active (running) since Thu 2021-12-09 21:44:26 AEST; 15min ago
+TriggeredBy: ● cockpit.socket
+       Docs: man:cockpit-ws(8)
+    Process: 99947 ExecStartPre=/usr/lib/cockpit/cockpit-certificate-ensure --for-cockpit-tls (code=exited, status=0/SUCCESS)
+   Main PID: 100004 (cockpit-tls)
+      Tasks: 2 (limit: 8987)
+        CPU: 1.743s
+     CGroup: /system.slice/cockpit.service
+             └─100004 /usr/lib/cockpit/cockpit-tls
+```
+
 Take note of your RPi/RetroNAS device's IP address, which we'll use next.
 
 Ensure you've set the "root" user's password and know what it is.  You can do this from the command line by running the command `sudo passwd root` , and entering a new password twice for verification.
