@@ -23,12 +23,17 @@ For each item in the list, a link is provided to the specific tool/service docum
   * [HTTP](HTTP) - Hyper Text Transfer Protocol
   * [WebOne](WebOne) - HTTP 1.x proxy for web browsing on old browsers
 
-* MacOSX 10.0 - 10.7, OSX 10.8 - 10.12, macOS 10.13 - 10.15, macOS 11 - 12
+* MacOSX 10.0 - 10.15
   * [Netatalk](Netatalk) - AFP, AppleTalk file sharing
   * [Samba](Samba) - LANman, SMB, CIFS file sharing
   * [FTP](FTP) - File Transfer Protocol
   * [HTTP](HTTP) - Hyper Text Transfer Protocol
   * [WebOne](WebOne) - HTTP 1.x proxy for web browsing on old browsers
+
+* macOS 11 - 12
+  * [Samba](Samba) - LANman, SMB, CIFS file sharing
+  * [FTP](FTP) - File Transfer Protocol
+  * [HTTP](HTTP) - Hyper Text Transfer Protocol
 
 * Sony PlayStation 2 with OpenPS2Loader
   * [Samba](Samba) - LANman, SMB, CIFS file sharing
