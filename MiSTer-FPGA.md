@@ -21,8 +21,8 @@ RetroNAS will configure a folder named "mister" under its top level directory, a
 
 There are numerous advantages to storing MiSTer files on a NAS, including
 * Faster storage access (USB3 connected SSD storage over Gigabit Ethernet instead of SD cards or USB2 storage on MiSTer)
-* [BtrFS_Compression](BtrFS_Compression)
-* [BtrFS_Deduplication](BtrFS_Deduplication) 
+* [BtrFS Compression](BtrFS-Compression)
+* [BtrFS Deduplication](BtrFS-Deduplication) 
 
 ## MiSTer FPGA configuration
 
