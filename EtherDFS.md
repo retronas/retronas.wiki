@@ -27,11 +27,7 @@ WiFi connections (either Ethernet to WiFi bridges, or WiFi from your Raspberry P
 
 RetroNAS provides the EtherDFS Server component of EtherDFS.  To install it, simply navigate to the "Install things" menu in RetroNAS, and choose "EtherDFS".
 
-If successfully installed, EtherDFS will be running as a listening service. To check, either use [Cockpit](Cockpit) or run from the commandline:
-
-`systemctl status etherdfs`
-
-An output should appear similar to the following:
+If successfully installed, EtherDFS will be running as a listening service. To check, run RetroNAS and navigate to "Check services" -> "EtherDFS". An output should appear similar to the following:
 
 ```
 ● etherdfs.service - EtherDFS lightweight file server for MS-DOS
