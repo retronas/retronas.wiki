@@ -9,7 +9,7 @@ Samba is an open source implementation of the family of protocols spanning acros
 * SMB (Server Message Block)
 * CIFS (Common Internet File System)
 
-Versions of SMB and CIFS span from the original 1.0 specification originally developed in 1983 and mass-market available in Windows 95 and 98, right through to the current SMB 3.1.1 available in Windows 11.
+Versions of SMB and CIFS span from the original early versions of LANMan and Windows for Workgroups developed between 1983 and 1992, and mass-market available as SMBv1 in Windows 95 and 98, right through to the current SMB 3.1.1 available in modern Windows 11.
 
 Samba was originally developed by Andrew Tridgell via his analysis of the existing proprietary versions, and now sees active development by many individuals and companies around the world as one of the leading local area network file systems used in homes and businesses.
 
