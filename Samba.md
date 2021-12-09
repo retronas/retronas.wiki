@@ -30,7 +30,27 @@ Sony PlayStation 2 running the OpenPS2Loader homebrew can read PS2 ISO game imag
 
 ## Installation
 
-For regular SMB/CIFS installation, Run the "Install things" option in RetroNAS, and then "Samba" from the menu.  This will share the top level configure RetroNAS directory
+For regular SMB/CIFS installation, Run the "Install things" option in RetroNAS, and then "Samba" from the menu.  This will share the top level configure RetroNAS directory as "retronas".
+
+To confirm Samba is installed and running, from the command line run `systemctl status smbd`.  You should see something like the following:
+
+```
+● smbd.service - Samba SMB Daemon
+     Loaded: loaded (/lib/systemd/system/smbd.service; enabled; vendor preset: enabled)
+     Active: active (running) since Wed 2021-12-08 23:06:08 AEST; 22h ago
+       Docs: man:smbd(8)
+             man:samba(7)
+             man:smb.conf(5)
+   Main PID: 1247 (smbd)
+     Status: "smbd: ready to serve connections..."
+      Tasks: 4 (limit: 8987)
+        CPU: 6.007s
+     CGroup: /system.slice/smbd.service
+             ├─1247 /usr/sbin/smbd --foreground --no-process-group
+             ├─1289 /usr/sbin/smbd --foreground --no-process-group
+             ├─1290 /usr/sbin/smbd --foreground --no-process-group
+             └─1335 /usr/sbin/smbd --foreground --no-process-group
+```
 
 To extend this for PlayStation 2, choose "Sony PS2 OpenPS2Loader SMB Config".  This will create a "ps2" share that OpenPS2Loader ("OPL2") can use directly, and below it the following shares needed for OPL2.  See the [OpenPS2Loader](OpenPS2Loader) wiki page for specifics.
 
