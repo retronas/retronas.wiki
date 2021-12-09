@@ -32,7 +32,7 @@ Sony PlayStation 2 running the OpenPS2Loader homebrew can read PS2 ISO game imag
 
 For regular SMB/CIFS installation, Run the "Install things" option in RetroNAS, and then "Samba" from the menu.  This will share the top level configure RetroNAS directory as "retronas".
 
-To confirm Samba is installed and running, from the command line run `systemctl status smbd`.  You should see something like the following:
+To confirm Samba is installed and running, run RetroNAS and navigate to "Check services" -> "Samba".  You should see an output like:
 
 ```
 ● smbd.service - Samba SMB Daemon
