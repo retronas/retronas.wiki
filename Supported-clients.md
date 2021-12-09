@@ -4,7 +4,7 @@ This list of supported clients is incomplete. If you find other systems that wor
 
 For each item in the list, a link is provided to the specific tool/service documentation
 
-* MS-DOS 5.x - 7.x, FreeDOS 1.0 - 1.3
+* MS-DOS 5.x - 7.x, FreeDOS 1.x
   * [EtherDFS](EtherDFS) - lightweight layer2 file sharing for MS-DOS
   * [Samba](Samba) - LANman, SMB, CIFS file sharing
   * [FTP](FTP) - File Transfer Protocol
