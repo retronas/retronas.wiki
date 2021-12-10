@@ -10,6 +10,8 @@ You can find Raspberry Pi OS ("RPiOS") downloads on the Raspberry Pi foundation'
 
 Older versions (10 Buster, etc) may work for certain features, however they remain untested and unsupported. Similarly OSes such as Ubuntu may work, but also remain untested and unsupported.
 
+There's a very good chance RetroNAS will run fine on a Debian 11 Bullseye running on almost any architecture, including X86_64 VMs.
+
 ## Network hardware and WiFi
 
 For best network performance, a Raspberry Pi model 4B or 400 with gigabit Ethernet is recommend. Older models have limited Ethernet speeds either due to the Ethernet hardware being connected to the USB bus of the device, and also much older models only including 10/100Mbps Ethernet.
