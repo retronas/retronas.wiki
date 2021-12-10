@@ -14,7 +14,7 @@ Older versions (10 Buster, etc) may work for certain features, however they rema
 
 For best network performance, a Raspberry Pi model 4B or 400 with gigabit Ethernet is recommend. Older models have limited Ethernet speeds either due to the Ethernet hardware being connected to the USB bus of the device, and also much older models only including 10/100Mbps Ethernet.
 
-Wireless/WiFi networks can work for certain features, however obviously performance will be much lower. 
+Wireless/WiFi networks can work for certain features (certainly anything that uses TCP/IP), however obviously performance will be much lower. For very old/slow systems, you may not notice the speed difference either way. 
 
 Please note that specific protocols/tools such EtherDFS utilise unique features such as layer 2 communication (non-IP), which almost certainly will not work on WiFi.  It is highly recommended to keep systems using this protocol on wired Ethernet, as well as on the same physical switch in order to avoid any potential issues with packets traversing different physical network switches/bridges. 
 
