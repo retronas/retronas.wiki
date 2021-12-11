@@ -32,7 +32,11 @@ One RPiOS is installed and configured, download the RetroNAS installer.  You can
 
 `curl -O https://raw.githubusercontent.com/danmons/retronas/main/install_retronas.sh`
 
-Once downloaded, run the script:
+Once downloaded, make the script executable:
+
+`chmod a+x ./install_retronas.sh`
+
+And run the script:
 
 `sudo ./install_retronas.sh`
 
