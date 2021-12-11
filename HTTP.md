@@ -17,3 +17,5 @@ Note that all information is transmitted over plain text HTTP with NO encryption
 ## Usage
 
 Open any HTTP 1.0 compatible web browser, and navigate to http://ipaddress/
+
+Note that HTTP is read only by default, and you will only be able to download files from the RetroNAS/RPi.  You can optionally install web based applications, to extend this functionality, however that is outside of the scope of RetroNAS. 
