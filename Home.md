@@ -10,4 +10,6 @@ RetroNAS can be installed on a Raspberry Pi, and through a simple user menu indi
 
 Several devices can share RetroNAS at once.  For example, if a setup consists of several old computers, consoles, RetroPie or MiSTer FPGA style emulation devices all on the same network, all of these can access the same pool of software and games via the network, instead of having to rely on "sneakernet" file transfer on floppies or USB/CF/SD media. 
 
+The Wiki is currently under development, and in a bit of a mess for now.  Efforts will be taken to turn it into some ordered thing with properly organised sections soon. For now, probably start with [Supported Hardware](Supported-Hardware) and [Installing RetroNAS](Installing-RetroNAS)
+
 RetroNAS authors are entirely grateful to the wider open source computer and console development, preservation and hacking communities, all of whom constantly give away their hard work for free so that we can keep our old hardware alive, and preserve their contents. 
