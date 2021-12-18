@@ -12,7 +12,7 @@ The WebOne developers provide their own extensive wiki and documentation on supp
 
 ## System requirements
 
-WebOne is written in Microsoft .NET ("Dot Net"), and requires the .NET Core 3.1.X SDK and runtime environment for Linux.  This is fairly heavyweight for a Raspberry Pi style device, and there have been reported problems on older Pis with 256MB of RAM.  A 512MB RAM or better model is recommended, and note that compile times might be lengthy on older/smaller single-core RPi devices. 
+WebOne is written in Microsoft .NET ("Dot Net"), and requires the .NET Core 3.1.X SDK and runtime environment for Linux (RetroNAS installs this for you).  This is fairly heavyweight for a Raspberry Pi style device, and there have been reported problems on older Pis with 256MB of RAM.  A 512MB RAM or better model is recommended, and note that compile times might be lengthy on older/smaller single-core RPi devices. 
 
 ## SECURITY WARNING
 
