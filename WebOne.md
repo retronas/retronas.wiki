@@ -1,0 +1,31 @@
+# WebOne
+
+## WebOne is a web proxy designed to allow older "Web 1.0" clients work in a "Web 2.0" world.  It's written by Alexander Tauenis, and the main project is hosted here:
+* https://github.com/atauenis/webone
+
+WebOne has an extensive list of supported legacy browsers on legacy operating systems, with setups like Netascape Navigator and early builds of Internet Explorer on Windows 95 and Windows NT 3.51.  Operating systems like classic MacOS8 and Windows 3.11 should also work with correct TCP/IP setups and compatible browser builds that support standard proxy settings.
+
+## System requirements
+
+WebOne is written in Microsoft DotNet, and requires the DotNet Core 3.1.X SDK and runtime environment for Linux.  This is fairly heavyweight for a Raspberry Pi style device, and there have been reported problems on older Pis with 256MB of RAM.  A 512MB RAM or better model is recommended, and note that compile times might be lengthy on older/smaller single-core RPi devices. 
+
+## Installation
+
+Run RetroNAS and choose Install Things -> WebOne.
+
+Take note of your RPi's IP address, as you'll need it for later.  WebOne installs and runs as a service, and listens on TCP port 8080 by default (user configurable).
+
+## Usage
+
+Install a compatible web browser in your legacy computer/device/OS/VM, and ensure it has standard proxy settings in its options.
+
+Set the proxy settings for all protocols to point to the IP address of your RPi, and port 8080 (by default).  If your proxy settings page has a "use the same setting for all protocols" option, use that option. 
+
+From here, test browsing the web!  There are good services out there for retro computing enthusiasts that can get you started:
+
+* http://frogfind.com/ - The search engine for vintage computers
+* http://www.vogons.org/ - A great community of retro PC and DOS enthusiasts
+* http://lowendmac.com/ - Documenting older and lower end Mac hardware
+* http://everymac.com/ - Every Mac.  All of them.
+* http://www.lemonamiga.com/ - Great look at Amiga computers and software
+* http://www.lemon64.com/ - Great look at C64 computers and software
