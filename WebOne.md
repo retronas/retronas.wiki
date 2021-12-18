@@ -30,7 +30,7 @@ Take note of your RPi's IP address, as you'll need it for later.  WebOne install
 
 Install a compatible web browser in your legacy computer/device/OS/VM, and ensure it has standard proxy settings in its options.
 
-Set the proxy settings for all protocols to point to the IP address of your RPi, and port 8080 (by default).  If your proxy settings page has a "use the same setting for all protocols" option, use that option. 
+Set the proxy settings for all protocols to point to the IP address of your RPi, and port `8080` (by default).  If your proxy settings page has a "use the same setting for all protocols" option, use that option. 
 
 From here, test browsing the web!  There are good services out there for retro computing enthusiasts that can get you started:
 
