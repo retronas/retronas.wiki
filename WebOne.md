@@ -26,6 +26,28 @@ Run RetroNAS and choose Install Things -> WebOne.
 
 Take note of your RPi's IP address, as you'll need it for later.  WebOne installs and runs as a service, and listens on TCP port 8080 by default (user configurable).
 
+To check that it's running, run RetroNAS and navigate to "Check Services" -> "WebOne".  You should see some output like the following:
+
+```
+● webone.service - WebOne HTTP Proxy Server
+     Loaded: loaded (/lib/systemd/system/webone.service; enabled; vendor preset: enabled)
+     Active: active (running) since Wed 2021-12-08 23:05:58 AEST; 1 weeks 2 days ago
+       Docs: https://github.com/atauenis/webone/wiki/
+   Main PID: 754 (webone)
+      Tasks: 9 (limit: 8987)
+        CPU: 2min 31.356s
+     CGroup: /system.slice/webone.service
+             └─754 /opt/retronas/bin/webone/webone --daemon
+
+Dec 08 23:05:58 rpi4-bullseye-64 systemd[1]: Started WebOne HTTP Proxy Server.
+Dec 08 23:06:05 rpi4-bullseye-64 webone[754]: WebOne HTTP Proxy Server 0.11.1.0
+Dec 08 23:06:05 rpi4-bullseye-64 webone[754]: (C) https://github.com/atauenis/webone
+Dec 08 23:06:05 rpi4-bullseye-64 webone[754]: Using configuration file webone.conf.
+Dec 08 23:06:06 rpi4-bullseye-64 webone[754]: Using event log file /var/log/webone.log.
+Dec 08 23:06:06 rpi4-bullseye-64 webone[754]: Configuration load complete.
+Dec 08 23:06:06 rpi4-bullseye-64 webone[754]: The proxy runs in daemon mode. See all messages in the log file.
+```
+
 ## Usage
 
 Install a compatible web browser in your legacy computer/device/OS/VM, and ensure it has standard proxy settings in its options.
