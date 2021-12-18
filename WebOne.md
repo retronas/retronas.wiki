@@ -7,6 +7,9 @@ WebOne is a web proxy designed to allow older "Web 1.0" clients work in a "Web 2
 
 WebOne has an extensive list of supported legacy browsers on legacy operating systems, with setups like Netascape Navigator and early builds of Internet Explorer on Windows 95 and Windows NT 3.51.  Operating systems like classic MacOS8 and Windows 3.11 should also work with correct TCP/IP setups and compatible browser builds that support standard proxy settings.
 
+The WebOne developers provide their own extensive wiki and documentation on supported systems, which you can find here:
+* https://github.com/atauenis/webone/wiki/Compatibility-list#Tested-browsers
+
 ## System requirements
 
 WebOne is written in Microsoft DotNet, and requires the DotNet Core 3.1.X SDK and runtime environment for Linux.  This is fairly heavyweight for a Raspberry Pi style device, and there have been reported problems on older Pis with 256MB of RAM.  A 512MB RAM or better model is recommended, and note that compile times might be lengthy on older/smaller single-core RPi devices. 
