@@ -25,7 +25,7 @@ A guide will be coming soon demonstrating how to use the [Cockpit](Cockpit) web 
 
 EtherDFS is a very lightweight protocol, and exists in Layer 2 of the [OSI model](https://en.wikipedia.org/wiki/OSI_model).  This has no concept of things like TCP, UDP or even IP, and communicates directly between devices identified by MAC address.
 
-For best results, ensure your Raspberry Pi and MS-DOS/FreeDOS machine are both on physically wired Ethernet, and are connected to the same switch/hub/bridge. 
+For best results, ensure your Raspberry Pi and MS-DOS/FreeDOS machine are both on physically wired Ethernet, and are connected to the same network switch / hub / bridge. 
 
 WiFi connections (either Ethernet to WiFi bridges, or WiFi from your Raspberry Pi) will very likely NOT work, due to the nature of how this software is designed.
 
