@@ -14,6 +14,8 @@ The WebOne developers provide their own extensive wiki and documentation on supp
 
 WebOne is written in Microsoft .NET ("Dot Net"), and requires the .NET Core 3.1.X SDK and runtime environment for Linux (RetroNAS installs this for you).  This is fairly heavyweight for a Raspberry Pi style device, and there have been reported problems on older Pis with 256MB of RAM.  A 512MB RAM or better model is recommended, and note that compile times might be lengthy on older/smaller single-core RPi devices. 
 
+A newer RPi3 or RPi4 will have no problems. 
+
 ## SECURITY WARNING
 
 WebOne brings compatibility to computers that existed in an era gone by when encryption was weaker or non-existent, and certain security features like ad-blocking didn't exist.  WebOne has some built in settings to block a few bad sites, however there's still a lot of awful stuff on the modern Internet that can cause an old computer harm.  Similarly, WebOne breaks encryption and security intentionally (to be more compatible with old browsers that can't do this).  So please be very careful when using it to enter usernames and passwords into sites, and don't do anything silly like access your banking and finance tools via old computers (even if you really, really hate new computers). 
