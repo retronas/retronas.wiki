@@ -14,4 +14,7 @@ The Wiki is currently under development, and in a bit of a mess for now.  Effort
 * [Supported Hardware](Supported-Hardware)
 * [Installing RetroNAS](Installing-RetroNAS)
 
+Have an old/vintage/retro computer and wondering how this project can help you? 
+* [Supported Clients](Supported-Clients)
+
 RetroNAS authors are entirely grateful to the wider open source computer and console development, preservation and hacking communities, all of whom constantly give away their hard work for free so that we can keep our old hardware alive, and preserve their contents. 
