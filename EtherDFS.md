@@ -15,6 +15,12 @@ EtherDFS supports the EtherDFS client for MS-DOS, and runs on MS-DOS 5.x - 7.x, 
 The client project page is here, and `ETHERDFS.EXE` is available in the "bin" directory:
 * [EtherDFS Client](https://github.com/BrianHoldsworth/etherdfs-client)
 
+## A note on filesystems
+
+EtherDFS is a very low level protocol, and requires a file system on the server that real DOS machines can use - one that's case insensitive and understands DOS style metadata and file attributes.  It's strongly recommended to have the filesystem under the RetroNAS share be a FAT based filesystem (Any of the FAT family including FAT12, FAT16, FAT32, which are all described in Linux as "VFAT"). Native Linux file systems like ext4 and BtrFS probably won't work. 
+
+A guide will be coming soon demonstrating how to use the [Cockpit](Cockpit) web GUI to format and install USB storage on RetroNAS. 
+
 ## A note on Networking and WiFi
 
 EtherDFS is a very lightweight protocol, and exists in Layer 2 of the [OSI model](https://en.wikipedia.org/wiki/OSI_model).  This has no concept of things like TCP, UDP or even IP, and communicates directly between devices identified by MAC address.
