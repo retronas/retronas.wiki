@@ -6,6 +6,12 @@ HTTP is the Hyper Text Transfer Protocol - the protocol commonly used to transfe
 
 Installing a HTTP server on RetroNAS allows exporting of the entire RetroNAS root directory via HTTP.  This can be browsed and downloaded by any attached system that has a web browser, whether that is graphical (e.g.: Netscape Navigator, Internet Explorer, etc) or command line (e.g.: lynx, etc). 
 
+## Caution
+
+Please note that this will replace any running HTTP server on your Pi.  If you are using your RPi for other web-based tasks (web servers and web development, Pi-Hole setups, etc) RetroNAS will probably break that functionality.  Please only install this feature on your RPi if you have no other tools that expect a traditional HTTP daemon running.
+
+With that said, once installed, the web server will serve anything out of your RetroNAS share.  So you any simple web tool that runs happily via a URL and with simple HTML or PHP code will probably work, however that isn't supported. 
+
 ## Installation
 
 Run RetroNAS and navigate to "Install things" -> "lighttpd - HTTP/Web server". 
