@@ -8,7 +8,7 @@ You can find Raspberry Pi OS ("RPiOS") downloads on the Raspberry Pi foundation'
 
 [https://www.raspberrypi.com/software/operating-systems/](https://www.raspberrypi.com/software/operating-systems/)
 
-Older versions (10 Buster, etc) may work for certain features, however they remain untested and unsupported. Similarly OSes such as Ubuntu may work, but also remain untested and unsupported.
+Older versions (10 Buster, aka "Raspberry Pi OS Legacy", etc) may work for certain features, however they remain untested and unsupported. Similarly OSes such as Ubuntu may work, but also remain untested and unsupported.
 
 There's a very good chance RetroNAS will run fine on a Debian 11 Bullseye running on almost any architecture, including X86_64 VMs.
 
