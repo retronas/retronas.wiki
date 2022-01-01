@@ -10,6 +10,10 @@ SSH (Secure SHell) has replaced Telnet in modern systems as an encrypted alterna
 
 Telnet transmits all data including usernames, passwords, individual keystrokes and terminal output in unencrypted plain text.  It is trivial for anyone on the same network to "sniff" the traffic and see the data travelling back and forth.  If you install this tool, please ensure your device does not have a public IP address, and is on a network you control and trust. 
 
+## Video guide
+
+See a video guide on installing telnet and accessing it via a Windows 95 machine here: https://www.youtube.com/watch?v=T0O-hC0jeIw
+
 ## Installation
 
 Start RetroNAS and choose "Install Things" -> "Telnet"
