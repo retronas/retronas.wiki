@@ -16,6 +16,7 @@ For each item in the list, a link is provided to the specific tool/service docum
   * [FTP](FTP) - File Transfer Protocol
   * [HTTP](HTTP) - Hyper Text Transfer Protocol
   * [WebOne](WebOne) - HTTP 1.x proxy for web browsing on old browsers
+  * [Telnet](Telnet) - Legacy remote access terminal/CLI connection
 
 * Classic Mac OS 8 - 9
   * [Netatalk2](Netatalk2) - AppleTalk file sharing
