@@ -35,3 +35,15 @@ Note that 64bit Raspberry Pi OS will only work on models that come with 64bit CP
 ## Memory requirements
 
 RetroNAS testing has shown that even with all features enabled on top of a full graphical RPiOS install, less than 500MB of RAM is utilised. This could potentially rise as more systems connect, however there should be no issues with memory requirements for this project even on older RPi models.
+
+## PC hardware and Virtual Machines
+
+RetroNAS targets Raspberry Pi OS currently based on Debian 11 "Bullseye". There's nothing specific about Raspberry Pi hardware that makes it preferable, so if you wish you can install RetroNAS on any Debian 11 "Bullseye" system, physical or virtual. 
+
+Downloads and machine architectures available here: https://www.debian.org/releases/bullseye/debian-installer/
+
+For virtualised setups, ensure you've bridged your Virtual Machine's network interface with the rest of your network (don't use "NAT" style virtual networking), and everything else should work identically.
+
+64bit is recommended, however 32bit should work equally as well. 
+
+Like the Raspberry Pi, RAM depends entirely on how many services you have enabled.  For a simple 1-service system with no desktop GUI, as low as 512MB RAM should work fine.  Add a desktop GUI and a few more services, and 1-2GB is recommended. 
