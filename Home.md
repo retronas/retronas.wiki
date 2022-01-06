@@ -6,7 +6,7 @@ Welcome to the RetroNAS Wiki.  Please select a documentation link from the sideb
 
 RetroNAS aims to provide a user-friendly way to install a wide range of tools that support Network Attached Storage ("NAS") for older / retro systems.  
 
-RetroNAS can be installed on a Raspberry Pi, and through a simple user menu individual items can be installed to provide network file sharing to a wide array of old computers and consoles, while also allowing modern computers access so that the contents of the NAS can be easily managed, or new tools and software added as required. 
+RetroNAS can be installed on a Raspberry Pi (or a small Virtual Machine), and through a simple user menu individual items can be installed to provide network file sharing to a wide array of old computers and consoles, while also allowing modern computers access so that the contents of the NAS can be easily managed, or new tools and software added as required. 
 
 Several devices can share RetroNAS at once.  For example, if a setup consists of several old computers, consoles, RetroPie or MiSTer FPGA style emulation devices all on the same network, all of these can access the same pool of software and games via the network, instead of having to rely on "sneakernet" file transfer on floppies or USB/CF/SD media. 
 
