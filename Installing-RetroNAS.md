@@ -10,7 +10,7 @@ All RetroNAS installers run as the "root" (admin) user on your Raspberry Pi in o
 
 ## Video Guide:
 
-[![Watch the video](https://img.youtube.com/vi/nsvgsNqXNnM/hqdefault.jpg)](https://youtu.be/nsvgsNqXNnM)
+[![Watch the video](https://img.youtube.com/vi/T0O-hC0jeIw/hqdefault.jpg)](https://youtu.be/T0O-hC0jeIw)
 
 ## Install Rasberry Pi OS
 
