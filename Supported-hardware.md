@@ -20,6 +20,14 @@ Wireless/WiFi networks can work for certain features (certainly anything that us
 
 Please note that specific protocols/tools such EtherDFS utilise unique features such as layer 2 communication (non-IP), which almost certainly will not work on WiFi.  It is highly recommended to keep systems using this protocol on wired Ethernet, as well as on the same physical switch in order to avoid any potential issues with packets traversing different physical network switches/bridges. 
 
+## IP Addressing, DHCP
+
+RetroNAS assumes an existing TCP/IP network exists.  There are potentially future plans to greatly extend the network offerings, however in its current form RetroNAS requires an existing network to fit in to.
+
+Any cheap home Internet router/firewall device is adequate to offer DHCP and IP addressing, as well as routed and NATed Internet access for RetroNAS and the systems that connect to it.
+
+The vast majority of RetroNAS tools use TCP or UDP over IPv4.  IPv6 is completely untested (and many very old operating systems are unable to use it anyway). There is one non-IP protocol currently (EtherDFS, mentioned above) with a few others in planning (documentation to be provided once they are added). 
+
 ## 32bit and 64bit
 
 Either 32bit or 64bit RPiOS will work fine, however RPiOS 64bit is also recommended for performance.  At time of writing this is in beta testing by the RPi Foundation, however you can find 64bit images here:
