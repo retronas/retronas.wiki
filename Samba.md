@@ -15,6 +15,9 @@ Samba was originally developed by Andrew Tridgell via his analysis of the existi
 The main project page is here:
 * [https://www.samba.org](https://www.samba.org)
 
+And more general information about SMB and related protocols here:
+* https://en.wikipedia.org/wiki/Server_Message_Block
+
 ## Supported clients
 
 Samba supports numerous clients, and RetroNAS configures Samba to dynamically support the oldest versions of the protocol right through to newer versions.  This happens automatically when the client asks to connect to the Samba server, and the protocol versions are negotiated. 
