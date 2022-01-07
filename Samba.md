@@ -3,9 +3,8 @@
 ## About
 
 Samba is an open source implementation of the family of protocols spanning across
-* LANMan (Local Area Network Manager)
+* LANMan (Local Area Network Manager, including the NTLMv1 and NTLMv2 protocols)
 * NetBIOS (Network Basic Input/Output System)
-* NetBEUI (NetBIOS Extended User Interface)
 * SMB (Server Message Block)
 * CIFS (Common Internet File System)
 
@@ -22,6 +21,8 @@ Samba supports numerous clients, and RetroNAS configures Samba to dynamically su
 
 Windows 95 and newer natively support SMB via the Windows UNC notation, which can be used in Windows Explorer, in the Windows "run" dialogue box (accessed with the Windows+R key combination), or via Windows command line tools like `net use`.
 
+Samba provides NetBIOS support internally, assisting older versions of Microsoft Windows in automatically discovering Samba servers on the network. 
+
 Apple Mac OSX from 10.1 supports SMB connections via the "Go -> Connect to server" menu, and using the "smb://ipaddress/share" or "smb://hostname/share" (if your internal DNS works properly) notation.
 
 Apple Mac OSX 10.9 differentiates between CIFS/SMBv1 and SMBv2 by using the slightly different URIs "cifs://ipaddress/share" for CIFS/SMBv1 and "smb://ipaddress/share".
@@ -29,6 +30,11 @@ Apple Mac OSX 10.9 differentiates between CIFS/SMBv1 and SMBv2 by using the slig
 Sony PlayStation 2 running the [OpenPS2Loader](OpenPS2Loader) homebrew can read PS2 ISO game images over SMBv1.
 
 [MiSTer FPGA](MiSTer-FPGA) can mount CIFS shares and load ROM, ISO, BIN/CUE, VHD and many more image formats. 
+
+## Apple Bonjour
+
+Samba will advertise itself via Avahi (an open source version of the Zero-configuration protocols that make up Bonjour) to Mac clients.  More information here:
+* [ZeroConf, Bonjour, Avahi](ZeroConf,-Bonjour,-Avahi)
 
 ## Installation
 
