@@ -12,7 +12,10 @@ Telnet transmits all data including usernames, passwords, individual keystrokes 
 
 ## Video guide
 
-See a video guide on installing telnet and accessing it via a Windows 95 machine here: https://www.youtube.com/watch?v=T0O-hC0jeIw
+See a video guide on installing telnet and accessing it via a Windows 95 machine here:
+
+[![Watch the video](https://img.youtube.com/vi/nsvgsNqXNnM/hqdefault.jpg)](https://youtu.be/nsvgsNqXNnM)
+
 
 ## Installation
 
