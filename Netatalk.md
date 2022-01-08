@@ -2,7 +2,7 @@
 
 ## About
 
-Netatalk is an open source implementation of various Apple network, print and file sharing protocols, compatible with various versions of Apple's desktop operating systems over the years. More information on the history of the protocols and various versions can be found here:
+Netatalk is an open source implementation of various Apple network, print and file sharing protocols ("AppleTalk", "AppleShare" and "AFP"), compatible with various versions of Apple's desktop operating systems over the years. More information on the history of the protocols and various versions can be found here:
 * https://en.wikipedia.org/wiki/AppleTalk
 
 The main project page can be found here:
@@ -14,7 +14,7 @@ RetroNAS offers 2 major versions of Netatalk, which target different age groups 
 
 ### Netatalk2
 
-Netatalk2 is the older version of Netatalk, and includes full support for the AppleTalk protocol, as well as DDP (Datagram Delivery Protocol) and AFP (Apple Filing Protocol).  This version also supports Bonjour and can advertise itself automatically on the network.
+Netatalk2 is the older version of Netatalk, and includes full support for the AppleTalk protocol, as well as DDP (Datagram Delivery Protocol) AppleShare and AFP (Apple Filing Protocol).  This version also supports Bonjour and can advertise itself automatically on the network.
 
 Netatalk2 is best suited to classic MacOS8, MacOS9, and Mac OS X versions 10.0 "Cheetah" to 10.1 "Puma" inclusive, however should work all the way up to Mac OS X 10.15 "Catalina".  All of these systems when connected to a wired Ethernet based network will automatically see file sharing services advertised by RetroNAS, either via AppleTalk or via Bonjour.
 
@@ -35,7 +35,7 @@ Netatalk3 is a newer version of Netatalk, and drops support for classic protocol
 
 Netatalk3 is best suited to Mac OS X versions 10.2 "Jaguar" (where Bonjour was first introduced) through to Mac OS X 10.15 "Catalina", which was the last version to support AFP. However Netatalk3 is confirmed working on classic MacOS9, but forces the user to manually enter the IP address of the server instead of being automatically discoverable. 
 
-Later versions of macOS (from mac OS 11 "Big Sur" and newer) should instead use [Samba](Samba).
+Later versions of macOS (from mac OS 11 "Big Sur" and newer) should instead use [Samba](Samba).  Samba can be installed side-by-side with Netatalk (or any other family of protocols RetroNAS supports). 
 
 ### Choosing a version
 
@@ -49,9 +49,9 @@ Start RetroNAS and select "Install things", and then either Netatalk2 or Netatal
 
 ## Usage
 
-For Mac OS 9 with Netatalk2 installed browse to Chooser, click AppleTalk, and "retroafp" should appear.  Double-click and log in with the username (defaults to "pi") and password you use in RetroNAS.
+For Mac OS 9 with Netatalk2 installed browse to Chooser, click AppleShare, and "retroafp" should appear.  Double-click and log in with the username (defaults to "pi") and password you use in RetroNAS.
 
-For Mac OS 9 with Netatalk3 installed, browse to Chooser, click AppleTalk, and then click the "Server IP Address" button.  Put in your RetroNAS IP, and log in with the username (defaults to "pi") and password you use in RetroNAS.
+For Mac OS 9 with Netatalk3 installed, browse to Chooser, click AppleShare, and then click the "Server IP Address" button.  Put in your RetroNAS IP, and log in with the username (defaults to "pi") and password you use in RetroNAS.
 
 For Mac OS X (any version of Mac OS X or Netatalk), click Go -> Connect to Server, and type in `afp://ipaddress`. Connect with the username (defaults to "pi") and password you use in RetroNAS.
 
