@@ -26,7 +26,7 @@ Windows 95 and newer natively support SMB via the Windows UNC notation, which ca
 
 Samba provides NetBIOS support internally, assisting older versions of Microsoft Windows in automatically discovering Samba servers on the network. 
 
-Apple Mac OSX from 10.1 supports SMB connections via the "Go -> Connect to server" menu, and using the `smb://ipaddress` or `smb://hostname` (if your internal DNS works properly) or `smb://retrosmb` if Bonjour or NetBIOS are working properly.
+Apple Mac OSX from 10.1 supports SMB connections via the "Go -> Connect to server" menu, and using the `smb://ipaddress` or `smb://retrosmb` if DNS, Bonjour or NetBIOS are working properly.
 
 Apple Mac OSX 10.9 differentiates between CIFS/SMBv1 and SMBv2 by using the slightly different URIs `cifs://ipaddress` for CIFS/SMBv1 and `smb://ipaddress`.
 
