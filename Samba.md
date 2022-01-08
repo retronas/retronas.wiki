@@ -22,13 +22,13 @@ And more general information about SMB and related protocols here:
 
 Samba supports numerous clients, and RetroNAS configures Samba to dynamically support the oldest versions of the protocol right through to newer versions.  This happens automatically when the client asks to connect to the Samba server, and the protocol versions are negotiated. 
 
-Windows 95 and newer natively support SMB via the Windows UNC notation, which can be used in Windows Explorer, in the Windows "run" dialogue box (accessed with the Windows+R key combination), or via Windows command line tools like `net use`.
+Windows 95 and newer natively support SMB via the Windows UNC notation, which can be used in Windows Explorer, in the Windows "run" dialogue box (accessed with the Windows+R key combination), or via Windows command line tools like `net use`, and then pointing to one of `\\ipaddress` (direct) or `\\retrosmb` if either DNS or NetBIOS are configured and working. 
 
 Samba provides NetBIOS support internally, assisting older versions of Microsoft Windows in automatically discovering Samba servers on the network. 
 
-Apple Mac OSX from 10.1 supports SMB connections via the "Go -> Connect to server" menu, and using the "smb://ipaddress/share" or "smb://hostname/share" (if your internal DNS works properly) notation.
+Apple Mac OSX from 10.1 supports SMB connections via the "Go -> Connect to server" menu, and using the `smb://ipaddress` or `smb://hostname` (if your internal DNS works properly) or `smb://retrosmb` if Bonjour or NetBIOS are working properly.
 
-Apple Mac OSX 10.9 differentiates between CIFS/SMBv1 and SMBv2 by using the slightly different URIs "cifs://ipaddress/share" for CIFS/SMBv1 and "smb://ipaddress/share".
+Apple Mac OSX 10.9 differentiates between CIFS/SMBv1 and SMBv2 by using the slightly different URIs `cifs://ipaddress` for CIFS/SMBv1 and `smb://ipaddress`.
 
 Sony PlayStation 2 running the [OpenPS2Loader](OpenPS2Loader) homebrew can read PS2 ISO game images over SMBv1.
 
@@ -38,6 +38,8 @@ Sony PlayStation 2 running the [OpenPS2Loader](OpenPS2Loader) homebrew can read 
 
 Samba will advertise itself via Avahi (an open source version of the Zero-configuration protocols that make up Bonjour) to Mac clients.  More information here:
 * [ZeroConf, Bonjour, Avahi](ZeroConf,-Bonjour,-Avahi)
+
+RetroNAS will advertise itself as `retrosmb`, as conflicts between [Netatalk](Netatalk) and Samba require it to have a separate name to work with Avahi. 
 
 ## Installation
 
