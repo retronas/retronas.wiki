@@ -29,9 +29,13 @@ For best results, ensure your Raspberry Pi and MS-DOS/FreeDOS machine are both o
 
 WiFi connections (either Ethernet to WiFi bridges, or WiFi from your Raspberry Pi) will very likely NOT work, due to the nature of how this software is designed.
 
-## Installation 
+## Installation
 
-RetroNAS provides the EtherDFS Server component of EtherDFS.  To install it, simply navigate to the "Install things" menu in RetroNAS, and choose "EtherDFS".
+RetroNAS provides the EtherDFS Server component of EtherDFS.  
+
+To configure it, navigate to "Global configuration" and choose "Set EtherDFS network interface".  Choose the interface of your RetroNAS system that will serve out EtherDFS (typically `eth0` if on a Raspberry Pi with wired Ethernet).  If you change this after a previous EtherDFS install, re-run the installer to update the configuration. 
+
+To install it, navigate to the "Install things" menu in RetroNAS, and choose "EtherDFS".
 
 If successfully installed, EtherDFS will be running as a listening service. To check, run RetroNAS and navigate to "Check services" -> "EtherDFS". An output should appear similar to the following:
 
@@ -53,9 +57,11 @@ Dec 09 17:14:45 rpi4-bullseye-64 systemd[1]: Started EtherDFS lightweight file s
 For full client documentation, please refer to the EtherDFS Client github page:
 * [EtherDFS Client](https://github.com/BrianHoldsworth/etherdfs-client)
 
-RetroNAS exports the "dos" folder underneath the root RetroNAS directory as the virtual "C:\" drive for EtherDFS Server.
+RetroNAS exports the "dos" folder underneath the root RetroNAS directory as the virtual "C:\" drive for EtherDFS Server.  (Advanced users may want to consider making this a separate mount point for a FAT16/FAT32 physical disk, logical volume or loopback disk image, to allow for the rest of RetroNAS to continue running on standard Linux file systems for other machines and OSes to access).
 
-The EtherDFS Client can then map this as a virtual drive letter.  You will need to to have a NIC (Network Interface Card) in your MS-DOS machine and matching packet driver (you don't need full TCP/IP or DHCP). 
+The EtherDFS Client can then map this as a virtual drive letter.  You will need to to have a NIC (Network Interface Card) in your MS-DOS machine and matching packet driver (you don't need full TCP/IP or DHCP). A good collection of MS-DOS packet drivers can be found at the following sites:
+* https://packetdriversdos.net/
+* http://www.georgpotthast.de/sioux/packet.htm
 
 You may need to know your RPi's Ethernet MAC address, which can either be found in [Cockpit](Cockpit) or by running `ip a` from the command line, and looking for the "link/ether" section of your matching interface. Your MAC address will look something like this (this is mine, yours will be different) - "dc:a6:32:cc:2b:28"
 
@@ -65,7 +71,7 @@ From your MS-DOS/FreeDOS machine, use the ETHERDFS.EXE client to map a drive.  F
 
 Which will map my server (on MAC address dc:a6:32:cc:2b:28) and it's exported "C" drive to a virtual "X" drive on the DOS machine.  The drive can be accessed with the standard DOS `X:` command, and then accessing it as a standard DOS drive. 
 
-Alternatively, ETHERDFS.EXE can simply scan the network for any listening server with the following shortcut command:
+Alternatively, ETHERDFS.EXE can simply scan the network (works best where client and server are both on wired Ethernet connected to the same physical network switch) for any listening server with the following shortcut command:
 
 `ETHERDFS :: C-X`
 
