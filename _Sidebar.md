@@ -19,6 +19,7 @@ Systems
 * [[Supported Clients]]
 * [[OpenPS2Loader]] PlayStation 2
 * [[ps3netsrv]] PlayStation 3
+* [[XBox360]]
 * [[MiSTer FPGA]]
 
 Tools
