@@ -5,7 +5,7 @@
 MiSTer FPGA is an open source, FPGA based device that simulates numerous classic video game consoles and computers.
 
 See the main project wiki here:
-* [https://github.com/MiSTer-devel/Main_MiSTer/wiki](https://github.com/MiSTer-devel/Main_MiSTer/wiki)
+* https://github.com/MiSTer-devel/Main_MiSTer/wiki
 
 MiSTer FPGA can mount a CIFS share (provided by [[Samba]] to load ROM, ISO, BIN/CUE, VHD and numerous other images from a network share.
 
@@ -23,7 +23,18 @@ See the [[Samba]] wiki page for more information on Samba, including how to set 
 
 Take note of your RetroNAS/RPi IP address, as you'll need to use that later.
 
-RetroNAS will configure a folder named "mister" under its top level directory, and below it numerous directories expected by the individual MiSTer cores and frameworks.  These will be named the same as the individual folders normally created under /media/fat/Games on your MiSTer's SD card, and you can place the same sorts of files on RetroNAS for MiSTer to load over the network. 
+## File paths on RetroNAS
+
+RetroNAS creates a directory called `mister` (all lower case) under the top level directory.  Below it, numerous directories defined by the individual core developers (if you run the MiSTer updater scripts, you'll find similar cores on your MiSTer's SD card under "/media/fat/Games"). Note that some of these will have specific localisations, for example `Genesis` for both "Sega Megadrive" (Japan and PAL territories) and "Sega Genesis" (North American territories).  Likewise `SNES` for both the "Super Nintendo" and "Super Famicom", `NES` (NES/Famicom), `MegaCD` (MegaCD/SegaCD), etc. 
+
+These specific directories should not be renamed or have the case changed, as they are defined elsewhere.  Extra directories can be added as new cores are released for MiSTer. 
+
+These paths can be browsed to either directly via the `mister` share over SMB/CIFS, or via the the top level directory shared by any other protocol ([[Samba]], [[Netatalk]], [[FTP]], etc). 
+
+You can copy your ROM, ISO, CHD, VHD, IMG images or other content needed for specific cores into the relevant directories.  If your MiSTer is correctly configure to read the share, these will appear immediately to the MiSTer framework itself (no need to reboot). 
+
+Documentation per-core is available at the MiSTer wiki:
+* https://github.com/MiSTer-devel/Main_MiSTer/wiki
 
 ## MiSTer FPGA configuration
 
