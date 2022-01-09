@@ -2,8 +2,9 @@
 
 Getting started:
 * [[SECURITY WARNING]]
-* [[Supported Hardware]]
+* [[Supported hardware]]
 * [[Installing RetroNAS]]
+* [[Storage]]
 
 Multi-system protocols:
 * [[EtherDFS]] MS-DOS/FreeDOS
