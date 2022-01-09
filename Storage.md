@@ -8,6 +8,10 @@ Optionally, external storage can be connected.  Most Raspberry Pi devices have s
 
 Advanced users can mount external network storage, and then re-export that via RetroNAS.  Useful to use your RetroNAS device as a "storage proxy" between your old/vintage/retro computers and consoles, and your modern NAS or desktop computer, without needing to invest in new storage.
 
+## Mounting external storage
+
+See the [[Cockpit]] page for tools on how to attach external storage, wipe, format and mount it for use with RetroNAS services. 
+
 ## Power
 
 Note that there are strict limits on the amount of power that Raspberry Pi devices can send out of their USB ports.  The most modern of the devices, the Raspberry Pi 4B, can only send 1.2A across all 4 of its USB ports combined (2x USB2, 2x USB3, shared with any other devices plugged in such as mice and keyboards).
