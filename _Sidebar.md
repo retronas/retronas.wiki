@@ -1,9 +1,9 @@
 [[Home]]
 
 Getting started
-* [[SECURITY-WARNING]]
+* [[SECURITY WARNING]]
 * [[Supported Hardware]]
-* [[Installing-RetroNAS]]
+* [[Installing RetroNAS]]
 
 Protocols
 * [[EtherDFS]] - Lightweight MS-DOS file sharing
@@ -13,10 +13,10 @@ Protocols
 * [[FTP]] - File Transfer Protocol
 
 Systems
-* [[Supported-Clients]] - A list of computer and video game hardware tested with RetroNAS
+* [[Supported Clients]] - A list of computer and video game hardware tested with RetroNAS
 * [[OpenPS2Loader]] - PlayStation 2 game storage
 * [[MiSTer-FPGA]] - ROM, ISO, CHD and VHD loading over network
 
 Other
 * [[Bugs]] - Where to check for logs and report bugs
-* [[Other-projects-and-sites]]
+* [[Other projects and sites]]
