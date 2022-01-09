@@ -1,12 +1,12 @@
 [[Home]]
 
-Getting started
+Getting started:
 * [[SECURITY WARNING]]
 * [[Supported Hardware]]
 * [[Installing RetroNAS]]
 
-Protocols
-* [[EtherDFS]] MS-DOS
+Multi-system protocols:
+* [[EtherDFS]] MS-DOS/FreeDOS
 * [[Netatalk]] AppleTalk/AFP
 * [[Samba]] SMB/CIFS
 * [[HTTP]]
@@ -15,18 +15,18 @@ Protocols
 * [[ZeroConf, Bonjour, Avahi]]
 
 
-Systems
+Specific system configurations:
 * [[Supported Clients]]
 * [[OpenPS2Loader]] PlayStation 2
 * [[ps3netsrv]] PlayStation 3
 * [[XBox360]]
 * [[MiSTer FPGA]]
 
-Tools
+Tools:
 * [[WebOne]] Web Proxy
 * [[Cockpit]] Web management
 * [[Syncthing]]
 
-Other
+Other:
 * [[Bugs]]
 * [[Other projects and sites]]
