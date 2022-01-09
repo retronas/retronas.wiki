@@ -2,7 +2,7 @@
 
 Getting started
 * [[SECURITY-WARNING]]
-* [[Supported-harware]]
+* [[Supported Hardware]]
 * [[Installing-RetroNAS]]
 
 Protocols
