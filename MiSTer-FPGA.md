@@ -47,7 +47,7 @@ Edit the following configuration lines.  You'll need to substitute in the right 
 SERVER="ipaddress"
 SHARE="mister"
 USER="pi"
-PASSWORD="pipass"
+PASSWORD="yourpipassword"
 WAIT_FOR_SERVER="true"
 MOUNT_AT_BOOT="true"
 ```
