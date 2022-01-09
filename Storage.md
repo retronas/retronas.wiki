@@ -8,7 +8,7 @@ Optionally, external storage can be connected.  Most Raspberry Pi devices have s
 
 Advanced users can mount external network storage, and then re-export that via RetroNAS.  Useful to use your RetroNAS device as a "storage proxy" between your old/vintage/retro computers and consoles, and your modern NAS or desktop computer, without needing to invest in new storage.
 
-## Mounting external storage
+## Configuring and using external storage
 
 See the [[Cockpit]] page for tools on how to attach external storage, wipe, format and mount it for use with RetroNAS services. 
 
