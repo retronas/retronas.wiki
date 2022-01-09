@@ -11,11 +11,18 @@ Protocols
 * [[Samba]] SMB/CIFS
 * [[HTTP]]
 * [[FTP]]
+* [[ZeroConf, Bonjour, Avahi]]
+
 
 Systems
 * [[Supported Clients]]
 * [[OpenPS2Loader]] PlayStation 2
 * [[MiSTer-FPGA]]
+
+Tools
+* [[WebOne]] Web Proxy
+* [[Cockpit]] Web management
+* [[Syncthing]]
 
 Other
 * [[Bugs]]
