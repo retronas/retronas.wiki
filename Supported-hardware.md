@@ -18,7 +18,7 @@ For best network performance, a Raspberry Pi model 4B or 400 with gigabit Ethern
 
 Wireless/WiFi networks can work for certain features (certainly anything that uses TCP/IP), however obviously performance will be much lower. For very old/slow systems, you may not notice the speed difference either way. 
 
-Please note that specific protocols/tools such EtherDFS utilise unique features such as layer 2 communication (non-IP), which almost certainly will not work on WiFi.  It is highly recommended to keep systems using this protocol on wired Ethernet, as well as on the same physical switch in order to avoid any potential issues with packets traversing different physical network switches/bridges. 
+Please note that specific protocols/tools such [[EtherDFS]] utilise unique features such as layer 2 communication (non-IP) and and [[Netatalk]] version 2 with non-IP AppleTalk for older Macs, which almost certainly will not work on WiFi.  It is highly recommended to keep systems using this protocol on wired Ethernet, as well as on the same physical switch in order to avoid any potential issues with packets traversing different physical network switches/bridges.
 
 ## IP Addressing, DHCP
 
