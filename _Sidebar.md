@@ -18,7 +18,7 @@ Protocols
 Systems
 * [[Supported Clients]]
 * [[OpenPS2Loader]] PlayStation 2
-* [[MiSTer-FPGA]]
+* [[MiSTer FPGA]]
 
 Tools
 * [[WebOne]] Web Proxy
