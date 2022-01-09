@@ -42,7 +42,7 @@ For each item in the list, a link is provided to the specific tool/service docum
 * [Samba](Samba) - LANman, SMB, CIFS file sharing
 * [OpenPS2Loader](OpenPS2Loader) specific configuration
 
-## Sony PlayStation 3 with CFW/HEN and webMAN-MOD
+## Sony PlayStation 3 with CFW/HEN and MultiMan or webMAN-MOD
 * [ps3netsrv](ps3netsrv) - PlayStation 3 file streaming
 
 ## MiSTer FPGA
