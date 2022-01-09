@@ -41,14 +41,8 @@ You'll be presented with a login screen.  Log in as the "root" user with the mat
 
 From here, you can configure numerous system options, review logs, see network throughput, etc.
 
-## Networking
+## Video
 
-TBA
+The follow video documents the installation process, as well as how to wipe wipe a USB attached SSD, format it, and mount it for RetroNAS services to use. 
 
-## Storage
-
-TBA
-
-## Software updates
-
-TBA
+[![Watch the video](https://img.youtube.com/vi/IyY80z5Vl_U/hqdefault.jpg)](https://youtu.be/IyY80z5Vl_U)
