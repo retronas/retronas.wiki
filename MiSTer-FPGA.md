@@ -7,26 +7,27 @@ MiSTer FPGA is an open source, FPGA based device that simulates numerous classic
 See the main project wiki here:
 * [https://github.com/MiSTer-devel/Main_MiSTer/wiki](https://github.com/MiSTer-devel/Main_MiSTer/wiki)
 
-## Install RetroNAS Services
+MiSTer FPGA can mount a CIFS share (provided by [[Samba]] to load ROM, ISO, BIN/CUE, VHD and numerous other images from a network share.
 
-MiSTer FPGA can mount a CIFS share (provided by [Samba](Samba)) to load ROM, ISO, BIN/CUE, VHD and numerous other images from a network share.
+Specific to the MiSTer's DE10Nano hardware, SMB/CIFS file loading over Gigabit Ethernet is the fastest method of accessing storage.  The onboard MicroSD card access is quite slow, and the USB ports are limited to USB2 which are not only quite slow, but half duplex.
+
+PorkChop Express, owner of MiSTer Addons and the maintainer of excellent MiSTer related resources like the comprehensive controller input latency database did a deep dive on MiSTer FPGA storage options and benchmarks to match.  Read the report here:
+* https://misteraddons.com/blogs/news/mister-data-io-speed-shootout
+
+
+## Install RetroNAS Services
 
 Run RetroNAS, navigate to "Install things" -> "MiSTer FPGA CIFS config".  This will install Samba automatically as a prerequisite.
 
-See the [Samba](Samba) wiki page for more information on Samba, including how to set your Samba username and password.
+See the [[Samba]] wiki page for more information on Samba, including how to set your Samba username and password.
 
 Take note of your RetroNAS/RPi IP address, as you'll need to use that later.
 
 RetroNAS will configure a folder named "mister" under its top level directory, and below it numerous directories expected by the individual MiSTer cores and frameworks.  These will be named the same as the individual folders normally created under /media/fat/Games on your MiSTer's SD card, and you can place the same sorts of files on RetroNAS for MiSTer to load over the network. 
 
-There are numerous advantages to storing MiSTer files on a NAS, including
-* Faster storage access (USB3 connected SSD storage over Gigabit Ethernet instead of SD cards or USB2 storage on MiSTer)
-* [BtrFS Compression](BtrFS-Compression)
-* [BtrFS Deduplication](BtrFS-Deduplication) 
-
 ## MiSTer FPGA configuration
 
-On your MiSTer FPGA you'll find a file under /media/fat/Scripts named "cifs_mount.sh".  You can see a version of it here:
+On your MiSTer FPGA you'll find a file under /media/fat/Scripts named "cifs_mount.sh".  You can see the source version of it here:
 * [https://github.com/MiSTer-devel/Scripts_MiSTer/blob/master/cifs_mount.sh](https://github.com/MiSTer-devel/Scripts_MiSTer/blob/master/cifs_mount.sh)
 
 Edit the following configuration lines.  You'll need to substitute in the right IP address and password.
