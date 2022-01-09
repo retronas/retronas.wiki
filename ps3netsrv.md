@@ -48,8 +48,18 @@ With that in place, download and install MutliMan and webMANMOD on to your PlayS
 * https://store.brewology.com/ahomebrew.php?brewid=24
 * https://github.com/aldostools/webMAN-MOD
 
-From your PlayStation 3, open MultiMan.  Navigate to Settings -> Network Servers.
+You can optionally configure this in 2 ways:
 
-Select /net_host0 from the list, enable it, and set the IP address to that of your RetroNAS.
+Directly from your PlayStation 3:
+* open MultiMan
+* Navigate to Settings -> Network Servers
+* Select /net_host0 from the list, enable it, and set the IP address to that of your RetroNAS, leaving the port as default.
 
-Ensure to refresh content, and if you've placed the correct image types in the correct folders, games and software will appear on the PS3 ready to use directly off RetroNAS. 
+or
+
+Enable webmanMOD, use a computer/phone to browse to your PS3's IP address via a web browser:
+* Click the "Setup" button
+* Select the "Scan for content" drop down
+* Tick the first "Scan for LAN games/videos" box, and put in the IP address of your RetroNAS, leaving the port as default. 
+
+Ensure to refresh content (or configure the system to refresh content on reboot), and if you've placed the correct image types in the correct folders, games and software will appear on the PS3 ready to use directly off RetroNAS. 
