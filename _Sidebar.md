@@ -11,6 +11,7 @@ Protocols
 * [[Samba]] SMB/CIFS
 * [[HTTP]]
 * [[FTP]]
+* [[Telnet]]
 * [[ZeroConf, Bonjour, Avahi]]
 
 
