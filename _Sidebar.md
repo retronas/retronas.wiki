@@ -18,5 +18,5 @@ Systems
 * [[MiSTer-FPGA]]
 
 Other
-* [[Bugs]] - Where to check for logs and report bugs
+* [[Bugs]]
 * [[Other projects and sites]]
