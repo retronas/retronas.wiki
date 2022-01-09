@@ -1,0 +1,55 @@
+# ps3netsrv
+
+## About
+
+ps3netsrv is an open source server designed to share files with a PlayStation 3 running either homebrew or custom firmware.
+
+It is provided by the AldosTools team, as part of the webMANMOD homebrew addons for PlayStation 3:
+* https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv
+
+Sony PlayStation 3 hardware and official firmware risks being unusable after PS3 online services shut down.  Time and date on PS3 consoles can only be set by connecting to Sony online servers (cannot be set via traditional NTP style services, nor manually as the end user can't write to the protected PS3 system.  In addition, PS3s with faulty optical drives become unusable.  ps3netsrv allows game owners to access their games via network shares even after Sony Online services have been turned off, or optical drive hardware has failed.
+
+## Installation
+
+Run RetroNAS and navigate to "Install things" and then "ps3netsrv".
+
+Take note of your RetroNAS IP, as you'll need it later for the setup on your PlayStation 3. 
+
+## Usage
+
+### Setting up on RetroNAS side:
+
+Under the RetroNAS top level directory, a folder called `ps3` will be created, and below it `ps3netsrv`.  Within it will be the following folder structure:
+* GAMES
+* PS3ISO
+* PS2ISO
+* PSXISO
+* PSPISO
+* BDISO
+* DVDISO
+
+If you have other file sharing protocols enabled on RetroNAS ([[Samba]], [[Netatalk]], [[FTP]], etc) you can browse to these folders from other computers.
+
+Each folder must only contain the matching type of data.  i.e.:
+
+`GAMES` can contain only PS3 games in file format (i.e.: contents extracted from games, not ISO images). 
+
+`PS3ISO` contains only PlayStation 3 games in ISO image format.  Same for `PSPISO`, `PS2ISO` and `PSXISO` (PSX = PS1). 
+
+`BDISO` and `DVDISO` are for Blu-ray and DVD video ISO images only. 
+
+### PlayStation 3 side:
+
+Your PlayStation 3 must be running tools like HEN (Homebrew Enabler) or CFW (Custom Firmware), and must have an IP address on the same network as your RetroNAS.  This guide will not detail those procedures, however many easy to follow guides exist online.
+
+You can use WiFi, however it will be slow. The PS3 shipped with an 802.11g WiFi chip with a theoretical maximum of 54 Mbit/s (~5 MB/s), although in reality speeds are about half that. Conversely its wired Ethernet port is Gigabit (1000 Mbit/s, ~100 MB/s) spec, although maximum speeds are somewhat lower in reality, they are still much faster than WiFi (and faster than the PS3 optical drive too).
+
+With that in place, download and install MutliMan and webMANMOD on to your PlayStation 3:
+* https://store.brewology.com/ahomebrew.php?brewid=24
+* https://github.com/aldostools/webMAN-MOD
+
+From your PlayStation 3, open MultiMan.  Navigate to Settings -> Network Servers.
+
+Select /net_host0 from the list, enable it, and set the IP address to that of your RetroNAS.
+
+Ensure to refresh content, and if you've placed the correct image types in the correct folders, games and software will appear on the PS3 ready to use directly off RetroNAS. 
