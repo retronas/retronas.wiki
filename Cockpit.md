@@ -7,6 +7,12 @@ Cockpit is a web-based graphical configuration tool for Linux.  Originally devel
 See the main project page here:
 * [https://cockpit-project.org/](https://cockpit-project.org/)
 
+## Video
+
+The follow video documents the installation process, as well as how to wipe wipe a USB attached SSD, format it, and mount it for RetroNAS services to use. Click to watch on YouTube.
+
+[![Watch the video](https://img.youtube.com/vi/IyY80z5Vl_U/hqdefault.jpg)](https://youtu.be/IyY80z5Vl_U)
+
 ## Installation
 
 Open RetroNAS and navigate to "Install things" -> "Cockpit web based Linux system manager".
@@ -41,8 +47,3 @@ You'll be presented with a login screen.  Log in as the "root" user with the mat
 
 From here, you can configure numerous system options, review logs, see network throughput, etc.
 
-## Video
-
-The follow video documents the installation process, as well as how to wipe wipe a USB attached SSD, format it, and mount it for RetroNAS services to use. 
-
-[![Watch the video](https://img.youtube.com/vi/IyY80z5Vl_U/hqdefault.jpg)](https://youtu.be/IyY80z5Vl_U)
