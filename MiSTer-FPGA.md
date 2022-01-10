@@ -14,6 +14,11 @@ Specific to the MiSTer's DE10Nano hardware, SMB/CIFS file loading over Gigabit E
 PorkChop Express, owner of MiSTer Addons and the maintainer of excellent MiSTer related resources like the comprehensive controller input latency database did a deep dive on MiSTer FPGA storage options and benchmarks to match.  Read the report here:
 * https://misteraddons.com/blogs/news/mister-data-io-speed-shootout
 
+## Video
+
+Click to watch the instructional video on YouTube:
+
+[![Watch the video](https://img.youtube.com/vi/OrTctA-5kqk/hqdefault.jpg)](https://youtu.be/OrTctA-5kqk)
 
 ## Install RetroNAS Services
 
