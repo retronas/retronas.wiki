@@ -66,8 +66,6 @@ Ensure to refresh content (or configure the system to refresh content on reboot)
 
 You can use WiFi, however it will be VERY slow. The PS3 shipped with an 802.11g WiFi chip with a theoretical maximum of 54 Mbit/s (~5 MB/s), although in reality speeds are about half that. Conversely its wired Ethernet port is Gigabit (1000 Mbit/s, ~100 MB/s) spec, although maximum speeds are somewhat lower in reality, they are still much faster than WiFi (and faster than the PS3 optical drive too).
 
-Early testing suggests that PS3 games in ISO format (in the `PS3ISO` folder) perform better than extracted game files (in the `GAMES` folder).  I suspect that the PS3's very small cache combined with the way that ps3netsrv emulates a Blu-ray device means that streaming individual sectors of an ISO is a more efficient method for the very specific way ps3netsrv works.
-
 The latest version of MultiMan and webMAN-MOD will always have the latest software PS3-side, so ensure you have these installed on your PS3.
 
 RetroNAS installs the latest official release via the GitHub virtual URL:
