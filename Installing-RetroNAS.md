@@ -36,16 +36,24 @@ A full guide to `raspi-config` is provided by the Raspberry Pi Foundation:
 
 One RPiOS is installed and configured, download the RetroNAS installer.  You can either save it in a browser and copy it across via SFTP/SCP, or download it directly on the RPi with the following command:
 
-`curl -O https://raw.githubusercontent.com/danmons/retronas/main/install_retronas.sh`
+```
+curl -O https://raw.githubusercontent.com/danmons/retronas/main/install_retronas.sh
+```
 
 Once downloaded, make the script executable:
 
-`chmod a+x ./install_retronas.sh`
+```
+chmod a+x ./install_retronas.sh
+```
 
 And run the script:
 
-`sudo ./install_retronas.sh`
+```
+sudo ./install_retronas.sh
+```
 
 This will create the `/opt/retronas` folder, and place the latest version of RetroNAS within.  Once successful, you can run the RetroNAS main interface with the command: 
 
-`sudo /opt/retronas/retronas.sh`
+```
+sudo /opt/retronas/retronas.sh
+```
