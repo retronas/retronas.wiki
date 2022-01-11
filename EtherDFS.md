@@ -2,11 +2,11 @@
 
 ## About
 
+EtherDFS is a lightweight layer 2 file sharing and drive mapping protocol for MS-DOS. It requires far less CPU and memory than alternatives, doesn't require a full TCP/IP stack (unlike heavy-weight options like Microsoft or LANMan style file sharing), and can be mounted like a real DOS drive letter (unlike FTP). 
+
 EtherDFS is written by Brian Holdsworth.  Find the main project here:
 * [EtherDFS Client](https://github.com/BrianHoldsworth/etherdfs-client)
 * [EtherDFS Server](https://github.com/BrianHoldsworth/etherdfs-server)
-
-EtherDFS is a lightweight layer 2 file sharing and drive mapping protocol for MS-DOS. 
 
 ## Supported clients
 
@@ -17,7 +17,7 @@ The client project page is here, and `ETHERDFS.EXE` is available in the "bin" di
 
 ## A note on filesystems
 
-EtherDFS is a very low level protocol, and requires a file system on the server that real DOS machines can use - one that's case insensitive and understands DOS style metadata and file attributes.  It's strongly recommended to have the filesystem under the RetroNAS share be a FAT based filesystem (Any of the FAT family including FAT12, FAT16, FAT32, which are all described in Linux as "VFAT"). Native Linux file systems like ext4 and BtrFS probably won't work. 
+EtherDFS is a very low level protocol, and requires a file system on the server that real DOS machines can use - one that's case insensitive and understands DOS style metadata and file attributes.  It's strongly recommended to have the filesystem under the RetroNAS share be a FAT based filesystem (Any of the FAT family including FAT12, FAT16, FAT32, which are all described in Linux as "VFAT"). Native Linux file systems like ext4 and BtrFS probably won't work (either they'll act strange on certain requests, or not work at all). 
 
 A guide will be coming soon demonstrating how to use the [Cockpit](Cockpit) web GUI to format and install USB storage on RetroNAS. 
 
@@ -27,7 +27,7 @@ EtherDFS is a very lightweight protocol, and exists in Layer 2 of the [OSI model
 
 For best results, ensure your Raspberry Pi and MS-DOS/FreeDOS machine are both on physically wired Ethernet, and are connected to the same network switch / hub / bridge. 
 
-WiFi connections (either Ethernet to WiFi bridges, or WiFi from your Raspberry Pi) will very likely NOT work, due to the nature of how this software is designed.
+WiFi connections (either Ethernet to WiFi bridges from your client, Virtual Machines bridging to your host machine's WiFi adaptor, or WiFi on your Raspberry Pi) will very likely NOT work, due to the nature of how this software is designed.  Physical cabling to a single network hub/switch (or even crossover directly between the Pi and client if you like) is highly recommended. 
 
 ## Installation
 
@@ -57,7 +57,7 @@ Dec 09 17:14:45 rpi4-bullseye-64 systemd[1]: Started EtherDFS lightweight file s
 For full client documentation, please refer to the EtherDFS Client github page:
 * [EtherDFS Client](https://github.com/BrianHoldsworth/etherdfs-client)
 
-RetroNAS exports the "dos" folder underneath the root RetroNAS directory as the virtual "C:\" drive for EtherDFS Server.  (Advanced users may want to consider making this a separate mount point for a FAT16/FAT32 physical disk, logical volume or loopback disk image, to allow for the rest of RetroNAS to continue running on standard Linux file systems for other machines and OSes to access).
+RetroNAS exports the `dos` folder underneath the root RetroNAS directory as its virtual "C:\" server drive for EtherDFS Server.  (Advanced users may want to consider making this a separate mount point for a FAT16/FAT32 physical disk, logical volume or loopback disk image, to allow for the rest of RetroNAS to continue running on standard Linux file systems for other machines and OSes to access).
 
 The EtherDFS Client can then map this as a virtual drive letter.  You will need to to have a NIC (Network Interface Card) in your MS-DOS machine and matching packet driver (you don't need full TCP/IP or DHCP). A good collection of MS-DOS packet drivers can be found at the following sites:
 * https://packetdriversdos.net/
@@ -69,12 +69,14 @@ From your MS-DOS/FreeDOS machine, use the ETHERDFS.EXE client to map a drive.  F
 
 `ETHERDFS.EXE dc:a6:32:cc:2b:28 C-X`
 
-Which will map my server (on MAC address dc:a6:32:cc:2b:28) and it's exported "C" drive to a virtual "X" drive on the DOS machine.  The drive can be accessed with the standard DOS `X:` command, and then accessing it as a standard DOS drive. 
+Which will map my server (on MAC address dc:a6:32:cc:2b:28) and it's exported "C" server drive to a virtual "X" client drive on the DOS machine.  The drive can be accessed with the standard DOS `X:` command, and then accessing it as a standard DOS drive (like any other hard disk, CD-ROM, floppy disk, etc).
+
+The "C" drive on the host side will always be the same. You can choose any drive letter on the client side (the "X" of the "C-X" part) that you like, assuming it doesn't conflict with either DOS built-ins ("A:", "B:" and "C:" are all reserved), or extra letters chosen by things like CD-ROM drivers (typically the next available letter by default, which is often "D:" for a typical setup).  Choosing a letter further along the alphabet ("R:" for "Retro", "N:" for "NAS", etc) is always a good idea to avoid conflicts. 
 
 Alternatively, ETHERDFS.EXE can simply scan the network (works best where client and server are both on wired Ethernet connected to the same physical network switch) for any listening server with the following shortcut command:
 
 `ETHERDFS :: C-X`
 
-To unload the EtherDFS Client/TSR and unmount all virtual drive letters, run
+To unload the EtherDFS Client/TSR and unmount all virtual drive letters, first ensure you are back on your OS drive (not on the network drive), and then run
 
 `ETHERDFS /u`
