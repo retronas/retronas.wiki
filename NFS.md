@@ -38,7 +38,7 @@ If the client is quite old and can only support NFSv2, RetroNAS can support that
 Due to the huge variety of systems that can support NFS, mounting it will depend entirely on the OS.  A relatively modern Linux system can mount it with a command like the following (assuming the default RetroNAS server side storage of `/data/retronas`, and a local mount point of `mnt`):
 
 ```
-mount -t nfs -o vers=3 ipaddress://data/retronas /mnt
+mount -t nfs -o vers=3 ipaddress:/data/retronas /mnt
 ```
 
 Other operating systems and older UNIX systems may vary in their syntax.  Consult the documentation supplied (tools like `apropos` can search for manuals, and the `man` command can read the in-OS manuals). 
