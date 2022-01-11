@@ -8,6 +8,9 @@ FTP clients are common in numerous operating systems, both in graphical browsers
 
 FTP uses TCP port 21 for control, and TCP port 20 for data transfer.
 
+RetroNAS installs the ProFTPd server, which is an excellent, lightweight, standards compliant FTP server compatible with many legacy FTP clients.  The project page is here:
+* http://www.proftpd.org/
+
 ## Installation
 
 Run RetroNAS and navigate to "Install things" -> "ProFTPd".  This will install the ProFTPd server, exporting the entire RetroNAS root level directory.
