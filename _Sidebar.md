@@ -10,6 +10,7 @@ Multi-system protocols:
 * [[EtherDFS]] MS-DOS/FreeDOS
 * [[Netatalk]] AppleTalk/AFP
 * [[Samba]] SMB/CIFS
+* [[NFS]]
 * [[HTTP]]
 * [[FTP]]
 * [[Telnet]]
