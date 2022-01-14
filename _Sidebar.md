@@ -24,10 +24,13 @@ Specific system configurations:
 * [[XBox360]]
 * [[MiSTer FPGA]]
 
-Tools:
+Services:
 * [[WebOne]] Web Proxy
 * [[Cockpit]] Web management
 * [[Syncthing]]
+
+Tools:
+* [[gogrepo]] Sync your GOG installers
 
 Other:
 * [[Bugs]]
