@@ -8,11 +8,14 @@ Please take every effort to keep RetroNAS behind a router/firewall, and never pu
 
 All RetroNAS installers run as the "root" (admin) user on your Raspberry Pi in order to make changes to your system. While we intend to make our software as bug-free as possible, this does have the potential to delete your data.  Please ensure you have everything backed up before installing any RetroNAS component.  All RetroNAS code is open source and available in GitHub should you wish to inspect it yourself.
 
-## Video Guide:
+## Video Guides:
 
-Click to watch the video on YouTube.
+Click to watch the main "Installation and overview" video on YouTube:
 
 [![Watch the video](https://img.youtube.com/vi/T0O-hC0jeIw/hqdefault.jpg)](https://youtu.be/T0O-hC0jeIw)
+
+The entire playlist of all RetroNAS videos is available here:
+* https://www.youtube.com/playlist?list=PLyXPSTsxUZq59unni_OlgUBA9oCA4GuaU
 
 ## Install Rasberry Pi OS
 
