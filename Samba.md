@@ -18,6 +18,12 @@ The main project page is here:
 And more general information about SMB and related protocols here:
 * https://en.wikipedia.org/wiki/Server_Message_Block
 
+## Video guide
+
+Click to watch the video on YouTube.
+
+[![Watch the video](https://img.youtube.com/vi/pwiUTBYiZQs/hqdefault.jpg)](https://youtu.be/pwiUTBYiZQs)
+
 ## Supported clients
 
 Samba supports numerous clients, and RetroNAS configures Samba to dynamically support the oldest versions of the protocol right through to newer versions.  This happens automatically when the client asks to connect to the Samba server, and the protocol versions are negotiated. 
