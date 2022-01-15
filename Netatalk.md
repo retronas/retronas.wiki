@@ -8,6 +8,14 @@ Netatalk is an open source implementation of various Apple network, print and fi
 The main project page can be found here:
 * http://netatalk.sourceforge.net/
 
+## Video guide:
+
+Video guide here, please click to watch in YouTube.  Please note that since recording this video, much progress has been made on Apple II GS with GS/OS (System 6) and M68K Macs running non-TCP/IP AppleTalk and AppleShare.  A separate video will come for those in the near future.
+
+For now, this video covers Mac OS 9.2.1 on an iMac G3, and Mac OS X 10.5.8 Leopard on an iMac G5.
+
+[![Watch the video](https://img.youtube.com/vi/FAXcplgDKoY/hqdefault.jpg)](https://youtu.be/FAXcplgDKoY)
+
 ## Versions
 
 RetroNAS offers 2 major versions of Netatalk, which target different age groups of Apple hardware.  These are incompatible with each other, and only one version can be run at a time on a RetroNAS install.
