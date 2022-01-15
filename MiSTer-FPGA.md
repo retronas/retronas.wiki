@@ -16,7 +16,7 @@ PorkChop Express, owner of MiSTer Addons and the maintainer of excellent MiSTer 
 
 ## Video
 
-Click to watch the instructional video on YouTube:
+Click to watch the instructional video on YouTube (please also watch the [[Samba]] video for how to set your CIFS password):
 
 [![Watch the video](https://img.youtube.com/vi/OrTctA-5kqk/hqdefault.jpg)](https://youtu.be/OrTctA-5kqk)
 
