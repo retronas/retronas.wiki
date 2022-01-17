@@ -80,3 +80,17 @@ Alternatively, ETHERDFS.EXE can simply scan the network (works best where client
 To unload the EtherDFS Client/TSR and unmount all virtual drive letters, first ensure you are back on your OS drive (not on the network drive), and then run
 
 `ETHERDFS /u`
+
+## Performance
+
+The kind folks from the OCAU retro forums tested this out using real DOS hardware, RetroNAS, EtherDFS and [SHSUCD](http://adoxa.altervista.org/shsucdx/) to mount an ISO image hosted on an EtherDFS share as a real drive letter in DOS.
+
+Using the CD-ROM speed measurement tool included with the game "Dune", the following results were attained:
+
+* greencamel65's 486 DS2/66 with 10baseT network card: 341 KB/s
+
+![etherdfs_greencamel65_486dx266.jpg](https://raw.githubusercontent.com/wiki/danmons/retronas/images/etherdfs_greencamel65_486dx266.jpg)
+
+* Grant's Pentium 200MMX with Intel Pro 100Mbit/s PCI NIC: 2253 KB/s
+
+![etherdfs_grant_pentium200mmx.jpg](https://raw.githubusercontent.com/wiki/danmons/retronas/images/etherdfs_grant_pentium200mmx.jpg)
