@@ -2,6 +2,10 @@
 
 Welcome to the RetroNAS Wiki.  Please select a documentation link from the sidebar on the right.
 
+## Project status
+
+This project is currently in alpha status. Things are changing rapidly, and likely to break currently. By all means use it, but if you're not an intermediate to advanced user, check back in about a month when the major framework has settled down and it's ready for beta status, and more user friendly.
+
 ## About
 
 RetroNAS aims to provide a user-friendly way to install a wide range of tools that support Network Attached Storage ("NAS") for older / retro systems.  
