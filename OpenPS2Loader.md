@@ -7,6 +7,12 @@ OpenPS2Loader ("OPL2") is an open source homebrew application for the Sony PlayS
 The project is available here:
 * [https://github.com/ps2homebrew/Open-PS2-Loader](https://github.com/ps2homebrew/Open-PS2-Loader)
 
+## Video guide
+
+To see a complete video guide covering the entire process of converting a disc game to ISO and launching it on a real PS2 over SMB, click the video link below:
+
+[![Watch the video](https://img.youtube.com/vi/c3AldDYZ8_k/hqdefault.jpg)](https://youtu.be/c3AldDYZ8_k)
+
 ## RetroNAS server side install
 
 Run RetroNAS and navigate to "Install things" -> "Sony PS2 OpenPS2Loader config".  This will install the prerequisite "Samba" item for you.
