@@ -87,7 +87,7 @@ The kind folks from the OCAU retro forums tested this out using real DOS hardwar
 
 Using the CD-ROM speed measurement tool included with the game "Dune", the following results were attained:
 
-* greencamel65's 486 DS2/66 with 10baseT network card: 341 KB/s
+* greencamel65's 486 DX2/66 with 10baseT network card: 341 KB/s
 
 ![etherdfs_greencamel65_486dx266.jpg](https://raw.githubusercontent.com/wiki/danmons/retronas/images/etherdfs_greencamel65_486dx266.jpg)
 
