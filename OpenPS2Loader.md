@@ -41,6 +41,16 @@ For your Linux password, either use [Cockpit](Cockpit) or run the command `passw
 
 For your Samba password, run RetroNAS and navigate to "Global Configuration" -> "Configure RetroNAS password". Ensure this is the same as your Linux password.
 
+## Converting physical disc games to ISO images
+
+Follow the excellent guide on the Redump website:
+* http://wiki.redump.org/index.php?title=Disc_Dumping_Guide_(MPF)
+
+Using their provided MPF (Media Preservation Frontend) tool and a standard DVD-ROM in your PC:
+* https://github.com/SabreTools/MPF
+
+Once the ISO image is created, copy it to either the `CD` or `DVD` folder under the ps2 share. (MPF will tell you which format the disc is).
+
 ## PlayStation 2 client install
 
 You will need a PlayStation 2 that can boot OpenPS2Loader (see the [official OPL2 GitHub](https://github.com/ps2homebrew/Open-PS2-Loader) for guides).
