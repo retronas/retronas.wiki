@@ -37,7 +37,13 @@ A full guide to `raspi-config` is provided by the Raspberry Pi Foundation:
 
 ## Install RetroNAS
 
-One RPiOS is installed and configured, download the RetroNAS installer.  You can either save it in a browser and copy it across via SFTP/SCP, or download it directly on the RPi with the following command:
+If you are going to use the web based tool [[Cockpit]], you will need to enable the root user and set the password.  This is optional, however recommended for things like managing external storage.  You can do that with the following command:
+
+```
+sudo passwd root
+```
+
+Once Raspberry Pi OS is installed and configured, download the RetroNAS installer.  You can either save it in a browser and copy it across via SFTP/SCP, or download it directly on the RPi with the following command:
 
 ```
 curl -O https://raw.githubusercontent.com/danmons/retronas/main/install_retronas.sh
