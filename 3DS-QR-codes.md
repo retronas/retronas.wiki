@@ -54,7 +54,7 @@ Navigate to the `3ds` folder, and then the `qr` folder below that.  You should s
 
 Turn on your 3DS, open the FBI app, navigate to "Remote Install", then "Scan QR code".  Point your 3DS camera at the on screen QR code.  FBI should recognise it, and print the URL in the top screen.  The bottom screen will ask if it's OK to proceed.  Tap "Yes" on the touch screen or press the A button.
 
-The 3DS will download the CIA file to it's internal storage, and notify you that the install finished when done.  The 3DS's internal WiFi is 802.11b/g, with a maximum theoretical connection speed of 54 Mbit/s, however even on my Nintendo 2DS sitting very close to my WiFi access point, it only seems to manage around 10-15 Mbit/s (i.e.: 1 - 1.5 MB/s) at most.  For larger 3DS games that can clock in at over 3GB, you will need to be patient. 
+The 3DS will download the CIA file to it's internal storage, and notify you that the install finished when done.  The 3DS's internal WiFi is 802.11b/g, with a maximum theoretical connection speed of 54 Mbit/s, however even on my New Nintendo 2DS (faster CPU model) sitting very close to my WiFi access point, it only seems to manage around 10-15 Mbit/s (i.e.: 1 - 1.5 MB/s) at most.  For larger 3DS games that can clock in at over 3GB, you will need to be patient. 
 
 Press the Home button to return to your home screen.  Your console will tell you that a new item has been added to the home screen.  Press OK and it will highlight an item that looks like a present. Press A or tap the touch screen to "unwrap" it.  The game icon will appear in the bottom screen, and a 3D item in the top screen.  Press A to run the software.
 
