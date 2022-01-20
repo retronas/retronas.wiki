@@ -24,7 +24,7 @@ You will need to have a console in the 3DS family modded for use with homebrew a
 
 To install the RetroNAS component, run RetroNAS, navigate to "Install things" then "Nintendo 3DS QR code generator for FBI Homebrew".
 
-This process will also install the [[HTTP]] server on RetroNAS (if you haven't done so already) and expose your entire RetroNAS share via HTTP, which can be browsed by any standard HTTP 1.0 or better web browser. 
+This process will also install the [[HTTP]] server on RetroNAS (if you haven't done so already) and expose your entire RetroNAS share via read-only HTTP, which can be browsed by any standard HTTP 1.0 or better web browser. 
 
 The installer will create a directory called `3ds` in the root of the RetroNAS path.
 
