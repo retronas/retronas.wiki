@@ -40,20 +40,22 @@ Below it will be two more folders:
 
 Take note of your RetroNAS IP address.  You will need it later.
 
-## Usage
+## Copy CIA files to RetroNAS, generate and display the QR codes
 
-Step 1) Copy your desired CIA files to the `3ds/cia` folder of RetroNAS.  You can use [[Samba]], [[Netatalk]], [[FTP]] or any other read/write protocol you like.  Please take care with special characters.  Spaces are OK, but strange unicode or punctuation characters sometimes don't work.  Try to keep these simple and free from apostrophes, quotation marks, or other special characters. 
+Copy your desired CIA files to the `3ds/cia` folder of RetroNAS.  You can use [[Samba]], [[Netatalk]], [[FTP]] or any other read/write protocol you like.  Please take care with special characters.  Spaces are OK, but strange unicode or punctuation characters sometimes don't work.  Try to keep these simple and free from apostrophes, quotation marks, or other special characters. 
 
-Step 2) Run RetroNAS, and navigate to "Tools", "Nintendo 3DS QR code generator for FBI homebrew".  The script will show output of your CIA files being read, and a matching QR code PNG image file and HTML file generated for each one.
+Run RetroNAS, and navigate to "Tools", "Nintendo 3DS QR code generator for FBI homebrew".  The script will show output of your CIA files being read, and a matching QR code PNG image file and HTML file generated for each one.
 
-Step 3) From any web browser (computer, phone, tablet, console - anything that can browse a website), put in the IP address of your RetroNAS device (prefix with "http://" if required).
+From any web browser (computer, phone, tablet, console - anything that can browse a website), put in the IP address of your RetroNAS device (prefix with "http://" if required).
 
 Navigate to the `3ds` folder, and then the `qr` folder below that.  You should see a PNG file and a HTML file for each CIA file you copied over.  You can click either of these.  The HTML file simply puts a white background behind the PNG file (easier for the 3DS camera to see), and prints the game URL above so you can be sure it's the right file.
 
-Step 4) Turn on your 3DS, open the FBI app, navigate to "Remote Install", then "Scan QR code".  Point your 3DS camera at the on screen QR code.  FBI should recognise it, and print the URL in the top screen.  The bottom screen will ask if it's OK to proceed.  Tap "Yes" on the touch screen or press the A button.
+## Use the QR codes to install software on your 3DS or 2DS console
 
-Step 5) The 3DS will download the CIA file to it's internal storage, and notify you that the install finished when done.  The 3DS's internal WiFi is 802.11b/g, with a maximum theoretical connection speed of 54 Mbit/s, however even on my Nintendo 2DS sitting very close to my WiFi access point, it only seems to manage around 10-15 Mbit/s (i.e.: 1 - 1.5 MB/s) at most.  For larger 3DS games that can clock in at over 3GB, you will need to be patient. 
+Turn on your 3DS, open the FBI app, navigate to "Remote Install", then "Scan QR code".  Point your 3DS camera at the on screen QR code.  FBI should recognise it, and print the URL in the top screen.  The bottom screen will ask if it's OK to proceed.  Tap "Yes" on the touch screen or press the A button.
 
-Step 6) Press the Home button to return to your home screen.  Your console will tell you that a new item has been added to the home screen.  Press OK and it will highlight an item that looks like a present. Press A or tap the touch screen to "unwrap" it.  The game icon will appear in the bottom screen, and a 3D item in the top screen.  Press A to run the software.
+The 3DS will download the CIA file to it's internal storage, and notify you that the install finished when done.  The 3DS's internal WiFi is 802.11b/g, with a maximum theoretical connection speed of 54 Mbit/s, however even on my Nintendo 2DS sitting very close to my WiFi access point, it only seems to manage around 10-15 Mbit/s (i.e.: 1 - 1.5 MB/s) at most.  For larger 3DS games that can clock in at over 3GB, you will need to be patient. 
+
+Press the Home button to return to your home screen.  Your console will tell you that a new item has been added to the home screen.  Press OK and it will highlight an item that looks like a present. Press A or tap the touch screen to "unwrap" it.  The game icon will appear in the bottom screen, and a 3D item in the top screen.  Press A to run the software.
 
 Once installed, the software remains on the 3DS.  You do not need to reinstall the title again. 
