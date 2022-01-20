@@ -23,6 +23,7 @@ Specific system configurations:
 * [[ps3netsrv]] PlayStation 3
 * [[XBox360]]
 * [[MiSTer FPGA]]
+* [[3DS QR codes]] Nintendo 2DS and 3DS
 
 Services:
 * [[WebOne]] Web Proxy
