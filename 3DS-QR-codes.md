@@ -21,6 +21,9 @@ FBI enables the installation of the Nintendo 3DS CIA format packages.  These pac
 You will need to have a console in the 3DS family modded for use with homebrew and the FBI installer.  RetroNAS can't do that for you, but there are good guides online:
 * https://3ds.hacks.guide/
 
+You will also need to ensure you've installed the FBI package installer:
+* https://github.com/Steveice10/FBI
+
 To install the RetroNAS component, run RetroNAS, navigate to "Install things" then "Nintendo 3DS QR code generator for FBI Homebrew".
 
 This process will also install the [[HTTP]] server on RetroNAS (if you haven't done so already) and expose your entire RetroNAS share via read-only HTTP, which can be browsed by any standard HTTP 1.0 or better web browser. 
