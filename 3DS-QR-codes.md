@@ -6,7 +6,7 @@ The Nintendo 3DS family of handhel consoles includes a number of different model
 * 3DS - the original console with no-glasses 3D effect, folds in the middle like the other DS ("Dual Screen") consoles
 * 2DS - removed the 3D feature (apparently causing harm to young children's eye development), and changed into non folding model
 * New 3DS - faster CPU, now able to do SNES emulation and enhance certain games
-* New 2DS - faster CPU, no 3D like the previous model, but now with a folding design like all DS consoles
+* New 2DS - same faster CPU as the New 3DS, no 3D like the previous model 2DS, but now with a folding design like all other DS consoles
 * XL/LL - various extra large models (larger screen, bigger form factor) across both the regular and "New" models.
 
 All of these models include 802.11b/g 2.4GHz WiFi, and a camera. 
