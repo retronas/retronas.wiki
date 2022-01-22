@@ -88,6 +88,8 @@ Once saved, on reboot your MiSTer FPGA will take a few seconds to get an IP addr
 
 From there, navigate MiSTer cores as normal, and when loading ROM, ISO, BIN/CUE, VHD, etc files through the F12 menus, the contents of your NAS should appear in MiSTer. 
 
+The latest version of the MiSTer supplied scripts should put everything under `/media/fat/cifs` inside MiSTer as a single share with all directories below it. 
+
 ## A note about MiSTer updates
 
 Sometimes MiSTer updates can prevent the cifs_mount.sh script from triggering automatically at boot.  To solve this, log in to your MiSTer via SSH (username "root", password "1"), and manually run the mount script one time:
