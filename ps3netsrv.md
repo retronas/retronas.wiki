@@ -64,21 +64,27 @@ Ensure to refresh content (or configure the system to refresh content on reboot)
 
 ## Ripping games
 
-With MultiMan installed on your PS3, and ps3netsrv configured, you can back up your PS3 discs over the network directly.  Load multiman, and then insert your physical disc into the PS3 and wait for it to appear in the games menu.  Highlight it, press Triangle on the controller, and select "Make ISO".  Multiman will ask if you want to write the ISO to the local hard disk or a network server.  Simply select the network server in the list. 
+With MultiMan installed on your PS3, and ps3netsrv configured, you can back up your PS3 discs over the network directly.  Load multiman, and then insert your physical disc into the PS3 and wait for it to appear in the games menu.  Highlight it, press Triangle on the controller, and select "Make ISO".  Multiman will ask if you want to write the ISO to the local hard disk or a network server.  Simply select the network server in the list.
+
+You will be limited by the PS3's optical drive, which can only copy data at around 10MB/s.  Reading the data back via ps3netsrv will be faster, assuming you are connected via wired Ethernet to a RPi4 and have good quality USB3 attached storage (or are running RetroNAS on a faster computer or VM). 
 
 ## Performance
 
-You can use WiFi, however it will be VERY slow. The PS3 shipped with an 802.11g WiFi chip with a theoretical maximum of 54 Mbit/s (~5 MB/s), although in reality speeds are about half that. Conversely its wired Ethernet port is Gigabit (1000 Mbit/s, ~100 MB/s) spec, although maximum speeds are somewhat lower in reality, they are still much faster than WiFi (and faster than the PS3 optical drive too).
+You can use WiFi, however it will be VERY slow. The PS3 shipped with an 802.11g WiFi chip with a theoretical maximum of 54 Mbit/s (~6 MB/s), although in reality speeds are about half that. Conversely its wired Ethernet port is Gigabit (1000 Mbit/s, ~100 MB/s) spec, although maximum speeds are somewhat lower in reality, they are still much faster than WiFi (and faster than the PS3 optical drive too).
 
-Some numbers:
+PS3 hardware by spec:
+* WiFi is 802.11g, maximum spec 54 Mbit/s (6.43 MB/s), although about half that in real world environments
+* Optical drive in Blu-ray mode by spec is 2X, with a maximum read speed of 72 Mbit/s (8.58 MB/s)
+* Optical drive in DVD mode by spec is 8X, with a maximum read speed of 86.4 Mbit/s (10.3 MB/s)
+* Ethernet adaptor is Gigabit, 1 Gbit/s (120 MB/s)
+* Hard disk connection is SATA1, 1.5 Gbit/s (178 MB/s), only achievable in the 2.5" form factor with SSD.
 
-* PS3's internal optical drive in Blu-ray mode by spec is 2X, with a maximum read speed of 72 Mbit/s (8.58 MB/s)
-* PS3's internal optical drive in DVD mode by spec is 8X, with a maximum read speed of 86.4 Mbit/s (10.3 MB/s)
-* PS3's internal hard disk is SATA1 1.5 Gbit/s (150 MB/s)
-* PS3's internal Ethernet adaptor is 1 Gbit/s (100 MB/s)
+Some tests:
 * Dumping a physical Blu-ray disk to an ISO image over the network, maximum speed was 10 MB/s (capped by the optical drive)
-* Using FTP to copy an ISO from the internal HDD over, I achieved around 300 Mbit/s (30 MB/s), which seems the be the real-world limit of a 2.5" 500GB spindle HDD inside a PS3
+* Using FTP to copy an ISO from the internal spindle HDD to a much faster NAS, I achieved around 300 Mbit/s (around 30 MB/s), which seems the be the real-world limit of a 2.5" 500GB spindle HDD inside a PS3 (SSDs would be theoretically faster, up to the approximate 150 MB/s of the SATA1 port)
 * Loading various games and watching peak network speeds, the data loads seem to hit around 400-500 Mbit/s (40-50 MB/s)
-* Using the PS3's Internet browser to download a large file, network speeds seem to hit around 600-800 Mbit/s (60-80 MB/s)
+* Using the PS3's Internet browser to download a large, specially crafted HTML file, network speeds seem to hit around 600-800 Mbit/s (60-80 MB/s)
+
+Peak transfer speeds are difficult to benchmark, as they're either capped by the internal hard disk (where some games can copy data from optical disk to hard disk, for example), or by the peak 128 MB RAM of the PS3, which is filled quite quickly by faster transfer methods. 
 
 Network load times are certainly faster than optical drive, and likewise seek times are far lower.  However it is likely that an internal SSD drive, even at SATA1 limits, could offer slightly faster speeds, with the disadvantage of space limitations.  Larger spindle drives in the 4TB+ range can easily push over the 1 Gbit/s (100 MB/s) speeds of both the RPi4 and PS3 Gigabit Ethernet ports, be USB3 attached to the RPi4 (5 Gbit/s | 500 MB/s), and offer comparable speeds to an internal SATA1 SSD with far more space.
