@@ -43,10 +43,37 @@ Documentation per-core is available at the MiSTer wiki:
 
 ## MiSTer FPGA configuration
 
-On your MiSTer FPGA you'll find a file under /media/fat/Scripts named "cifs_mount.sh".  You can see the source version of it here:
-* [https://github.com/MiSTer-devel/Scripts_MiSTer/blob/master/cifs_mount.sh](https://github.com/MiSTer-devel/Scripts_MiSTer/blob/master/cifs_mount.sh)
+Note that the MiSTer downloader/updater scripts do not update the cifs scripts.  If you've installed your MiSTer system some time in the past, it's worth grabbing the new files fresh.
 
-Edit the following configuration lines.  You'll need to substitute in the right IP address and password.
+You can see these files online by clicking these URLs:
+* https://raw.githubusercontent.com/MiSTer-devel/Scripts_MiSTer/master/cifs_mount.sh
+* https://raw.githubusercontent.com/MiSTer-devel/Scripts_MiSTer/master/cifs_umount.sh
+
+Or download them to your MiSTer directly.  SSH to your MiSTer as "root" (password by default is "1").  And then:
+
+```
+cd /media/fat/Scripts
+mv cifs_mount.sh cifs_mount.sh.bak
+mv cifs_umount.sh cifs_umount.sh.bak
+wget https://raw.githubusercontent.com/MiSTer-devel/Scripts_MiSTer/master/cifs_mount.sh
+wget https://raw.githubusercontent.com/MiSTer-devel/Scripts_MiSTer/master/cifs_umount.sh
+chmod a+x cifs*sh
+```
+
+Edit the following configuration lines in the `cifs_mount.sh` scripts.  You'll need to substitute in the right IP address and password.  You can do this either by editing the script elsewhere and copying it over, or SSH in and run
+
+```
+cd /media/fat/Scripts
+nano cifs_mount.sh
+```
+
+Navigate with the arrow keys on your keyboard and edit as you wish.  When complete, press:
+* Control + X to exit
+* It will ask at the bottom of the screen : `Save modified buffer?`.  Press `y` for yes.
+* It will ask at the bottom of the screen: `File Name to Write: cifs_mount.sh`. Press `enter` to confirm. 
+* You will drop back to the command prompt with the file saved.
+
+Use the following values inside your cifs_mount.sh file.  You'll need to scroll down past the changelog to the section `=== USER OPTIONS===`.  For the "ipaddress" part below, substitute in your RetroNAS device's IP address.  The NetBIOS name `retrosmb` should work too, and is convenient if your RetroNAS device changes IP address due to DHCP. 
 
 ```
 SERVER="ipaddress"
