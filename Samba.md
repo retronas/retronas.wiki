@@ -93,4 +93,4 @@ RetroNAS enables the following protocols, algorithms, tools and APIs, many of wh
 * NTLM (NT LAN Manager).  A family of authentication systems/protocols for older versions of Windows and SMB.  These have been long disabled due to security weaknesses, but enabling them allows much older versions of Windows SMB clients to connect and authenticate
   * https://en.wikipedia.org/wiki/NT_LAN_Manager
 * LANMAN (LAN Manager) has, a password hashing algorithm used in much older versions of Windows.  Very weak and easily broken. 
-  * https://en.wikipedia.org/wiki/LAN_Manager
+  * https://en.wikipedia.org/wiki/LAN_Manager#Password_hashing_algorithm
