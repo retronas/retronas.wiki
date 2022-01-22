@@ -7,7 +7,7 @@ ps3netsrv is an open source server designed to share files with a PlayStation 3 
 It is provided by the AldosTools team, as part of the webMANMOD homebrew addons for PlayStation 3:
 * https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv
 
-Sony PlayStation 3 hardware and official firmware risks being unusable after PS3 online services shut down.  Time and date on PS3 consoles can only be set by connecting to Sony online servers (cannot be set via traditional NTP style services, nor manually as the end user can't write to the protected PS3 system.  In addition, PS3s with faulty optical drives become unusable.  ps3netsrv allows game owners to access their games via network shares even after Sony Online services have been turned off, or optical drive hardware has failed.
+Custom firmware on a PS3, along with ps3netsrv, allows game owners to access their games via network shares even after Sony Online services have been turned off, or optical drive hardware has failed.
 
 ## Installation
 
@@ -51,7 +51,7 @@ You can optionally configure this in 2 ways:
 Directly from your PlayStation 3:
 * open MultiMan
 * Navigate to Settings -> Network Servers
-* Select /net_host0 from the list, enable it, and set the IP address to that of your RetroNAS, leaving the port as default.
+* Select /net_host0 from the list, enable it, and set the IP address to that of your RetroNAS, leaving the port as default. Name it anything you like. 
 
 or
 
@@ -62,13 +62,23 @@ Enable webmanMOD, use a computer/phone to browse to your PS3's IP address via a 
 
 Ensure to refresh content (or configure the system to refresh content on reboot), and if you've placed the correct image types in the correct folders, games and software will appear on the PS3 ready to use directly off RetroNAS. 
 
+## Ripping games
+
+With MultiMan installed on your PS3, and ps3netsrv configured, you can back up your PS3 discs over the network directly.  Load multiman, and then insert your physical disc into the PS3 and wait for it to appear in the games menu.  Highlight it, press Triangle on the controller, and select "Make ISO".  Multiman will ask if you want to write the ISO to the local hard disk or a network server.  Simply select the network server in the list. 
+
 ## Performance
 
 You can use WiFi, however it will be VERY slow. The PS3 shipped with an 802.11g WiFi chip with a theoretical maximum of 54 Mbit/s (~5 MB/s), although in reality speeds are about half that. Conversely its wired Ethernet port is Gigabit (1000 Mbit/s, ~100 MB/s) spec, although maximum speeds are somewhat lower in reality, they are still much faster than WiFi (and faster than the PS3 optical drive too).
 
-The latest version of MultiMan and webMAN-MOD will always have the latest software PS3-side, so ensure you have these installed on your PS3.
+Some numbers:
 
-RetroNAS installs the latest official release via the GitHub virtual URL:
-* https://github.com/aldostools/webMAN-MOD/releases/latest
+* PS3's internal optical drive in Blu-ray mode by spec is 2X, with a maximum read speed of 72 Mbit/s (8.58 MB/s)
+* PS3's internal optical drive in DVD mode by spec is 8X, with a maximum read speed of 86.4 Mbit/s (10.3 MB/s)
+* PS3's internal hard disk is SATA1 1.5 Gbit/s (150 MB/s)
+* PS3's internal Ethernet adaptor is 1 Gbit/s (100 MB/s)
+* Dumping a physical Blu-ray disk to an ISO image over the network, maximum speed was 10 MB/s (capped by the optical drive)
+* Using FTP to copy an ISO from the internal HDD over, I achieved around 300 Mbit/s (30 MB/s), which seems the be the real-world limit of a 2.5" 500GB spindle HDD inside a PS3
+* Loading various games and watching peak network speeds, the data loads seem to hit around 400-500 Mbit/s (40-50 MB/s)
+* Using the PS3's Internet browser to download a large file, network speeds seem to hit around 600-800 Mbit/s (60-80 MB/s)
 
-To update this, simply re-run "Install things" -> "ps3netsrv", and the newest available version as per that link will be downloaded, compiled and installed. 
+Network load times are certainly faster than optical drive, and likewise seek times are far lower.  However it is likely that an internal SSD drive, even at SATA1 limits, could offer slightly faster speeds, with the disadvantage of space limitations.  Larger spindle drives in the 4TB+ range can easily push over the 1 Gbit/s (100 MB/s) speeds of both the RPi4 and PS3 Gigabit Ethernet ports, be USB3 attached to the RPi4 (5 Gbit/s | 500 MB/s), and offer comparable speeds to an internal SATA1 SSD with far more space.
