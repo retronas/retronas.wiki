@@ -7,6 +7,7 @@ Samba is an open source implementation of the family of protocols spanning acros
 * NetBIOS (Network Basic Input/Output System)
 * SMB (Server Message Block)
 * CIFS (Common Internet File System)
+* WINS (Windows Internet Name Service)
 
 Versions of SMB and CIFS span from the original early versions of LANMan and Windows for Workgroups developed between 1983 and 1992, and mass-market available as SMBv1 in Windows 95 and 98, right through to the current SMB 3.1.1 available in modern Windows 11.
 
@@ -81,3 +82,15 @@ The default username for all RetroNAS shares is "pi", which is the default usern
 
 It's advised to manually sync the user that all RetroNAS shares are exported as (defaulted to "pi", the default RPiOS user) so that RPiOS/Llinux and Samba match.  You can use either the `passwd` command from the RPiOS command line, or [Cockpit](Cockpit) to set the Linux password, and browse to "Global Configuration" -> "Configure RetroNAS Password" to set the SMB password.
 
+## Items enabled
+
+RetroNAS enables the following protocols, algorithms, tools and APIs, many of which are extremely insecure, but necessary for older systems to work:
+* WINS (Windows Internet Name Service).  This is offered via the "nmbd" server (Samba NMB Daemon), often labelled "netbios-ns".  It uses TCP and UDP port 137 to convert hostnames to IPs for older Windows clients (deprecated in newer systems)
+  * https://en.wikipedia.org/wiki/Windows_Internet_Name_Service
+* NetBIOS.  Along with WINS, this is part of nmbd, and is the datagram layer ("netbios-dgm").  This uses TCP and UDP port 138. 
+* SMB over NetBIOS.  This is an older version of SMB that ran on TCP and UDP port 139, labelled "netbios-ss" or NetBIOS Session Service.
+* SMB over TCP.  The modern version of the protocol, runs on TCP 445.
+* NTLM (NT LAN Manager).  A family of authentication systems/protocols for older versions of Windows and SMB.  These have been long disabled due to security weaknesses, but enabling them allows much older versions of Windows SMB clients to connect and autthenticate
+  * https://en.wikipedia.org/wiki/NT_LAN_Manager
+* LANMAN auth (LAN Manager auth), a password hashing algorithm used in much older versions of Windows.  Very weak and easily broken. 
+  * https://en.wikipedia.org/wiki/LAN_Manager
