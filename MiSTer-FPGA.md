@@ -87,3 +87,14 @@ MOUNT_AT_BOOT="true"
 Once saved, on reboot your MiSTer FPGA will take a few seconds to get an IP address from your DHCP server.  Once done, it should automatically mount your CIFS share.  (If not, you can press F12 at the main MiSTer menu, navigate to the "Scripts" folder and run the "mount_cifs.sh" script).
 
 From there, navigate MiSTer cores as normal, and when loading ROM, ISO, BIN/CUE, VHD, etc files through the F12 menus, the contents of your NAS should appear in MiSTer. 
+
+## A note about MiSTer updates
+
+Sometimes MiSTer updates can prevent the cifs_mount.sh script from triggering automatically at boot.  To solve this, log in to your MiSTer via SSH (username "root", password "1"), and manually run the mount script one time:
+
+```
+cd /media/fat/Scripts
+./cifs_mount.sh
+```
+
+Once done, it will modify the MiSTer internal Linux system to re-run the script automatically on boot, as long as the `MOUNT_AT_BOOT="true"` option is set inside cifs_mount.sh (see above for instructions). 
