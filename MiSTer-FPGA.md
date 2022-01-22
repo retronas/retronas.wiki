@@ -68,7 +68,7 @@ nano cifs_mount.sh
 ```
 
 Navigate with the arrow keys on your keyboard and edit as you wish.  When complete, press:
-* Control + X to exit
+* `Control + x` to exit
 * It will ask at the bottom of the screen : `Save modified buffer?`.  Press `y` for yes.
 * It will ask at the bottom of the screen: `File Name to Write: cifs_mount.sh`. Press `enter` to confirm. 
 * You will drop back to the command prompt with the file saved.
