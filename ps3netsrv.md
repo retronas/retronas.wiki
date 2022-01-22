@@ -81,7 +81,7 @@ PS3 hardware by spec:
 
 Some tests:
 * Dumping a physical Blu-ray disk to an ISO image over the network, maximum speed was 10 MB/s (capped by the optical drive)
-* Using FTP to copy an ISO from the internal spindle HDD to a much faster NAS, I achieved around 300 Mbit/s (around 30 MB/s), which seems the be the real-world limit of a 2.5" 500GB spindle HDD inside a PS3 (SSDs would be theoretically faster, up to the approximate 150 MB/s of the SATA1 port)
+* Using FTP to copy an ISO from the internal spindle HDD to a much faster NAS, I achieved around 300 Mbit/s (around 30 MB/s), which seems the be the real-world limit of a 2.5" 500 GB spindle HDD inside a PS3 (SSDs would be theoretically faster, up to the approximate 150 MB/s of the SATA1 port)
 * Loading various games and watching peak network speeds, the data loads seem to hit around 400-500 Mbit/s (40-50 MB/s)
 * Using the PS3's Internet browser to download a large, specially crafted HTML file, network speeds seem to hit around 600-800 Mbit/s (60-80 MB/s)
 
