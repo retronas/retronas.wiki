@@ -90,7 +90,7 @@ RetroNAS enables the following protocols, algorithms, tools and APIs, many of wh
 * NetBIOS.  Along with WINS, this is part of nmbd, and is the datagram layer ("netbios-dgm").  This uses TCP and UDP port 138. 
 * SMB over NetBIOS.  This is an older version of SMB that ran on TCP and UDP port 139, labelled "netbios-ss" or NetBIOS Session Service.
 * SMB over TCP.  The modern version of the protocol, runs on TCP 445.
-* NTLM (NT LAN Manager).  A family of authentication systems/protocols for older versions of Windows and SMB.  These have been long disabled due to security weaknesses, but enabling them allows much older versions of Windows SMB clients to connect and autthenticate
+* NTLM (NT LAN Manager).  A family of authentication systems/protocols for older versions of Windows and SMB.  These have been long disabled due to security weaknesses, but enabling them allows much older versions of Windows SMB clients to connect and authenticate
   * https://en.wikipedia.org/wiki/NT_LAN_Manager
-* LANMAN auth (LAN Manager auth), a password hashing algorithm used in much older versions of Windows.  Very weak and easily broken. 
+* LANMAN (LAN Manager) has, a password hashing algorithm used in much older versions of Windows.  Very weak and easily broken. 
   * https://en.wikipedia.org/wiki/LAN_Manager
