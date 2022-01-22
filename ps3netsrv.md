@@ -85,6 +85,6 @@ Some tests:
 * Loading various games and watching peak network speeds, the data loads seem to hit around 400-500 Mbit/s (40-50 MB/s)
 * Using the PS3's Internet browser to download a large, specially crafted HTML file, network speeds seem to hit around 600-800 Mbit/s (60-80 MB/s)
 
-Peak transfer speeds are difficult to benchmark, as they're either capped by the internal hard disk (where some games can copy data from optical disk to hard disk, for example), or by the peak 128 MB RAM of the PS3, which is filled quite quickly by faster transfer methods. 
+Peak transfer speeds are difficult to benchmark, as they're either capped by the internal hard disk (where some games can copy data from optical disk to hard disk, for example), or by the peak 256 MB RAM of the PS3, which is filled quite quickly by faster transfer methods. 
 
 Network load times are certainly faster than optical drive, and likewise seek times are far lower.  However it is likely that an internal SSD drive, even at SATA1 limits, could offer slightly faster speeds, with the disadvantage of space limitations.  Larger spindle drives in the 4TB+ range can easily push over the 1 Gbit/s (100 MB/s) speeds of both the RPi4 and PS3 Gigabit Ethernet ports, be USB3 attached to the RPi4 (5 Gbit/s | 500 MB/s), and offer comparable speeds to an internal SATA1 SSD with far more space.
