@@ -26,6 +26,12 @@ You will also need to ensure you've installed the FBI package installer on your 
 
 Ensure your console is connected by WiFi to the same network that your RetroNAS device is on.  In the 3DS home screen, navigate to "System Settings".  Within the System Settings menu, click "Internet Settings", then "Connection Settings".  From here, edit an existing connection if needed, or create a new one to connect to your access point.  When the setting is complete and saved, all software on your 3DS/2DS, including homebrew, can use WiFi. 
 
+## Video guide
+
+The following video shows how to install the tools on RetroNAS, launch the FBI installer on your console, scan the QR codes and copy packages to your console:
+
+[![Watch the video](https://img.youtube.com/vi/niKFccWeArY/hqdefault.jpg)](https://youtu.be/niKFccWeArY)
+
 ## Installing the RetroNAS software
 
 To install the RetroNAS component, run RetroNAS, navigate to "Install things" then "Nintendo 3DS QR code generator for FBI Homebrew".
