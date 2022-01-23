@@ -4,10 +4,17 @@
 
 ps3netsrv is an open source server designed to share files with a PlayStation 3 running either homebrew or custom firmware.
 
-It is provided by the AldosTools team, as part of the webMANMOD homebrew addons for PlayStation 3:
+It is provided by the AldosTools team, as part of the webMAN-MOD homebrew addons for PlayStation 3:
 * https://github.com/aldostools/webMAN-MOD/tree/master/_Projects_/ps3netsrv
 
 Custom firmware on a PS3, along with ps3netsrv, allows game owners to access their games via network shares even after Sony Online services have been turned off, or optical drive hardware has failed.
+
+## Video guide
+
+This video demonstrates setting up ps3netsrv, using a pre-modded PS3 with mutliMAN and webMAN-MOD to connect to the share, ripping a genuine physical disc to the network share and then playing it back over the network.
+
+[![Watch the video](https://img.youtube.com/vi/4sIs2zEiytM/hqdefault.jpg)](https://youtu.be/4sIs2zEiytM)
+
 
 ## Installation
 
@@ -42,20 +49,20 @@ Each folder must only contain the matching type of data.  i.e.:
 
 Your PlayStation 3 must be running tools like HEN (Homebrew Enabler) or CFW (Custom Firmware), and must have an IP address on the same network as your RetroNAS.  This guide will not detail those procedures, however many easy to follow guides exist online.
 
-With that in place, download and install MutliMan and webMANMOD on to your PlayStation 3:
+With that in place, download and install multiMAN and webMAN-MOD on to your PlayStation 3:
 * https://store.brewology.com/ahomebrew.php?brewid=24
 * https://github.com/aldostools/webMAN-MOD
 
 You can optionally configure this in 2 ways:
 
 Directly from your PlayStation 3:
-* open MultiMan
+* open mutliMAN
 * Navigate to Settings -> Network Servers
 * Select /net_host0 from the list, enable it, and set the IP address to that of your RetroNAS, leaving the port as default. Name it anything you like. 
 
 or
 
-Enable webmanMOD, use a computer/phone to browse to your PS3's IP address via a web browser:
+Enable webMAN-MOD, use a computer/phone to browse to your PS3's IP address via a web browser:
 * Click the "Setup" button
 * Select the "Scan for content" drop down
 * Tick the first "Scan for LAN games/videos" box, and put in the IP address of your RetroNAS, leaving the port as default. 
@@ -64,9 +71,11 @@ Ensure to refresh content (or configure the system to refresh content on reboot)
 
 ## Ripping games
 
-With MultiMan installed on your PS3, and ps3netsrv configured, you can back up your PS3 discs over the network directly.  Load multiman, and then insert your physical disc into the PS3 and wait for it to appear in the games menu.  Highlight it, press Triangle on the controller, and select "Make ISO".  Multiman will ask if you want to write the ISO to the local hard disk or a network server.  Simply select the network server in the list.
+With multiMAN installed on your PS3, and ps3netsrv configured, you can back up your PS3 discs over the network directly.  Load multiman, and then insert your physical disc into the PS3 and wait for it to appear in the games menu.  Highlight it, press Triangle on the controller, and select "Make ISO".  Multiman will ask if you want to write the ISO to the local hard disk or a network server.  Simply select the network server in the list.
 
 You will be limited by the PS3's optical drive, which can only copy data at around 10MB/s.  Reading the data back via ps3netsrv will be faster, assuming you are connected via wired Ethernet to a RPi4 and have good quality USB3 attached storage (or are running RetroNAS on a faster computer or VM). 
+
+The writing process often breaks on-disk permissions.  To fix this, load RetroNAS, navigate to "Global Configuration" and then "Fix on-disk permissions".  Select the `ps3` folder and hit enter. This will change the on-disk permissions of that folder and all items below it to be usable by all RetroNAS services. 
 
 ## Performance
 
