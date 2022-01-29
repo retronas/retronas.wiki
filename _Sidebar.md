@@ -34,5 +34,6 @@ Tools:
 * [[gogrepo]] Sync your GOG installers
 
 Other:
+* [[Generic ROMs folder]]
 * [[Bugs]]
 * [[Other projects and sites]]
