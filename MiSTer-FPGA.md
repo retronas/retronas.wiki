@@ -20,6 +20,10 @@ Click to watch the instructional video on YouTube (please also watch the [[Samba
 
 [![Watch the video](https://img.youtube.com/vi/OrTctA-5kqk/hqdefault.jpg)](https://youtu.be/OrTctA-5kqk)
 
+## Generic ROMs folder
+
+Please see the notes about the [[Generic ROMs folder]] in RetroNAS. 
+
 ## Install RetroNAS Services
 
 Run RetroNAS, navigate to "Install things" -> "MiSTer FPGA CIFS config".  This will install Samba automatically as a prerequisite.
