@@ -13,6 +13,10 @@ To see a complete video guide covering the entire process of converting a disc g
 
 [![Watch the video](https://img.youtube.com/vi/c3AldDYZ8_k/hqdefault.jpg)](https://youtu.be/c3AldDYZ8_k)
 
+## Generic ROMs folder
+
+Please see the notes about the [[Generic ROMs folder]] in RetroNAS. 
+
 ## RetroNAS server side install
 
 Run RetroNAS and navigate to "Install things" -> "Sony PS2 OpenPS2Loader config".  This will install the prerequisite "Samba" item for you.
