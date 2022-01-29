@@ -11,7 +11,7 @@ The magic sauce is a feature of Linux filesystems (and NTFS too) called "symboli
 
 These enable a fake directory somewhere else in the system to point to another part of the system.  From here, [[Samba]] is specifically configured to follow these links (other tools like [[FTP]] and [[HTTP]] do this natively). 
 
-From here, RetroNAS attempts to built specific layouts for specific systems.  Whether these are tools like [[MiSTer FPGA]] or Recalbox or other tools, their specific layouts can be generated and linked back to RetroNAS' generic ROM folder.
+From here, RetroNAS attempts to built specific layouts for specific systems.  Whether these are tools like [[MiSTer FPGA]] or [[OpenPS2Loader]] or other tools, their specific layouts can be generated and linked back to RetroNAS' generic ROM folder.
 
 This allows for quite a lot of flexibility and space saving, as systems don't need to be doubled-up.  If one emulation/storage/sharing system refers to the "Sony PlayStation 1" as "psx", another as "PSX", another as "ps1", and another as "playstation", there's no need to copy bulky ISO images in to all three.  Placing them in any one of those locations will make them appear immediately in all of the others without any extra copy or spacing wasting required (as well as the generic folder `roms/sony/playstation1` that everything symlinks to). 
 
