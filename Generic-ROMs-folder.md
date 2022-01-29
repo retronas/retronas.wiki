@@ -15,7 +15,7 @@ From here, RetroNAS attempts to built specific layouts for specific systems.  Wh
 
 This allows for quite a lot of flexibility and space saving, as systems don't need to be doubled-up.  If one emulation/storage/sharing system refers to the "Sony PlayStation 1" as "psx", another as "PSX", another as "ps1", and another as "playstation", there's no need to copy bulky ISO images in to all three.  Placing them in any one of those locations will make them appear immediately in all of the others without any extra copy or spacing wasting required (as well as the generic folder `roms/sony/playstation1` that everything symlinks to). 
 
-This can get a little confusing, as the symlinks all look like real folders.  Also doing things like trying to calculate space usage via SMB (say, from a Windows desktop) will often result in incorrect information as Windows counts every version of the files found without understanding that they're symlinks.
+This can get a little confusing, as the symlinks all look like real folders.  Also doing things like trying to calculate space usage via [[Samba]] (say, from a Windows desktop) will often result in incorrect information as Windows counts every version of the files found without understanding that they're symlinks.
 
 If you want to know the real usage of the actual disk you are using with RetroNAS, one of the easiest methods is installing [[Cockpit]], navigating "Storage" and seeing the disk as a whole there.
 
