@@ -10,9 +10,13 @@ All RetroNAS installers run as the "root" (admin) user on your Raspberry Pi in o
 
 ## Video Guides:
 
-Click to watch the main "Installation and overview" video on YouTube:
+This video will show you how to install RetroNAS on Raspberry Pi OS:
 
 [![Watch the video](https://img.youtube.com/vi/T0O-hC0jeIw/hqdefault.jpg)](https://youtu.be/T0O-hC0jeIw)
+
+If you don't have a Raspberry Pi, you can test it in a VM.  Install Debian 11 "Bullseye".  Here's an example guide:
+
+[![Watch the video](https://img.youtube.com/vi/i5VgHflLHNE/hqdefault.jpg)](https://youtu.be/i5VgHflLHNE)
 
 The entire playlist of all RetroNAS videos is available here:
 * https://www.youtube.com/playlist?list=PLyXPSTsxUZq59unni_OlgUBA9oCA4GuaU
