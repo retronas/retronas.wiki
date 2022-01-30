@@ -46,6 +46,10 @@ RetroNAS testing has shown that even with all features enabled on top of a full 
 
 ## PC hardware and Virtual Machines
 
+If you don't have a Raspberry Pi, you can test it in a VM.  Install Debian 11 "Bullseye".  Here's an example guide:
+
+[![Watch the video](https://img.youtube.com/vi/i5VgHflLHNE/hqdefault.jpg)](https://youtu.be/i5VgHflLHNE)
+
 RetroNAS targets Raspberry Pi OS currently based on Debian 11 "Bullseye". There's nothing specific about Raspberry Pi hardware that makes it preferable, so if you wish you can install RetroNAS on any Debian 11 "Bullseye" system, physical or virtual. 
 
 Downloads and machine architectures available here: https://www.debian.org/releases/bullseye/debian-installer/
