@@ -50,4 +50,4 @@ For each item in the list, a link is provided to the specific tool/service docum
 * [MiSTer FPGA](MiSTer-FPGA) specific configuration
 
 ## Nintendo 2DS and 3DS, New Nintendo 2DS and 3DS, with FBI
-* TBA
+* [[3DS QR Codes]]
