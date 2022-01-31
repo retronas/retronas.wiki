@@ -43,9 +43,10 @@ If you are going to use the web based tool [[Cockpit]], you will need to enable 
 sudo passwd root
 ```
 
-Once Raspberry Pi OS is installed and configured, download the RetroNAS installer.  You can either save it in a browser and copy it across via SFTP/SCP, or download it directly on the RPi with the following command:
+Once Raspberry Pi OS is installed and configured, download the RetroNAS installer.  You can either save it in a browser and copy it across via SFTP/SCP, or download it directly on the RPi with the following commands:
 
 ```
+sudo apt install -y curl
 curl -O https://raw.githubusercontent.com/danmons/retronas/main/install_retronas.sh
 ```
 
