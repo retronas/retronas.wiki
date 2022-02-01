@@ -22,3 +22,9 @@ Have an old/vintage/retro computer and wondering how this project can help you?
 * [Supported Clients](Supported-Clients)
 
 RetroNAS authors are entirely grateful to the wider open source computer and console development, preservation and hacking communities, all of whom constantly give away their hard work for free so that we can keep our old hardware alive, and preserve their contents. 
+
+## Video blah blah
+
+In late January 2022, Bob from RetroRGB and myself had a 90 minute chat about RetroNAS.  All the things done so far, all the future plans.  Things have already changed and some of the topics are already either in the works or already added.  But hopefully it gives you an idea of what the project goals are longer term. 
+
+https://www.youtube.com/watch?v=CMZ6YUOtf3s&t=2603s
