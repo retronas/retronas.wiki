@@ -27,4 +27,4 @@ RetroNAS authors are entirely grateful to the wider open source computer and con
 
 In late January 2022, Bob from RetroRGB and myself had a 90 minute chat about RetroNAS.  All the things done so far, all the future plans.  Things have already changed and some of the topics are already either in the works or already added.  But hopefully it gives you an idea of what the project goals are longer term. 
 
-https://www.youtube.com/watch?v=CMZ6YUOtf3s&t=2603s
+[![Watch the video](https://img.youtube.com/vi/CMZ6YUOtf3s/hqdefault.jpg)](https://youtu.be/CMZ6YUOtf3s)
