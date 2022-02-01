@@ -1,5 +1,8 @@
 # Generic ROMs folder
 
+And here's Bob from RetroRGb demonstrating a RetroNAS install, along with the directory symlink features:
+[![Watch the video](https://img.youtube.com/vi/szA-MSabplc/hqdefault.jpg)](https://youtu.be/szA-MSabplc)
+
 RetroNAS intends to be a central storage repository for as many old systems, computers and consoles as possible.
 
 A great challenge that arises from this is that many, many existing systems already exist that define how storage is laid out.  And the last thing we want to do is make [yet another standard](https://m.xkcd.com/927/) that just adds to the noise.
