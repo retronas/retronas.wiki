@@ -14,6 +14,9 @@ This video will show you how to install RetroNAS on Raspberry Pi OS:
 
 [![Watch the video](https://img.youtube.com/vi/T0O-hC0jeIw/hqdefault.jpg)](https://youtu.be/T0O-hC0jeIw)
 
+And here's Bob from RetroRGb demonstrating an install too, along with the directory symlink features:
+[![Watch the video](https://img.youtube.com/vi/szA-MSabplc/hqdefault.jpg)](https://youtu.be/szA-MSabplc)
+
 The entire playlist of all RetroNAS videos is available here:
 * https://www.youtube.com/playlist?list=PLyXPSTsxUZq59unni_OlgUBA9oCA4GuaU
 
