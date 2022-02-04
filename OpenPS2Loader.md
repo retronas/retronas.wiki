@@ -4,7 +4,7 @@
 
 OpenPS2Loader ("OPL2") is an open source homebrew application for the Sony PlayStation 2 that allows custom loading of applications and games from optical discs, hard drives, USB drives and network locations via SMB.
 
-The project is available here:
+The project is available here. It is in active development, so please ensure you are using the latest version:
 * [https://github.com/ps2homebrew/Open-PS2-Loader](https://github.com/ps2homebrew/Open-PS2-Loader)
 
 ## Video guide
@@ -63,7 +63,7 @@ Once the ISO image is created, copy it to either the `CD` or `DVD` folder under 
 
 ## PlayStation 2 client install
 
-You will need a PlayStation 2 that can boot OpenPS2Loader (see the [official OPL2 GitHub](https://github.com/ps2homebrew/Open-PS2-Loader) for guides).
+You will need a PlayStation 2 that can boot OpenPS2Loader (see the [official OPL2 GitHub](https://github.com/ps2homebrew/Open-PS2-Loader) for guides). Please note that OpenPS2Loader is in active development.  If you find any problems with speed or performance, first make sure you are using the latest stable release. Failing that, test the latest beta to see if your specific game is fixed.
 
 Once OpenPS2Loader is booted, press the Start button to bring up the configuration menu, then navigate to "Settings".
 
