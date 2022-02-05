@@ -15,7 +15,7 @@ Multi-system protocols:
 * [[FTP]]
 * [[Telnet]]
 * [[ZeroConf, Bonjour, Avahi]]
-
+* [[TNFS]] Atari 8-bit and ZX Spectrum
 
 Specific system configurations:
 * [[Supported Clients]]
@@ -24,7 +24,6 @@ Specific system configurations:
 * [[XBox360]]
 * [[MiSTer FPGA]]
 * [[3DS QR codes]] Nintendo 3DS and 2DS
-* [[TNFS]] Atari 8-bit and ZX Spectrum
 
 Services:
 * [[WebOne]] Web Proxy
