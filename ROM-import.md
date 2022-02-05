@@ -5,6 +5,9 @@
 This tool uses [Frédéric Mahé's](https://github.com/frederic-mahe) python scripts, which in turn use [Smokemonster's](https://github.com/SmokeMonsterPacks) SMBD ("Source Material DataBase") files.  See the project here:
 * https://github.com/frederic-mahe/Hardware-Target-Game-Database
 
+See the currently supported SMDBs here (although not all of these are used by RetroNAS yet. These will be added as more testing continues):
+* https://github.com/frederic-mahe/Hardware-Target-Game-Database/tree/master/EverDrive%20Pack%20SMDBs
+
 These files are meticulously curated by Smokemonster and other contributors to catalogue an enormous volume of video gaming history (I like to call this "video game archaeology"). Each entry is named correctly, and has numerous checksums (mathematically generated "digital fingerprints") of each title.  This ensures that if a file you have matches the database entry perfectly, it will be renamed and copied to a correct location on-disk.
 
 If the filesystem below supports it, the files are copied using "hard links". These are a clever way to allow a single chunk of data on-disk to be referenced by multiple file locations.  The end result is that it can appear like the file exists in several places, but only takes up space once.
@@ -37,7 +40,7 @@ If you don't need the contents of the `romimport` folder, feel free to delete fi
 
 The tool will never over-write existing games.  If you find some of the ROMs aren't imported, there are several possibilities:
 
-1) The system in question hasn't been added to the tool yet (please submit an issue in GitHub)
+1) The system in question hasn't been added to the tool yet within RetroNAS (please submit an issue in GitHub)
 
 2) The specific game/title exists but isn't in the SMDB (if this is a commercially released game, that's quite unlikely.  If it's homebrew or a hacked game, it might be likely).
 
