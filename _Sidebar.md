@@ -29,6 +29,7 @@ Services:
 * [[WebOne]] Web Proxy
 * [[Cockpit]] Web management
 * [[Syncthing]]
+* [[ROM import]]
 
 Tools:
 * [[gogrepo]] Sync your GOG installers
