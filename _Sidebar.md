@@ -24,6 +24,7 @@ Specific system configurations:
 * [[XBox360]]
 * [[MiSTer FPGA]]
 * [[3DS QR codes]] Nintendo 3DS and 2DS
+* [[TNFS]] for ZX Spectrum
 
 Services:
 * [[WebOne]] Web Proxy
