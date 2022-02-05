@@ -26,7 +26,7 @@ The installer will create the [[Generic ROMs folder]] titled `roms` in the top l
 
 ## Usage
 
-The tools do support zipped ROMs (files ending in the `.zip` extension), however for best results leave your files uncompressed. (Advanced users - consider using BtrFS as your file system and forcing compression at the filesystem mount level.  A detailed instruction page on this will be available in the future).
+The tools do support zipped ROMs (files ending in the ".zip" extension), however for best results leave your files uncompressed. (Advanced users - consider using BtrFS as your file system and forcing compression at the filesystem mount level.  A detailed instruction page on this will be available in the future).
 
 Copy your "unorganised" ROMs into the `romimport` folder in the top level of your RetroNAS device.  You can use any copy method you like - [[Samba]], [[Netatalk]], [[FTP]], SFTP/SCP, etc.  Filenames don't matter, as the tools match on checksum ("digital fingerprint").
 
