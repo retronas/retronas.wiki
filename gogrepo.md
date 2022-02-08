@@ -15,6 +15,12 @@ More information can be found here:
 gogrepo is a Python script that allows you to back up your entire GOG library, written by GitHub user "Eddie3", and can be found here:
 * https://github.com/eddie3/gogrepo
 
+## Video guide:
+
+This video guide demonstrates the steps require to authenticate with GOG and download your purchased games for offline, DRM-free backup. 
+
+[![Watch the video](https://img.youtube.com/vi/Ah-bp8jY3P0/hqdefault.jpg)](https://youtu.be/Ah-bp8jY3P0)
+
 ## Install
 
 Navigate to "Install things" and choose "gogrepo".
