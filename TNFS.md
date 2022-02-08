@@ -2,9 +2,12 @@
 
 TNFS, or "Tiny Network File System" is a lightweight network file system designed to have less overhead than modern protocols and be more compatible with 8-bit computers, such as the ZX Spectrum and Atari 8 Bit machines.
 
-Read more about the project here:
-* https://fujinet.online/
+For ZX Spectrum, you'll need Spectranet hardware to connect your device to a network. See more here:
+* https://www.bytedelight.com/?page_id=3515
 * https://spectrum.alioth.net/doc/index.php/Main_Page
+
+For Atari 8-bit users, you'll need FujiNet hardware to connect your device to a network.  See more here:
+* https://fujinet.online/
 * https://github.com/FujiNetWIFI/spectranet
 
 ## Install
@@ -21,4 +24,7 @@ By default the service exports your entire RetroNAS top level directory, and run
 
 The service listens on both TCP and UDP port 16384 on all IPs on your RetroNAS device.
 
-Client systems connection and usage - TBA.
+Client systems connection and usage can be found on the relevant hardware manufacturer's pages.
+
+More FujiNet documentation here:
+* https://github.com/FujiNetWIFI/fujinet-platformio/wiki/FujiNet-Quickstart-Guide#tnfs-host-list
