@@ -64,31 +64,36 @@ wget https://raw.githubusercontent.com/MiSTer-devel/Scripts_MiSTer/master/cifs_u
 chmod a+x cifs*sh
 ```
 
-Edit the following configuration lines in the `cifs_mount.sh` scripts.  You'll need to substitute in the right IP address and password.  You can do this either by editing the script elsewhere and copying it over, or SSH in and run
+Edit the following configuration lines in the `cifs_mount.ini` scripts.  You'll need to substitute in the correct IP address, username and password for your RetroNAS setup. You can do this either by editing the ini elsewhere and copying it over, or SSH in and run
 
 ```
 cd /media/fat/Scripts
-nano cifs_mount.sh
+nano cifs_mount.ini
 ```
 
 Navigate with the arrow keys on your keyboard and edit as you wish.  When complete, press:
 * `Control + x` to exit
 * It will ask at the bottom of the screen : `Save modified buffer?`.  Press `y` for yes.
-* It will ask at the bottom of the screen: `File Name to Write: cifs_mount.sh`. Press `enter` to confirm. 
+* It will ask at the bottom of the screen: `File Name to Write: cifs_mount.ini`. Press `enter` to confirm. 
 * You will drop back to the command prompt with the file saved.
 
-Use the following values inside your cifs_mount.sh file.  You'll need to scroll down past the changelog to the section `=== USER OPTIONS===`.  For the "ipaddress" part below, substitute in your RetroNAS device's IP address.  The NetBIOS name `retrosmb` should work too, and is convenient if your RetroNAS device changes IP address due to DHCP. 
+Use the following values inside your cifs_mount.ini file. For the "ipaddress" part below, substitute in your RetroNAS device's IP address or you may use the NetBIOS name `retrosmb`. This is convenient if your RetroNAS device changes IP address due to DHCP. 
 
 ```
 SERVER="ipaddress"
 SHARE="mister"
-USER="pi"
+USERNAME="pi"
 PASSWORD="yourpipassword"
 WAIT_FOR_SERVER="true"
 MOUNT_AT_BOOT="true"
 ```
 
-Once saved, on reboot your MiSTer FPGA will take a few seconds to get an IP address from your DHCP server.  Once done, it should automatically mount your CIFS share.  (If not, you can press F12 at the main MiSTer menu, navigate to the "Scripts" folder and run the "mount_cifs.sh" script).
+Optionally you may add an additional option to the `cifs_mount.ini` file to minimise the amount you need to navigate to load games
+```
+LOCAL_DIR="games"
+```
+
+Once saved, on reboot your MiSTer FPGA will take a few seconds to get an IP address from your DHCP server.  Once done, it should automatically mount your CIFS share.  (If not, you can press F12 at the main MiSTer menu, navigate to the `Scripts` folder and run the `cifs_mount.sh` script).
 
 From there, navigate MiSTer cores as normal, and when loading ROM, ISO, BIN/CUE, VHD, etc files through the `F12` menus, the contents of your NAS should appear in MiSTer. 
 
@@ -96,11 +101,11 @@ The latest version of the MiSTer supplied scripts should put everything under `/
 
 ## A note about MiSTer updates
 
-Sometimes MiSTer updates can prevent the cifs_mount.sh script from triggering automatically at boot.  To solve this, log in to your MiSTer via SSH (username "root", password "1"), and manually run the mount script one time:
+Sometimes MiSTer updates can prevent the `cifs_mount.sh` script from triggering automatically at boot.  To solve this, log in to your MiSTer via SSH (username "root", password "1"), and manually run the mount script one time:
 
 ```
 cd /media/fat/Scripts
 ./cifs_mount.sh
 ```
 
-Once done, it will modify the MiSTer internal Linux system to re-run the script automatically on boot, as long as the `MOUNT_AT_BOOT="true"` option is set inside cifs_mount.sh (see above for instructions). 
+Once done, it will modify the MiSTer internal Linux system to re-run the script automatically on boot, as long as the `MOUNT_AT_BOOT="true"` option is set inside `cifs_mount.ini` (see above for instructions). 
