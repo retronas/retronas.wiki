@@ -2,9 +2,32 @@
 
 This list of supported clients is incomplete. If you find other systems that work well with RetroNAS, please contact the authors.
 
-For each item in the list, a link is provided to the specific tool/service documentation
+For each item in the list, a link is provided to the specific tool/service documentation. In manufacturer alphabetical order:
 
-## MS-DOS 5.x - 7.x, FreeDOS 1.x
+## Apple Classic Mac OS 8 - 9
+* [Netatalk](Netatalk) - AFP (Apple Filing Protocol)
+* [FTP](FTP) - File Transfer Protocol
+* [HTTP](HTTP) - Hyper Text Transfer Protocol
+* [WebOne](WebOne) - HTTP 1.x proxy for web browsing on old browsers
+
+## Apple MacOSX 10.0 - 10.15
+* [Netatalk](Netatalk) - AFP (Apple Filing Protocol)
+* [Samba](Samba) - LANman, SMB, CIFS file sharing
+* [OpenSSH](OpenSSH) - SSH, SFTP and SCP remote access and file sharing
+* [FTP](FTP) - File Transfer Protocol
+* [HTTP](HTTP) - Hyper Text Transfer Protocol
+* [WebOne](WebOne) - HTTP 1.x proxy for web browsing on old browsers
+
+## Apple macOS 11 - 12
+* [Samba](Samba) - LANman, SMB, CIFS file sharing
+* [OpenSSH](OpenSSH) - SSH, SFTP and SCP remote access and file sharing
+* [FTP](FTP) - File Transfer Protocol
+* [HTTP](HTTP) - Hyper Text Transfer Protocol
+
+## Atari 8-bit
+* [[TNFS]]
+
+## Microsoft MS-DOS 5.x - 7.x, FreeDOS 1.x
 * [EtherDFS](EtherDFS) - lightweight layer2 file sharing for MS-DOS
 * [Samba](Samba) - LANman, SMB, CIFS file sharing
 * [FTP](FTP) - File Transfer Protocol
@@ -18,25 +41,15 @@ For each item in the list, a link is provided to the specific tool/service docum
 * [WebOne](WebOne) - HTTP 1.x proxy for web browsing on old browsers
 * [Telnet](Telnet) - Legacy remote access terminal/CLI connection
 
-## Classic Mac OS 8 - 9
-* [Netatalk](Netatalk) - AFP (Apple Filing Protocol)
-* [FTP](FTP) - File Transfer Protocol
-* [HTTP](HTTP) - Hyper Text Transfer Protocol
-* [WebOne](WebOne) - HTTP 1.x proxy for web browsing on old browsers
-
-## MacOSX 10.0 - 10.15
-* [Netatalk](Netatalk) - AFP (Apple Filing Protocol)
+## MiSTer FPGA
 * [Samba](Samba) - LANman, SMB, CIFS file sharing
-* [OpenSSH](OpenSSH) - SSH, SFTP and SCP remote access and file sharing
-* [FTP](FTP) - File Transfer Protocol
-* [HTTP](HTTP) - Hyper Text Transfer Protocol
-* [WebOne](WebOne) - HTTP 1.x proxy for web browsing on old browsers
+* [MiSTer FPGA](MiSTer-FPGA) specific configuration
 
-## macOS 11 - 12
-* [Samba](Samba) - LANman, SMB, CIFS file sharing
-* [OpenSSH](OpenSSH) - SSH, SFTP and SCP remote access and file sharing
-* [FTP](FTP) - File Transfer Protocol
-* [HTTP](HTTP) - Hyper Text Transfer Protocol
+## Nintendo 2DS and 3DS, New Nintendo 2DS and 3DS, with FBI
+* [[3DS QR Codes]]
+
+## Sinclair ZX Spectrum
+* [[TNFS]]
 
 ## Sony PlayStation 2 with OpenPS2Loader
 * [Samba](Samba) - LANman, SMB, CIFS file sharing
@@ -44,10 +57,3 @@ For each item in the list, a link is provided to the specific tool/service docum
 
 ## Sony PlayStation 3 with CFW/HEN and MultiMan or webMAN-MOD
 * [ps3netsrv](ps3netsrv) - PlayStation 3 file streaming
-
-## MiSTer FPGA
-* [Samba](Samba) - LANman, SMB, CIFS file sharing
-* [MiSTer FPGA](MiSTer-FPGA) specific configuration
-
-## Nintendo 2DS and 3DS, New Nintendo 2DS and 3DS, with FBI
-* [[3DS QR Codes]]
