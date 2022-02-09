@@ -30,6 +30,7 @@ Services:
 * [[Cockpit]] Web management
 * [[Syncthing]]
 * [[ROM import]]
+* [[TCPser]]
 
 Tools:
 * [[gogrepo]] Sync your GOG installers
