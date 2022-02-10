@@ -24,6 +24,7 @@ Specific system configurations:
 * [[XBox360]]
 * [[MiSTer FPGA]]
 * [[3DS QR codes]] Nintendo 3DS and 2DS
+* [[FSP]] Nintendo GameCube
 
 Services:
 * [[WebOne]] Web Proxy
