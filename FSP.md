@@ -24,16 +24,45 @@ Swiss sees frequent updates from its authors, with constant improvements to feat
 
 You will need to place ISO images (other image types won't work) into your [[Generic ROMs folder]] under the location `roms/nintendo/gamecube/iso`.  A top level directory named `gamecube/swiss/games` also exists as a symlink back to the [[Generic ROMs folder]], and can be used as well. You can place games here from a computer via protocols such as [[Samba]], [[Netatalk]], [[FTP]], etc.
 
+Optionally, you can buy a third party device that plugs into your memory card slot, and allows you to plug in an SD card storage device (or MicroSD within a MicroSD-to-SD converter).  Format this as FAT32, and it can be used to store settings for Swiss and remember settings after power off.
+
+Similarly you can purchase an SD2SP2 device, which allows a MicroSD card to plug in to your Serial Port 2 on the underside of your GameCube.  Likewise, this can be used to store Swiss configuration data after power off.
+
+It is recommended to invest in one of these SD card options, as having your 
+
 ## Installation
 
-Run `sudo /opt/retronas/retronas.sh`, navigate to "Install things..." and choose "37 Nintendo GameCube + Swiss FSP server".  
+Run `sudo /opt/retronas/retronas.sh`, navigate to "Install things..." and choose "37 Nintendo GameCube + Swiss FSP server".
+
+Take note of your RetroNAS IP address.  You will need it later.
 
 This install compiles the FSP daemon (service) from source code, and can take a few minutes on older hardware or a Raspberry Pi.
 
 ## Usage
 
+### General hardware
+
+Ensure your Broadband Adapter (DOL-015) is plugged in to the GameCube's Serial Port 1, and you have connected an Ethernet cable to your household network.
+
+You will need a DHCP server on your network to provide an IP address to the GameCube.  RetroNAS does not yet provide this functionality (it is planned for the future), however most household Internet gateways/routers include a DHCP server for your local computers and phones to obtain an internal IP address and share Internet access.
+
 ### Inside Swiss
 
 This documentation is accurate to Swiss 0.6 / r1243, and may change in future versions of Swiss.
 
-Boot Swiss, 
+Boot Swiss, and by default it will display the contents of either "dvd:/" if you don't have an SD card installed, or "sda:/" if you do have a FAT32 formatted SD card installed.
+
+Press the B (red) button on your controller, and then select the gear icon at the bottom of the screen.
+
+Navigate to "Network Settings (2/5)" and set "Init network at startup" to "Yes".
+
+Note, we are setting up "FSP" here, NOT "FTP" or "SMB". Those other two protocols cannot be used for game booting, only file management.
+
+On the same page, scroll to "FSP Host IP" and set this to the IP address of your RetroNAS.
+
+On the same page, scroll to "FSP Port" and set this to `2121`.
+
+Navigate to "Save & Exit" and select with A (green button).  Note that if you don't have an SD card installed, you may get an error that the config could not be saved, however it will apply to the running Swiss instance.
+
+
+
