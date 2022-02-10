@@ -38,4 +38,5 @@ Tools:
 Other:
 * [[Generic ROMs folder]]
 * [[Bugs]]
+* [[Testing RetroNAS]]
 * [[Other projects and sites]]
