@@ -68,7 +68,7 @@ Once back in the main Swiss menu, press B (red button), and navigate to the ejec
 
 Navigate to "File Service Protocol".  Note the name - do not get confused with "File Transfer Protocol".  With "File Service Protocol" you should see a note saying "Supports Game Boot".  Press A (green button).
 
-You will see a message saying "Intializing Network".  Your GameCube will now attempt to enable the Broadband Adaptor, fetch an IP address via DHCP, and connect to the FSP share.  If successful, you should see a list of games matching the ISO files you placed in the folder mentioned above.
+You will see a message saying "Intializing Network".  Your GameCube will now attempt to enable the Broadband Adaptor, fetch an IP address via DHCP, and connect to the FSP share.  If successful, you should see three folders: `games` (where your games are located, linking back to the [[Generic ROMs folder]]), `swiss` (reserved for internal Swiss configuration), and `tmp` (system reserved for file operations).
 
 ### Manual config file editing
 
@@ -101,4 +101,4 @@ Ensure your GameCube's Broadband Adaptor (DOL-015) is plugged into a network swi
 
 Once in the main Swiss menu (which should show the contents of "sda:/", press B (red button), and navigate to the eject icon on the bottom-right of the screen. 
 
-Navigate to "File Service Protocol".  Note the name - do not get confused with "File Transfer Protocol".  With "File Service Protocol" you should see a note saying "Supports Game Boot".  Press A (green button).  You should see a list of the games you copied to the folder mentioned above. 
+Navigate to "File Service Protocol".  Note the name - do not get confused with "File Transfer Protocol".  With "File Service Protocol" you should see a note saying "Supports Game Boot".  Press A (green button).   If successful, you should see three folders: `games` (where your games are located, linking back to the [[Generic ROMs folder]]), `swiss` (reserved for internal Swiss configuration), and `tmp` (system reserved for file operations).
