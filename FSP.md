@@ -17,18 +17,18 @@ Swiss allows booting of GameCube ISO images via FSP using a Nintendo GameCube Br
 For this to work, you will need a Nintendo Gamecube, configured to be able to boot Swiss. For more information (including how to boot Swiss), please see the Swiss project page:
 * https://github.com/emukidid/swiss-gc
 
-You will need a Nintendo GameCube Broadband Adapter (the Ethernet version, product number DOL-015). The Nintendo GameCube Modem Adapter (phone/dial-up, product number DOL-12) will not work.  For more information on that device, see this page:
+You will need a Nintendo GameCube Broadband Adapter (the Ethernet version, product number DOL-015). The Nintendo GameCube Modem Adapter (phone/dial-up, product number DOL-012) will not work.  For more information on that device, see this page:
 * https://www.gc-forever.com/wiki/index.php?title=Broadband_Adapter
 
 Swiss sees frequent updates from its authors, with constant improvements to features and game compatibility.  Always ensure you are running the latest release to ensure all features work, and that you have the most recent fixes to all parts of Swiss, including the most recent fixes for FSP support as well as general game compatibility. 
 
 You will need to place ISO images (other image types won't work) into your [[Generic ROMs folder]] under the location `roms/nintendo/gamecube/iso`.  A top level directory named `gamecube/swiss/games` also exists as a symlink back to the [[Generic ROMs folder]], and can be used as well. You can place games here from a computer via protocols such as [[Samba]], [[Netatalk]], [[FTP]], etc.
 
-Optionally, you can buy a third party device that plugs into your memory card slot, and allows you to plug in an SD card storage device (or MicroSD within a MicroSD-to-SD converter).  Format this as FAT32, and it can be used to store settings for Swiss and remember settings after power off.
+Optionally, you can buy a third party device that plugs into your memory card slot, and allows you to plug in an SD card storage device (or MicroSD within a MicroSD-to-SD converter).  Format this as FAT32, and it can be used to store settings for Swiss and remember settings after power off. These devices can be purchased cheaply from Amazon, AliExpress or eBay.
 
 Similarly you can purchase an SD2SP2 device, which allows a MicroSD card to plug in to your Serial Port 2 on the underside of your GameCube.  Likewise, this can be used to store Swiss configuration data after power off.
 
-It is recommended to invest in one of these SD card options, as having your 
+It is recommended to invest in one of these SD card options, as saving your config to SD dramatically speeds up loading games after every power cycle. 
 
 ## Installation
 
@@ -64,5 +64,41 @@ On the same page, scroll to "FSP Port" and set this to `2121`.
 
 Navigate to "Save & Exit" and select with A (green button).  Note that if you don't have an SD card installed, you may get an error that the config could not be saved, however it will apply to the running Swiss instance.
 
+Once back in the main Swiss menu, press B (red button), and navigate to the eject icon on the bottom-right of the screen. 
 
+Navigate to "File Service Protocol".  Note the name - do not get confused with "File Transfer Protocol".  With "File Service Protocol" you should see a note saying "Supports Game Boot".  Press A (green button).
 
+You will see a message saying "Intializing Network".  Your GameCube will now attempt to enable the Broadband Adaptor, fetch an IP address via DHCP, and connect to the FSP share.  If successful, you should see a list of games matching the ISO files you placed in the folder mentioned above.
+
+### Manual config file editing
+
+You can manually edit the Swiss config file saved to an SD card if you wish (the Swiss interface can be used as per instructions above, and saved to the config file instead if you prefer).
+
+Firstly, connect your SD / MicroSD card to your computer.  If you have an SD card reader slot, use that.  Otherwise cheap USB SD card readers can be purchased.
+
+If your SD / MicroSD card for Swiss is brand new, you can format it as FAT32 and create a `swiss` (lower case) folder in the top level.  Underneath this, create a `settings` folder (lower case), so that the full file structure is `swiss/settings`.  Within this settings folder, create a plain text file named `global.ini`.
+
+If your SD / MicroSD card for Swiss has already been used previously and you've previously saved other Swiss settings, you will find this file in the same path: `swiss/settings/global.ini` on your card.
+
+The parts of the file you need at the very least are as follows, but replace "XXX.XXX.XXX.XXX" with your RetroNAS device's IP address:
+
+```
+# Swiss Configuration File!
+# Anything written in here will be lost!
+
+#!!Swiss Settings Start!!
+InitNetwork=Yes
+FSPHostIP=XXX.XXX.XXX.XXX
+FSPPort=2121
+#!!Swiss Settings End!!
+```
+
+If the file exists already, only edit the items needed.  They should be already in the config file, but with blank configurations after them.
+
+Save and exit the `global.ini` file.
+
+Ensure your GameCube's Broadband Adaptor (DOL-015) is plugged into a network switch, and that you have a DHCP server on the same network.Plug the SD card into your GameCube and boot Swiss.  You'll see a message saying "Intializing Network".
+
+Once in the main Swiss menu (which should show the contents of `sda:/`, press B (red button), and navigate to the eject icon on the bottom-right of the screen. 
+
+Navigate to "File Service Protocol".  Note the name - do not get confused with "File Transfer Protocol".  With "File Service Protocol" you should see a note saying "Supports Game Boot".  Press A (green button).  You should see a list of the games you copied to the folder mentioned above. 
