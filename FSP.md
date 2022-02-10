@@ -24,7 +24,7 @@ Swiss sees frequent updates from its authors, with constant improvements to feat
 
 You will need to place ISO images (other image types won't work) into your [[Generic ROMs folder]] under the location `roms/nintendo/gamecube/iso`.  A top level directory named `gamecube/swiss/games` also exists as a symlink back to the [[Generic ROMs folder]], and can be used as well. You can place games here from a computer via protocols such as [[Samba]], [[Netatalk]], [[FTP]], etc.
 
-Optionally, you can buy a third party device that plugs into your memory card slot, and allows you to plug in an SD card storage device (or MicroSD within a MicroSD-to-SD converter).  Format this as FAT32, and it can be used to store settings for Swiss and remember settings after power off. These devices can be purchased cheaply from Amazon, AliExpress or eBay.
+Optionally, you can buy a third party device that plugs into your memory card slot, and allows you to plug in an SD card storage device (or MicroSD within a MicroSD-to-SD converter).  Format this as FAT32, and it can be used to store settings for Swiss and remember settings after power off. These devices can be purchased cheaply from [Amazon](https://www.amazon.com/s?k=gamecube+sd+card), [AliExpress](https://www.aliexpress.com/wholesale?SearchText=gamecube+sd+card) or [eBay](https://www.ebay.com/sch/i.html?_nkw=gamecube+sd+card).
 
 Similarly you can purchase an SD2SP2 device, which allows a MicroSD card to plug in to your Serial Port 2 on the underside of your GameCube.  Likewise, this can be used to store Swiss configuration data after power off.
 
