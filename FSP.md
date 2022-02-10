@@ -99,6 +99,6 @@ Save and exit the `global.ini` file.
 
 Ensure your GameCube's Broadband Adaptor (DOL-015) is plugged into a network switch, and that you have a DHCP server on the same network.Plug the SD card into your GameCube and boot Swiss.  You'll see a message saying "Intializing Network".
 
-Once in the main Swiss menu (which should show the contents of `sda:/`, press B (red button), and navigate to the eject icon on the bottom-right of the screen. 
+Once in the main Swiss menu (which should show the contents of "sda:/", press B (red button), and navigate to the eject icon on the bottom-right of the screen. 
 
 Navigate to "File Service Protocol".  Note the name - do not get confused with "File Transfer Protocol".  With "File Service Protocol" you should see a note saying "Supports Game Boot".  Press A (green button).  You should see a list of the games you copied to the folder mentioned above. 
