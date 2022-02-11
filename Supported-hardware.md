@@ -40,7 +40,7 @@ Note that 64bit Raspberry Pi OS will only work on models that come with 64bit CP
 
 For PC or VM hardware, likewise 64bit builds are recommended where possible. 
 
-Older x86 hardware may require 32bit, and Debian 11 will support 32bit x86 as far back as the "i686" architecture, including Intel Pentium Pro, Intel Pentium II, AMD K6-III+ and AMD K7). 
+Older x86 hardware may require 32bit, and Debian 11 will support 32bit x86 as far back as the "i686" architecture, including Intel Pentium Pro, Intel Pentium II, AMD K6-III+ and AMD K7.
 
 ## Memory requirements
 
