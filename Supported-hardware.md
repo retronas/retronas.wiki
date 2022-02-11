@@ -13,6 +13,8 @@ Older versions (10 Buster, aka "Raspberry Pi OS Legacy", etc) may work for certa
 
 RetroNAS is supported on all PC hardware that supports Debian 11 Bullseye.  That includes modern Intel and AMD CPUs, as well as virtual machines that run on them (e.g.: Intel or AMD based PCs and Macs running Debian 11 VMs).  See the notes below about 32bit vs 64bit software.  Also see the notes below about VMs and networking requirements.
 
+Note that the official name for x86_64 (sometimes referred to as "x64") is "AMD64".  When this is listed on a Linux distribution it doesn't refer to the CPU brand (i.e.: it's not "AMD only"). The official CPU architecture is named AMD64, and supports all Intel and AMD 64bit x86 CPUs. 
+
 Download Debian 11 Bullseye here:
 * https://www.debian.org/releases/bullseye/debian-installer/
 
