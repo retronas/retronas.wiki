@@ -20,7 +20,8 @@ For this to work, you will need a Nintendo Gamecube, configured to be able to bo
 You will need a Nintendo GameCube Broadband Adapter (the Ethernet version, product number DOL-015). The Nintendo GameCube Modem Adapter (phone/dial-up, product number DOL-012) will not work.  For more information on that device, see this page:
 * https://www.gc-forever.com/wiki/index.php?title=Broadband_Adapter
 
-Swiss sees frequent updates from its authors, with constant improvements to features and game compatibility.  Always ensure you are running the latest release to ensure all features work, and that you have the most recent fixes to all parts of Swiss, including the most recent fixes for FSP support as well as general game compatibility. 
+Swiss sees frequent updates from its authors, with constant improvements to features and game compatibility.  Always ensure you are running the latest release to ensure all features work, and that you have the most recent fixes to all parts of Swiss, including the most recent fixes for FSP support as well as general game compatibility. You can always find the latest release via this link (it will redirect you to the numbered release):
+* https://github.com/emukidid/swiss-gc/releases/latest
 
 You will need to place ISO images (other image types won't work) into your [[Generic ROMs folder]] under the location `roms/nintendo/gamecube/iso`.  A top level directory named `gamecube/swiss/games` also exists as a symlink back to the [[Generic ROMs folder]], and can be used as well. You can place games here from a computer via protocols such as [[Samba]], [[Netatalk]], [[FTP]], etc.
 
