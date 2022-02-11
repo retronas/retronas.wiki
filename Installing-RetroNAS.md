@@ -64,7 +64,7 @@ Release:        11
 Codename:       bullseye
 ```
 
-It is strongly recommended that your OS has been upgrade to the latest stable version and patch set, including both software and if you are on a Raspberry Pi, it's onboard firmware.  To do so, run the following commands:
+It is strongly recommended that your OS has been upgraded to the latest stable version and patch set, including both software and if you are on a Raspberry Pi, it's onboard firmware.  To do so, run the following commands:
 
 ```
 apt update
