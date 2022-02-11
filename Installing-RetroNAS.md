@@ -88,4 +88,4 @@ On first run you will be presented with a screen communicating security and lice
 You may view this information again by passing command line options
 ```
 sudo /opt/retronas/retronas.sh -d
-``
+```
