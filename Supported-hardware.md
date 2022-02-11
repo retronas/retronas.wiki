@@ -48,6 +48,8 @@ For PC or VM hardware, likewise 64bit builds are recommended where possible.
 
 Older x86 hardware may require 32bit, and Debian 11 will support 32bit x86 as far back as the "i686" architecture, including Intel Pentium Pro, Intel Pentium II, AMD K6-III+ and AMD K7.
 
+When downloading Debian 11 for PC/x86 architecture, 32bit is referred to as "i386", and 64bit (both AMD and Intel) is referred to as "AMD64". 
+
 ## Memory requirements
 
 RetroNAS testing has shown that even with all features enabled on top of a full graphical RPiOS install, less than 500MB of RAM is utilised. This could potentially rise as more systems connect, however there should be no issues with memory requirements for this project even on older RPi models.
