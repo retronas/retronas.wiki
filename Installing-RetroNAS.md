@@ -34,6 +34,7 @@ After installation, ensure you run `raspi-config` and do the following:
 * Set up any networking or WiFi (physical wired Ethernet is recommended)
 * Set up the RPi's hostname
 * Set up the password for both the "root" (admin) and "pi" (standard unprivileged account) users
+* Set your locale in the Localisations menu.  US users should choose "en_US.UTF-8" if they find things like their "#" symbol are bound to the wrong key (RPiOS is UK made, and will default to UK layouts). 
 * Enable SSH access if you wish to admin RetroNAS from another machine (highly recommended).  This also enables SCP/SFTP (file copy over SSH) which is handy.
 
 A full guide to `raspi-config` is provided by the Raspberry Pi Foundation:
@@ -45,6 +46,29 @@ If you are going to use the web based tool [[Cockpit]], you will need to enable 
 
 ```
 sudo passwd root
+```
+
+Currently RetroNAS only supports Debian 11 "Bullseye".  You can verify your release with the following command:
+
+```
+lsb_release -a
+```
+
+And should see output like such:
+
+```
+No LSB modules are available.
+Distributor ID: Debian
+Description:    Debian GNU/Linux 11 (bullseye)
+Release:        11
+Codename:       bullseye
+```
+
+It is strongly recommended that your OS has been upgrade to the latest stable version and patch set, including both software and if you are on a Raspberry Pi, it's onboard firmware.  To do so, run the following commands:
+
+```
+apt update
+apt full-upgrade
 ```
 
 Once Raspberry Pi OS is installed and configured, download the RetroNAS installer.  You can either save it in a browser and copy it across via SFTP/SCP, or download it directly on the RPi with the following commands:
