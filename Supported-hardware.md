@@ -30,15 +30,15 @@ The vast majority of RetroNAS tools use TCP or UDP over IPv4.  IPv6 is completel
 
 ## 32bit and 64bit
 
-Either 32bit or 64bit RPiOS will work fine, however RPiOS 64bit is also recommended for performance.  At time of writing this is in beta testing by the RPi Foundation, however you can find 64bit images here:
-
-* [Raspberry Pi OS 64bit](https://downloads.raspberrypi.org/raspios_arm64/images/)
-* [Raspberry Pi OS Lite 64bit](https://downloads.raspberrypi.org/raspios_lite_arm64/images/)
+Either 32bit or 64bit RPiOS will work fine, however RPiOS 64bit is also recommended for performance.  As of February 2022 RPiOS 64bit is officially supported by the Raspberry Pi foundation, and can be downloaded here:
+* https://www.raspberrypi.com/software/operating-systems/#raspberry-pi-os-64-bit
 
 Note that 64bit Raspberry Pi OS will only work on models that come with 64bit CPUs, which at time of writing are the following models:
 * RPi Model 3A+ and 3B+
 * RPi Model 4B and 400
 * RPi Zero 2W
+
+For PC or VM hardware, likewise 64bit builds are recommended where possible (Debian 11 will support 32bit x86 as far back as the "i686" architecture, including Intel Pentium Pro, Intel Pentium II, AMD K6-III+ and AMD K7). 
 
 ## Memory requirements
 
