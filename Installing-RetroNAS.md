@@ -71,3 +71,21 @@ This will create the `/opt/retronas` folder, and place the latest version of Ret
 ```
 sudo /opt/retronas/retronas.sh
 ```
+
+On first run you will be presented with a screen communicating security and license information, please read it and type AGREE to continue when prompted.
+
+```
+=============================================================================
+                    WARNING / TERMS OF USE / LICENSE
+=============================================================================
+
+          RetroNAS is a compilation of existing opensource products. 
+
+              RetroNAS is made available under the MIT license
+            https://github.com/danmons/retronas/blob/main/LICENSE
+```
+
+You may view this information again by passing command line options
+```
+sudo /opt/retronas/retronas.sh -d
+``
