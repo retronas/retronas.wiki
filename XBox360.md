@@ -32,7 +32,7 @@ Use an FTP client on any computer to log in and browse the contents of your XBox
 
 Locate your Aurora install directory, and beneath it a plugins folder. On my specific unit that was the FTP path `/Hdd1/Aurora/Plugins`.
 
-Find the `connectx.xex` and `connectx_patch.xexp` files.  I located them on this site:
+Find the `connectx.xex` and `connectx_patch.xexp` files online.  These are the plugins required to enable SMB1 access from your console. I located them on this site:
 * https://digiex.net/threads/freestyle-dash-fsd-2-2-freestyle-dashboard-for-xbox-360-download-with-connectx.9773/
 
 These are zipped up.  Extract the contents to find the files.  Checksums for the extracted files are:
