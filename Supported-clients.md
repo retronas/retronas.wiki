@@ -41,6 +41,9 @@ For each item in the list, a link is provided to the specific tool/service docum
 * [WebOne](WebOne) - HTTP 1.x proxy for web browsing on old browsers
 * [Telnet](Telnet) - Legacy remote access terminal/CLI connection
 
+## Microsoft XBox 360
+* [[XBox360]] - dedicated config and documentation specific to the console
+
 ## MiSTer FPGA
 * [Samba](Samba) - LANman, SMB, CIFS file sharing
 * [MiSTer FPGA](MiSTer-FPGA) specific configuration
