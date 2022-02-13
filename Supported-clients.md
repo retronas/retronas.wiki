@@ -42,7 +42,8 @@ For each item in the list, a link is provided to the specific tool/service docum
 * [Telnet](Telnet) - Legacy remote access terminal/CLI connection
 
 ## Microsoft XBox 360
-* [[XBox360]] - dedicated config and documentation specific to the console
+* [[Samba]] - SMB1 enabled for XBox 360. Check this documentation to set the username and password
+* [[XBox360]] - dedicated config and documentation specific to the console side setup
 
 ## MiSTer FPGA
 * [Samba](Samba) - LANman, SMB, CIFS file sharing
