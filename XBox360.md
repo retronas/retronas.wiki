@@ -2,9 +2,9 @@
 
 ## About
 
-RetroNAS supports modded XBox 360s running a custom dash to be able to load games from an SMBv1 share.  The process to do this will not be documented here, however the following is reported to work on both Freestyle Dash and Aurora Dash.
+RetroNAS supports modded XBox 360s running a custom dash to be able to load games from an SMBv1 share.  The process on how to mod your XBox360 and install a custom dash will not be documented here. 
 
-Loading games via SMB allows for lengthening of the XBox 360's optical drive laser's lifespan, and is also a way to continue using an Xbox 360 console that has a damaged optical drive. 
+Loading games via SMB allows for lengthening of the XBox 360's optical drive laser's lifespan, and is also a way to continue using an Xbox 360 console that has a damaged optical drive.
 
 ## Installation
 
