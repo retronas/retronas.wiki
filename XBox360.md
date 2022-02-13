@@ -22,7 +22,9 @@ Inside this share, put your extracted XBox 360 games, one game per sub-folder (t
 
 ### Aurora Dash - enable ConnectX (SMB1)
 
-Boot your XBox360, ensure it is connected to your network (wired is recommended, WiFi works but is slow) and load Aurora Dash.  By default it should start the FTP service.  If not, press Start to enter settings, navigate to Modules, locate the FTP Server module.  Set it to be enabled with the default FTP port number 21.  Set a username and password of your choosing.
+Boot your XBox360, ensure it is connected to your network (wired is recommended, WiFi works but is slow) and load Aurora Dash.  To find out the IP address of your console, from within Aurora Dash press the Back button for System information, and your console's IP address will be shown.
+
+By default it should start the FTP service.  If not, press Start to enter settings, navigate to Modules, locate the FTP Server module.  Set it to be enabled with the default FTP port number 21.  Set a username and password of your choosing.
 
 Use an FTP client on any computer to log in and browse the contents of your XBox360's hard disk.
 
