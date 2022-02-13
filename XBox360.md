@@ -14,7 +14,9 @@ Note your RetroNAS IP address, as you will need it later.
 
 If this is your first time installing SMB services, ensure you've set the SMB password for the main RetroNAS user as well.  See the [[Samba]] documentation for instructions.
 
-The installer will create a virtual SMB1 share under `xbox360/games` (exported as "xbox360" specifically for the console to hide non-XBox360 content) that links back to the [[Generic ROMs folder]].  You can use [[Samba]], [[Netatalk]], [[FTP]] or any other supported protocol to push your games to this location.  If you connect via a modern computer, it will auto-negotiate a newer SMB protocol for faster performance.  This is the same whether you use the virtual "xbox360" share or the top level "retronas" share. 
+The installer will create a virtual SMB1 share under `xbox360/games` (exported as "xbox360" specifically for the console to hide non-XBox360 content) that links back to the [[Generic ROMs folder]].  You can use [[Samba]], [[Netatalk]], [[FTP]] or any other supported protocol to push your games to this location.
+
+If you connect via a modern computer via [[Samba]], it will auto-negotiate a newer SMB protocol for faster performance.  This is the same whether you use the virtual "xbox360" share or the top level "retronas" share. 
 
 Inside this share, put your extracted XBox 360 games, one game per sub-folder (the top level directory of an XBox360 game usually contains a file called "default.xex" which is the main game executable).  ISO images will not work, and games must be extracted. 
 
