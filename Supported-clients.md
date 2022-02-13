@@ -25,7 +25,10 @@ For each item in the list, a link is provided to the specific tool/service docum
 * [HTTP](HTTP) - Hyper Text Transfer Protocol
 
 ## Atari 8-bit
-* [[TNFS]]
+* [[TNFS]] - Lightweight file sharing protocol designed for 8-bit computers
+
+## Commodore Amiga
+* [[TCPser]] - Hayes modem BBS / dialup emulation over serial connections
 
 ## Microsoft MS-DOS 5.x - 7.x, FreeDOS 1.x
 * [EtherDFS](EtherDFS) - lightweight layer2 file sharing for MS-DOS
@@ -54,8 +57,11 @@ For each item in the list, a link is provided to the specific tool/service docum
 ## Nintendo 2DS and 3DS, New Nintendo 2DS and 3DS, with FBI
 * [[3DS QR Codes]]
 
+## Nintendo GameCube
+* [[FSP]] - Lightweight ISO booting via Swiss and the GameCube Broadband Adaptor
+
 ## Sinclair ZX Spectrum
-* [[TNFS]]
+* [[TNFS]] - Lightweight file sharing protocol designed for 8-bit computers
 
 ## Sony PlayStation 2 with OpenPS2Loader
 * [Samba](Samba) - LANman, SMB, CIFS file sharing
