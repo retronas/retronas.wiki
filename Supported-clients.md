@@ -33,6 +33,8 @@ For each item in the list, a link is provided to the specific tool/service docum
 * [FTP](FTP) - File Transfer Protocol
 * [HTTP](HTTP) - Hyper Text Transfer Protocol
 * [WebOne](WebOne) - HTTP 1.x proxy for web browsing on old browsers
+* [Telnet](Telnet) - Legacy remote access terminal/CLI connection
+* [[TCPser]] - Hayes modem BBS / dialup emulation over serial connections
 
 ## Microsoft Windows 95 - 11
 * [Samba](Samba) - LANman, SMB, CIFS file sharing and auto protocol negotiation
