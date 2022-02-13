@@ -35,11 +35,15 @@ Locate your Aurora install directory, and beneath it a plugins folder. On my spe
 Find the `connectx.xex` and `connectx_patch.xexp` files online.  These are the plugins required to enable SMB1 access from your console. I located them on this site:
 * https://digiex.net/threads/freestyle-dash-fsd-2-2-freestyle-dashboard-for-xbox-360-download-with-connectx.9773/
 
-These are zipped up.  Extract the contents to find the files.  SHA1 checksums for the extracted files if you wish to verify them are:
+These are zipped up.  Extract the contents to find the files.  Checksums for the extracted files if you wish to verify them are:
 ```
+# md5sum *
+ee2f6f26d2fac92a9b7ea93955dc6fe2  connectx_patch.xexp
+752f7fd096b14f97213036e98d94d0bf  connectx.xex
+
 # sha1sum *
-6fbceec8196550ad442180ff55fe52b36c8882a2  connectx.xex
 20f0f9d6999be65c506c0b5c27660e0306701ca4  connectx_patch.xexp
+6fbceec8196550ad442180ff55fe52b36c8882a2  connectx.xex
 ```
 
 Copy the two extracted files via FTP to `/Hdd1/Aurora/Plugins`, then reboot your XBox 360.
