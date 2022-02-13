@@ -33,7 +33,7 @@ Find the `connectx.xex` and `connectx_patch.xexp` files.  I located them on this
 
 These are zipped up.  Extract the contents to find the files.  Checksums for the extracted files are:
 ```
-sha1sum *
+# sha1sum *
 6fbceec8196550ad442180ff55fe52b36c8882a2  connectx.xex
 20f0f9d6999be65c506c0b5c27660e0306701ca4  connectx_patch.xexp
 ```
