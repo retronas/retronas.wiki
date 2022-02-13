@@ -68,4 +68,4 @@ For each item in the list, a link is provided to the specific tool/service docum
 * [OpenPS2Loader](OpenPS2Loader) specific configuration
 
 ## Sony PlayStation 3 with CFW/HEN and MultiMan or webMAN-MOD
-* [ps3netsrv](ps3netsrv) - PlayStation 3 file streaming
+* [ps3netsrv](ps3netsrv) - PlayStation 3 network game booting and file streaming
