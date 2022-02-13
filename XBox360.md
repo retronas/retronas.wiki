@@ -48,10 +48,10 @@ Load Aurora Dash again, press Start to enter settings, navigate to Modules and l
 
 * Check the option "Always Load on Boot"
 * Under "Share"
-  * Set the "Computer Name" to retrosmb (if that fails to be located, put in your RetroNAS device's IP address instead)
-  * Set the "Share Name" to be "xbox360"
+  * Set the "Computer Name" to **retrosmb** (if that fails to be located, put in your RetroNAS device's IP address instead)
+  * Set the "Share Name" to be **xbox360**
 * Under "Credentials"
-  * Set the "Username" to be the [[Samba]] username you have configured (for RPi users, this is typically "pi")
+  * Set the "Username" to be the [[Samba]] username you have configured (for RPi users, this is typically **pi**)
   * Set the "Password" to be the [[Samba]] password you have configured.
 
 Once set, use the B button to back out of the menus, and reboot your XBox360 once again. 
