@@ -26,7 +26,7 @@ Inside this share, put your extracted XBox 360 games, one game per sub-folder (t
 
 Boot your XBox360, ensure it is connected to your network (wired is recommended, WiFi works but is slow) and load Aurora Dash.  To find out the IP address of your console, from within Aurora Dash press the Back button for System information, and your console's IP address will be shown.
 
-By default it should start the FTP service.  If not, press Start to enter settings, navigate to Modules, locate the FTP Server module.  Set it to be enabled with the default FTP port number 21.  Set a username and password of your choosing.
+By default it should start the FTP service.  If not, press Start to enter settings, navigate to Modules, locate the FTP Server module.  Set it to be enabled with the default FTP port number `21`.  Set a username and password of your choosing.
 
 Use an FTP client on any computer to log in and browse the contents of your XBox360's hard disk.
 
@@ -48,10 +48,10 @@ Load Aurora Dash again, press Start to enter settings, navigate to Modules and l
 
 * Check the option "Always Load on Boot"
 * Under "Share"
-  * Set the "Computer Name" to **retrosmb** (if that fails to be located, put in your RetroNAS device's IP address instead)
-  * Set the "Share Name" to be **xbox360**
+  * Set the "Computer Name" to `retrosmb` (if that fails to be located, put in your RetroNAS device's IP address instead)
+  * Set the "Share Name" to be `xbox360`
 * Under "Credentials"
-  * Set the "Username" to be the [[Samba]] username you have configured (for RPi users, this is typically **pi**)
+  * Set the "Username" to be the [[Samba]] username you have configured (for RPi users, this is typically `pi`)
   * Set the "Password" to be the [[Samba]] password you have configured.
 
 Once set, use the B button to back out of the menus, and reboot your XBox360 once again. 
