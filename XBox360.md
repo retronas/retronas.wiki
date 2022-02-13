@@ -44,6 +44,10 @@ ee2f6f26d2fac92a9b7ea93955dc6fe2  connectx_patch.xexp
 # sha1sum *
 20f0f9d6999be65c506c0b5c27660e0306701ca4  connectx_patch.xexp
 6fbceec8196550ad442180ff55fe52b36c8882a2  connectx.xex
+
+# sha256sum *
+92889b1d096afcd06201f372f54743113b3b7a35248dfa75d5e422ce16dc81a1  connectx_patch.xexp
+7cace98c5a74891f78d2d6dd3b04d071c4d2c9f06dd6d8c796bfd9887a86f67b  connectx.xex
 ```
 
 Copy the two extracted files via FTP to `/Hdd1/Aurora/Plugins`, then reboot your XBox 360.
