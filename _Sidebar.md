@@ -38,6 +38,7 @@ Tools:
 
 On-Device Management:
 * [[ucon64]] A multi-purpose copier device tool
+* [[extract-xiso]] Manage XISOs
 
 Other:
 * [[Generic ROMs folder]]
