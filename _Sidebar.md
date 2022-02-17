@@ -35,6 +35,7 @@ Services:
 
 Tools:
 * [[gogrepo]] Sync your GOG installers
+* [[SabreTools]] DAT management tool
 
 On-Device Management:
 * [[ucon64]] A multi-purpose copier device tool
