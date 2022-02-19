@@ -1,4 +1,4 @@
 # Ideas
 
-[[Netboot Mac]]
-[[DECnet]]
+* [[Netboot Mac]]
+* [[DECnet]]
