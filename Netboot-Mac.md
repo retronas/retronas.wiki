@@ -1,0 +1,20 @@
+# Netboot - Mac
+Using dnsmasq + tftp-hpa, we want put support and dnsmasq-tftp is read only
+
+dnsmasq portion works, tftp returns this in verbose mode the the client stops the netboot and tries the next device (hdd)
+```
+sending NAK (4, Missing mode)
+```
+
+### References
+* http://mike.passwall.com/macnc/ahowto.html
+* https://docs.google.com/spreadsheets/d/19EqaMTb7nOM0llvNgqG3gFjYa-QxPuvVWH8KtNdCJbc/edit?authkey=COLI2e4G&authkey=COLI2e4G#gid=0
+* https://www.macos.utah.edu/documentation/system_deployment/netboot/netboot_overview/mainColumnParagraphs/09/document/Inside_NetBooting.pdf
+* https://en.wikipedia.org/wiki/Timeline_of_Macintosh_models
+* https://discussions.apple.com/thread/2016695
+* https://wiki.fogproject.org/wiki/index.php?title=FOG_on_a_MAC
+* https://www.macos.utah.edu/documentation/administration/setup_netboot_service_on_mac_os_x_10.6.x_client.x_client/setup_netboot_service_on_mac_os_x_10.6.x_client-script.html
+* https://web.archive.org/web/20070609102336/http://www.bombich.com/mactips/netboot.html
+* http://macintoshios.blogspot.com/2018/01/if-your-netboot-clients-cant-start-up.html
+* http://ecanet.ir/dhcp-option-list/
+* https://github.com/cabal95/pybsdp
