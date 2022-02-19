@@ -20,3 +20,4 @@ sending NAK (4, Missing mode)
 * https://github.com/cabal95/pybsdp
 * https://www.deploystudio.com/
 * http://ivanx.com/a2server/
+* https://cpb-us-e1.wpmucdn.com/sites.psu.edu/dist/1/1567/files/2015/07/Free_your_Netboot_server_with_BSDPy.pdf
