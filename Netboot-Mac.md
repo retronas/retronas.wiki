@@ -18,3 +18,5 @@ sending NAK (4, Missing mode)
 * http://macintoshios.blogspot.com/2018/01/if-your-netboot-clients-cant-start-up.html
 * http://ecanet.ir/dhcp-option-list/
 * https://github.com/cabal95/pybsdp
+* https://www.deploystudio.com/
+* http://ivanx.com/a2server/
