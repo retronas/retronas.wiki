@@ -67,8 +67,8 @@ Codename:       bullseye
 It is strongly recommended that your OS has been upgraded to the latest stable version and patch set, including both software and if you are on a Raspberry Pi, it's onboard firmware.  To do so, run the following commands:
 
 ```
-apt update
-apt full-upgrade
+sudo apt update
+sudo apt full-upgrade
 ```
 
 Once Raspberry Pi OS is installed and configured, download the RetroNAS installer.  You can either save it in a browser and copy it across via SFTP/SCP, or download it directly on the RPi with the following commands:
