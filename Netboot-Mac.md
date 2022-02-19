@@ -21,3 +21,4 @@ sending NAK (4, Missing mode)
 * https://www.deploystudio.com/
 * http://ivanx.com/a2server/
 * https://cpb-us-e1.wpmucdn.com/sites.psu.edu/dist/1/1567/files/2015/07/Free_your_Netboot_server_with_BSDPy.pdf
+* https://github.com/RasppleII/a2server/blob/master/scripts/a2server-5-netboot.txt
