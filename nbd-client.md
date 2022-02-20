@@ -13,22 +13,22 @@ In a terminal type (and press enter)
 
 |Operation|Command|
 |-|-|
+|Check module is loaded|`ls mod | grep nbd`|
+|Manually load the module|`modprobe nbd`|
+|Mount (connect)|`nbd-client <ip address> /dev/nbd(n)`|
+|Unmount (disconnect)|`nbd-client -d /dev/nbd(n)`|
 |||
 |||
 |||
-|||
-
-### Check the module is loaded
-`ls mod | grep nbd`
 
 ### Manually load the module
-`modprobe nbd`
 
-### Mount (connect)
-`nbd-client <ip address> /dev/nbd(n)`
 
-### Unmount (disconnect) 
-`nbd-client -d /dev/nbd(n)`
+### 
+
+
+### 
+
 
 ### Query status
 `nbd-client -s /dev/nbd(n)`
