@@ -13,8 +13,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 # Systems <a name="systems"></a>
 
 ## Apple, AppleTalk, Mac, Apple II
-* Switch Netatalk2 from binary distribution to modern fork
-  * https://github.com/rdmark/Netatalk
+* ~~[[Netatalk]] Switch Netatalk2 from binary distribution to modern fork https://github.com/rdmark/Netatalk~~
 * timelord and tardis
   * https://macintoshgarden.org/apps/tardis-and-timelord
 * A2BOOT (network boot Apple IIGS)
@@ -34,19 +33,10 @@ One day, pie in the sky stuff. nothing here is a commitment
   * Supports Sega NAOMI, Chihiro, Triforce arcade hardware
 
 ## Nintendo GameCube
-* ~~Swiss + FSP~~
-  * ~~http://fsp.sourceforge.net/~~
-* ~~Swiss + Broadband Adaptor for network game loading~~
-  * ~~GC serial port is 27 Mbit/s (3 MB/s)~~
-  * ~~GC optical inner is 2 MB/s reads~~
-  * ~~GC optical outer is 3.7 MB/s reads~~
-  * ~~Broadband adaptor limited by serial port.  Bandwidth about the same as an optical disc, but latency/seek would be much lower in theory.~~
+* ~~[[FSP]] Swiss + FSP http://fsp.sourceforge.net/~~
 
 ## ZX Spectrum
-* ~~TNFS / Fujinet~~
-  * https://github.com/danmons/retronas/discussions/3
-  * http://spectrum.alioth.net/doc/index.php/TNFS_server
-  * https://fujinet.online/
+* ~~[[TNFS]] / Fujinet~~
 
 ## DOS
 * Build a floppy builder
@@ -78,7 +68,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 * ISO checksum tool
 * ISO <-> CHD converter (MAME chdman)
 * ISO CD/DVD burner (via USB CD-R/DVD-R)
-* Redump BIN/CUE optical drive ripper
+* MPF - Redump BIN/CUE optical drive ripper
   * http://wiki.redump.org/index.php?title=Dumping_Guides
   * https://github.com/SabreTools/MPF/
 
@@ -103,10 +93,8 @@ One day, pie in the sky stuff. nothing here is a commitment
   * https://github.com/sairuk/cockpit-xboxmanager
 
 ## ROM auditing
-* ~~SmokeMonster SMDB~~
-  * https://github.com/frederic-mahe/Hardware-Target-Game-Database
-* ~~SabreTools~~
-  * https://github.com/SabreTools/SabreTools
+* ~~[[ROM-import]] SmokeMonster SMDB https://github.com/frederic-mahe/Hardware-Target-Game-Database~~
+* ~~[[SabreTools]] https://github.com/SabreTools/SabreTools~~
 * Symlinks/Hardlinks for deduplication (filesystem specific)
   * https://github.com/markfasheh/duperemov
 
@@ -127,10 +115,7 @@ One day, pie in the sky stuff. nothing here is a commitment
   * GParted
 
 ## File copying (on device)
-* ~~Good file copy/management tool~~
-  * ~~Midnight Commander? Something web based?~~
-  * ~~Copy between RetroNAS and external media or mounted filesystems~~
-  * ~~See cockpit-navigator~~
+* ~~[[Cockpit]] Good file copy/management tool see: cockpit-navigator~~
 
 ## Older PC file protocols/services
   * Kermit
@@ -191,6 +176,8 @@ One day, pie in the sky stuff. nothing here is a commitment
 # GUI <a name="gui"></a>
 
 ## GUI remote access
+* Non-crap GUI / web interface (mobile compatible)
+  * https://github.com/danmons/cockpit-retronas
 * VNC and RDP access for tools that don't have web interfaces
   * ~~FileZilla (FTP push to devices like classic XBox)~~
   * ADT Pro for Linux (Apple II serial boot)
@@ -203,22 +190,30 @@ One day, pie in the sky stuff. nothing here is a commitment
   * https://github.com/45Drives/cockpit-navigator
 * ZFS manager
   * https://github.com/45Drives/cockpit-zfs-manager
-* XBOX Manager
-* A PS2 interface
-* A castool interface
 
+* Custom Web UI Opportunities
+  * XBOX Manager
+  * PFSFuse/hdl_dump
+  * Media managers (chd/iso/castool/floppies), (iso burning, disk(dd) imaging)
+  * lftp ui
+  * gogsync
+  * dnsmasq/dhcp management
+  * /etc/hosts file editor
+  * Scheduled tool downloader (toggled)
+  * sabretools
+  * mpf dumping
+  
 
 # General stuff <a name="general"></a>
-* Non-crap GUI / web interface (mobile compatible)
-  * https://github.com/danmons/cockpit-retronas
-* Extend ansible playbooks for other distros (not just Debian 11 Bullseye)
-* Flashable image for RPi
-* Docker container
-  * Target UnRAID, TruNAS/FreeNAS, etc
-* Pre-baked VM images for popular VM tools (VirtualBox, VMWare, QEmu, etc) 
-* WSL2 distribution for Windows10/11 users
-  * "debian" distro exists, confirmed Debian 11 Bullseye
-  * Waiting on Microsoft to allow WSL2 virtual switch in bridged mode for IPv4
+* Deployment
+  * Extend ansible playbooks for other distros (not just Debian 11 Bullseye)
+  * Flashable image for RPi
+  * Docker container
+    * Target UnRAID, TruNAS/FreeNAS, etc
+  * Pre-baked VM images for popular VM tools (VirtualBox, VMWare, QEmu, etc) 
+  * WSL2 distribution for Windows10/11 users
+    * "debian" distro exists, confirmed Debian 11 Bullseye
+    * Waiting on Microsoft to allow WSL2 virtual switch in bridged mode for IPv4
 
 # BLOCKED <a name="blocked"></a>
 * [[Netboot Mac]]
