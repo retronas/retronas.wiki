@@ -60,6 +60,8 @@ Netatalk3 is the newer codebase, and anecdotally appears slightly faster for new
 
 Start RetroNAS and select "Install things", and then either Netatalk2 or Netatalk3 based on your client system requirements. 
 
+If you choose Netatalk2 and have Apple System 6, System 7 or OS8 connecting to RetroNAS, you must specifically set the password for those older protocols.  Navigate to the RetroNAS "Global Configuration" and choose "Change RetroNAS password".  RetroNAS will prompt you for the system (including SSH) password, [[Samba]] password (if installed), and [[Netatalk]] password (if installed).  For ease of use it's recommended to set all three to the same password. 
+
 ## Usage
 
 For Mac OS 9 with Netatalk2 installed browse to Chooser, click AppleShare, and "retroafp" should appear.  Double-click and log in with the username (defaults to "pi") and password you use in RetroNAS.
