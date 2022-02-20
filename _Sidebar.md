@@ -40,6 +40,7 @@ Tools:
 On-Device Management:
 * [[ucon64]] A multi-purpose copier device tool
 * [[extract-xiso]] Manage XISOs
+* [[hdl-dump]] PS2 HDD device management
 
 Other:
 * [[Generic ROMs folder]]
