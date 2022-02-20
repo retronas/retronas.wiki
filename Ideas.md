@@ -117,7 +117,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 
 ## Scheduled downloader
 * Open source tools autodownloaded
-  * 240p test suite images
+  * [[240p test suite]] images
   * FreeDOS
   * GParted
 
