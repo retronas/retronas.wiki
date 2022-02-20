@@ -1,5 +1,7 @@
 # Ideas
 
+One day, pie in the sky stuff. nothing here is a commitment
+
 # Table of Contents
 1. [Systems](#systems)
 1. [Media](#media)
