@@ -150,8 +150,7 @@ One day, pie in the sky stuff. nothing here is a commitment
   * Test with null-modem compatible OSes - DOS, Win3.x, Win9x, Amiga, etc
   * RetroPi access over serial
   * Internet access over serial (optionally via WebOne)
-* ~~TCPSer~~
-  * ~~Hayes compatible software mode~~
+* ~~[[TCPSer]] Hayes compatible software mode~~
 
 ## DHCP / DNS / PXE
 * dnsmasq or something similar and simple
