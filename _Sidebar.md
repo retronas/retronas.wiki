@@ -49,3 +49,4 @@ Other:
 * [[Bugs]]
 * [[Testing RetroNAS]]
 * [[Other projects and sites]]
+* [[Ideas]] potential future state stuff
