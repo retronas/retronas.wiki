@@ -119,7 +119,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 
 ## Older PC file protocols/services
   * Kermit
-  * Gopher
+  * ~~[[pyGopherd]] Gopher~~
 
 ## IPX / NCPFS
 * https://github.com/pasis/ipx
