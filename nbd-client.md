@@ -17,21 +17,7 @@ In a terminal type (and press enter)
 |Manually load the module|`modprobe nbd`|
 |Mount (connect)|`nbd-client <ip address> /dev/nbd(n)`|
 |Unmount (disconnect)|`nbd-client -d /dev/nbd(n)`|
-|||
-|||
-|||
-
-### Manually load the module
-
-
-### 
-
-
-### 
-
-
-### Query status
-`nbd-client -s /dev/nbd(n)`
+|Query status|`nbd-client -s /dev/nbd(n)`|
 
 ## References
 * https://mameau.com/gaming/ps1onps2/
