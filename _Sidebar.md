@@ -11,6 +11,7 @@ Multi-system protocols:
 * [[Netatalk]] AppleTalk/AFP
 * [[Samba]] SMB/CIFS
 * [[NFS]]
+* [[pyGopherd]] a HTTP alternative
 * [[HTTP]]
 * [[FTP]]
 * [[Telnet]]
@@ -29,10 +30,10 @@ Specific system configurations:
 Services:
 * [[WebOne]] Web Proxy
 * [[Cockpit]] Web management
-* [[Syncthing]]
-* [[ROM import]]
-* [[TCPser]]
-* [[pyGopherd]] a HTTP alternative
+* [[Syncthing]] file synchronization
+* [[ROM import]] Smokemonsters SMDB
+* [[TCPser]] Software Hayes Modem
+
 
 Tools:
 * [[gogrepo]] Sync your GOG installers
