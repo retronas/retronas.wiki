@@ -32,6 +32,7 @@ Services:
 * [[Syncthing]]
 * [[ROM import]]
 * [[TCPser]]
+* [[pyGopherd]] a HTTP alternative
 
 Tools:
 * [[gogrepo]] Sync your GOG installers
