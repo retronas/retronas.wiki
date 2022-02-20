@@ -41,7 +41,8 @@ On-Device Management:
 * [[ucon64]] A multi-purpose copier device tool
 * [[extract-xiso]] Manage XISOs
 * [[hdl-dump]] PS2 HDD device management
-* [[nbd-client]] Network Block Device Support
+* [[nbd-client]] Network Block Device
+* [[pfsshell]] PFS shell / PFS fuse 
 
 Other:
 * [[Generic ROMs folder]]
