@@ -47,6 +47,10 @@ One day, pie in the sky stuff. nothing here is a commitment
 ## XBOX
 * XLINK Kai (multisystem) - https://www.teamxlink.co.uk/
 
+## PS1/PS2
+* CUE2POPS / POP2CUE - on device conversion
+* POPS on SMB * https://bitbucket.org/ShaolinAssassin/popstarter-documentation-stuff/wiki/smb-mode
+
 # Media <a name="media"></a>
 
 ## Audio player for tape based computers
