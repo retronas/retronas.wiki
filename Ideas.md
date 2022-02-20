@@ -13,7 +13,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 # Systems <a name="systems"></a>
 
 ## Apple, AppleTalk, Mac, Apple II
-* ~~[[Netatalk]] Switch Netatalk2 from binary distribution to modern fork https://github.com/rdmark/Netatalk~~
+* ~~[[Netatalk]]~~
 * timelord and tardis
   * https://macintoshgarden.org/apps/tardis-and-timelord
 * A2BOOT (network boot Apple IIGS)
@@ -33,19 +33,12 @@ One day, pie in the sky stuff. nothing here is a commitment
   * Supports Sega NAOMI, Chihiro, Triforce arcade hardware
 
 ## Nintendo GameCube
-* ~~[[FSP]] Swiss + FSP http://fsp.sourceforge.net/~~
+* ~~[[FSP]] + Swiss~~
 
 ## ZX Spectrum
 * ~~[[TNFS]] / Fujinet~~
 
 ## DOS
-* Build a floppy builder
-  * Take ideas from ISOify - https://github.com/danmons/isoify
-  * Build 512x20x18x2 (1.44MB) FAT12 floppy image files, lookback mount, copy data
-  * Include tools for FlashFloppy export - https://github.com/keirf/FlashFloppy
-* Add USB floppy disk support
-  * Mount real floppy disks
-  * Copy from RetroNAS to Floppy (individual files or raw image)
 * PLIP (IP over Parallel port)
   * https://tldp.org/HOWTO/PLIP-1.html
 * ethflop, floppy block device over L2 ethernet
@@ -57,12 +50,6 @@ One day, pie in the sky stuff. nothing here is a commitment
 # Media <a name="media"></a>
 
 ## Audio player for tape based computers
-* Push tape images over audio to compatible systems
-  * Sega SC-3000 "bit" format
-  * MSX "cas" format
-  * Generic "wav" / "flac" formats
-  * MAME castool frontend - https://docs.mamedev.org/tools/castool.html
-* Test with cheap 3.5mm audio jack to tape player hardware
 * Linux mpd + web interface to play audio files (mobile compatible), e.g.:
   * https://github.com/jcorporation/myMPD
   * https://github.com/rain0r/ampd 
@@ -77,6 +64,23 @@ One day, pie in the sky stuff. nothing here is a commitment
 
 
 # Tools <a name="tools"></a>
+
+## Audio player for tape based computers
+* Push tape images over audio to compatible systems
+  * Sega SC-3000 "bit" format
+  * MSX "cas" format
+  * Generic "wav" / "flac" formats
+  * MAME castool frontend - https://docs.mamedev.org/tools/castool.html
+* Test with cheap 3.5mm audio jack to tape player hardware
+
+## Floppy disk manager
+* Build a floppy builder
+  * Take ideas from ISOify - https://github.com/danmons/isoify
+  * Build 512x20x18x2 (1.44MB) FAT12 floppy image files, lookback mount, copy data
+  * Include tools for FlashFloppy export - https://github.com/keirf/FlashFloppy
+* Add USB floppy disk support
+  * Mount real floppy disks
+  * Copy from RetroNAS to Floppy (individual files or raw image)
 
 ## macproxy
 * https://github.com/rdmark/macproxy
@@ -218,4 +222,4 @@ One day, pie in the sky stuff. nothing here is a commitment
 
 # BLOCKED <a name="blocked"></a>
 * [[Netboot Mac]]
-* [[Pi1541]] - https://cbm-pi1541.firebaseapp.com/
+* [[Pi1541]]
