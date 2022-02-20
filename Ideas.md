@@ -25,8 +25,8 @@ One day, pie in the sky stuff. nothing here is a commitment
 
 ## Commodore 64
 * WiFi access point for C64-WiFi
-* Disk emulator - Pi1541 - https://cbm-pi1541.firebaseapp.com/
 * Tape emulator
+* Disk emulator
 
 ## Netboot - Arcade
 * [[PiForce]] - https://github.com/travistyoj/piforcetools
@@ -216,3 +216,4 @@ One day, pie in the sky stuff. nothing here is a commitment
 
 # BLOCKED <a name="blocked"></a>
 * [[Netboot Mac]]
+* [[Pi1541]] - https://cbm-pi1541.firebaseapp.com/
