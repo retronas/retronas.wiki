@@ -45,11 +45,12 @@ On-Device Management:
 * [[hdl-dump]] PS2 HDD device management
 * [[nbd-client]] Network Block Device
 * [[pfsshell]] PFS shell / PFS fuse 
+* [[xboxmanager]] An experimental XBOX Manager
 
 Other:
 * [[Generic ROMs folder]]
 * [[Bugs]]
 * [[Testing RetroNAS]]
 * [[Other projects and sites]]
-* [[laptop ao]]
+* [[laptop-ao]]
 * [[Ideas]] potential future state stuff
