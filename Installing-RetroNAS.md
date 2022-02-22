@@ -91,7 +91,11 @@ sudo ./install_retronas.sh
 ```
 
 This will create the `/opt/retronas` folder, and place the latest version of RetroNAS within.  Once successful, you can run the RetroNAS main interface with the command: 
+```
+retronas
+```
 
+in older installations before they are automatically upgraded you will need the command:
 ```
 sudo /opt/retronas/retronas.sh
 ```
