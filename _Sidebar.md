@@ -51,4 +51,5 @@ Other:
 * [[Bugs]]
 * [[Testing RetroNAS]]
 * [[Other projects and sites]]
+* [[laptop ao]]
 * [[Ideas]] potential future state stuff
