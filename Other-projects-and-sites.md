@@ -14,3 +14,11 @@ Here's a very small list of a few interesting ones:
   * https://github.com/captain-amygdala/pistorm
 * RGBtoHDMI - Use a Raspberry Pi to take video signals from old computers with up to 12bit RGB analogue output and scale them up lag-free to modern high resolution HDMI displays:
   * https://github.com/hoglet67/RGBtoHDMI
+
+
+Community Discussions
+This is not a definitive listing, but you might find helpful info from the community in any of the below
+* RetroNAS [GitHub Discussions](https://github.com/danmons/retronas/discussions)
+* VOGONs [RetroNAS thread](https://www.vogons.org/viewtopic.php?f=24&t=86056)
+* OCAU [RetroNAS thread](https://forums.overclockers.com.au/threads/retronas.1311331/)
+
