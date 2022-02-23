@@ -16,7 +16,7 @@ Here's a very small list of a few interesting ones:
   * https://github.com/hoglet67/RGBtoHDMI
 
 
-Community Discussions
+# Community Discussions
 This is not a definitive listing, but you might find helpful info from the community in any of the below
 * RetroNAS [GitHub Discussions](https://github.com/danmons/retronas/discussions)
 * VOGONs [RetroNAS thread](https://www.vogons.org/viewtopic.php?f=24&t=86056)
