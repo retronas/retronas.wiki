@@ -88,11 +88,6 @@ WAIT_FOR_SERVER="true"
 MOUNT_AT_BOOT="true"
 ```
 
-Optionally you may add an additional option to the `cifs_mount.ini` file to minimise the amount you need to navigate to load games
-```
-LOCAL_DIR="games"
-```
-
 Once saved, on reboot your MiSTer FPGA will take a few seconds to get an IP address from your DHCP server.  Once done, it should automatically mount your CIFS share.  (If not, you can press F12 at the main MiSTer menu, navigate to the `Scripts` folder and run the `cifs_mount.sh` script).
 
 From there, navigate MiSTer cores as normal, and when loading ROM, ISO, BIN/CUE, VHD, etc files through the `F12` menus, the contents of your NAS should appear in MiSTer. 
