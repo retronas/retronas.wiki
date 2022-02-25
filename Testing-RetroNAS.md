@@ -15,6 +15,45 @@ If you are looking to support the project, testing is one of the most valuable w
 # Reporting Results
 Raising a [discussion](https://github.com/danmons/retronas/discussions) for new hardware/suggestions/new concepts or an [issue](https://github.com/danmons/retronas/issues) for problems with existing functionality on target hardware is the best way to get results logged against the project
 
+## Tools
+
+### termbin
+A useful tool for reporting result [termbin.com](https://termbin.com/) all you need is netcat and you can pipe terminal output directly to the site to share as part of you issue.
+
+First begin by install netcat, this only has to be done once for each system you want to use termbin.com with
+```
+# apt-get install netcat
+```
+Then pipe the output (stdout) of your command to termbin on port `9999` using netcat. termbin will respond with a link if publishing of your output was successful. 
+
+```
+root@retroNAS:/data/retronas# ls -la | nc termbin.com 9999
+https://termbin.com/jyak
+root@retroNAS:/data/retronas# 
+```
+One important note is to make sure there is no information (e.g. passwords) that wish to remain private in the output of your command before sending it to termbin
+
+Visiting the returned link above shows us the output of our command in a sharable format
+```
+total 68
+drwxrwxr-x 14 retronas retronas  4096 Feb 25 06:27 .
+drwxrwxr-x  3 retronas retronas  4096 Feb 18 01:54 ..
+drwxrwxr-x  4 retronas retronas  4096 Feb 20 21:07 3ds
+drwxrwxr-x 24 retronas retronas  4096 Feb 20 21:23 bios
+-rw-rw-r--  1 retronas retronas 10452 Feb 20 21:27 .cache.pygopherd.dir
+drwxrwxr-x  3 retronas retronas  4096 Feb 22 22:13 device-mounts
+drwxrwxr-x  3 retronas retronas  4096 Feb 20 21:12 gamecube
+drwxrwxr-x  3 retronas retronas  4096 Feb 25 05:53 gog
+drwxrwxr-x  3 retronas retronas  4096 Feb 24 12:42 ps3
+drwxrwxr-x  2 retronas retronas  4096 Feb 21 08:20 romimport
+drwxrwxr-x 24 retronas retronas  4096 Feb 20 20:54 roms
+drwxrwxr-x 24 retronas retronas  4096 Feb 20 21:06 saves
+drwxrwxr-x 24 retronas retronas  4096 Feb 20 14:37 savestates
+drwxrwxr-x  2 retronas retronas  4096 Feb 20 14:37 wallpapers
+drwxrwxr-x  2 retronas retronas  4096 Feb 25 06:27 xbox360
+```
+
+
 # Requirements
 
 ## Existing functionality
