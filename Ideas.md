@@ -137,7 +137,6 @@ One day, pie in the sky stuff. nothing here is a commitment
 * https://ftp.disconnected-by-peer.at/ncpfs/
 * https://github.com/cml37/dos-utils/blob/master/network/novell/servers/mars_nwe/mars_nwe_setup.txt
 
-
 ## Bulletin Board / BBS tools
 * Native Hosted, DOS VM maybe, expose local file system for file downloads
 * Dialup integration via DreamPi
@@ -162,6 +161,11 @@ One day, pie in the sky stuff. nothing here is a commitment
   * RetroPi access over serial
   * Internet access over serial (optionally via WebOne)
 * ~~[[TCPSer]] Hayes compatible software mode~~
+
+## Internet Access proxies
+* [[WebOne]]
+* [Browservice](https://github.com/ttalvitie/browservice/blob/master/BUILD.md)
+* [macproxy](https://github.com/rdmark/macproxy)
 
 ## DHCP / DNS / PXE
 * dnsmasq or something similar and simple
