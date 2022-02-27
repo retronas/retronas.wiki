@@ -31,6 +31,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 ## Netboot - Arcade
 * [[PiForce]] - https://github.com/travistyoj/piforcetools
   * Supports Sega NAOMI, Chihiro, Triforce arcade hardware
+* WiPiNetbooter - https://github.com/chunksin/WiPiNetbooter
 
 ## Nintendo GameCube
 * ~~[[FSP]] + Swiss~~
