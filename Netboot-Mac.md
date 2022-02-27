@@ -6,6 +6,8 @@ dnsmasq portion works, tftp returns this in verbose mode the the client stops th
 sending NAK (4, Missing mode)
 ```
 
+May require specific DHCP patches to operate
+
 ### References
 * http://mike.passwall.com/macnc/ahowto.html
 * https://docs.google.com/spreadsheets/d/19EqaMTb7nOM0llvNgqG3gFjYa-QxPuvVWH8KtNdCJbc/edit?authkey=COLI2e4G&authkey=COLI2e4G#gid=0
