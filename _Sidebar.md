@@ -45,7 +45,7 @@ On-Device Management:
 * [[hdl-dump]] PS2 HDD device management
 * [[nbd-client]] Network Block Device
 * [[pfsshell]] PFS shell / PFS fuse 
-* [[xboxmanager]] An experimental XBOX Manager
+* [xboxmanager](https://github.com/sairuk/cockpit-xboxmanager) An experimental XBOX Manager
 
 Other:
 * [[Generic ROMs folder]]
