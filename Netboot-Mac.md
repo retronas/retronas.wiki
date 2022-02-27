@@ -1,5 +1,5 @@
 # Netboot - Mac
-Using dnsmasq + tftp-hpa, we want put support and dnsmasq-tftp is read only
+Using dnsmasq + tftp-hpa, we wanted put support and dnsmasq-tftp is read only
 
 dnsmasq portion works, tftp returns this in verbose mode the the client stops the netboot and tries the next device (hdd)
 ```
@@ -22,3 +22,6 @@ sending NAK (4, Missing mode)
 * http://ivanx.com/a2server/
 * https://cpb-us-e1.wpmucdn.com/sites.psu.edu/dist/1/1567/files/2015/07/Free_your_Netboot_server_with_BSDPy.pdf
 * https://github.com/RasppleII/a2server/blob/master/scripts/a2server-5-netboot.txt
+* https://github.com/jamf/NetSUS/commits/master/NetBoot/usr/local/sbin/pybsdp
+* https://github.com/jamf/NetSUS/blob/master/NetBoot/usr/local/sbin/dhcp-4.2.4-P1_dhcp.c.patch
+* https://github.com/wdas/reposado
