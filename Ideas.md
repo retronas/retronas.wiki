@@ -229,7 +229,7 @@ One day, pie in the sky stuff. nothing here is a commitment
     * BtrFS + deduplication / compression / snapshots
       * https://github.com/markfasheh/duperemove
   * Addition single drive mounting
-    * Data path per system
+    * Data path per system as this [request](https://github.com/danmons/retronas/discussions/114#discussioncomment-2268347)
 
 # BLOCKED <a name="blocked"></a>
 * [[Netboot Mac]]
