@@ -182,12 +182,6 @@ One day, pie in the sky stuff. nothing here is a commitment
 * deluge-web https://deluge-torrent.org/ 
 * rtorrent
 
-## Advanced file systems
-* MDRAID
-* LVM
-* BtrFS + deduplication / compression / snapshots
-  * https://github.com/markfasheh/duperemove
-
 # GUI <a name="gui"></a>
 
 ## GUI remote access
@@ -228,6 +222,14 @@ One day, pie in the sky stuff. nothing here is a commitment
   * WSL2 distribution for Windows10/11 users
     * "debian" distro exists, confirmed Debian 11 Bullseye
     * Waiting on Microsoft to allow WSL2 virtual switch in bridged mode for IPv4
+* Storage
+  * Advanced File Systems
+    * MDRAID
+    * LVM
+    * BtrFS + deduplication / compression / snapshots
+      * https://github.com/markfasheh/duperemove
+  * Addition single drive mounting
+    * Data path per system
 
 # BLOCKED <a name="blocked"></a>
 * [[Netboot Mac]]
