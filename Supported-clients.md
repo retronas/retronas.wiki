@@ -49,6 +49,10 @@ For each item in the list, a link is provided to the specific tool/service docum
 * [WebOne](WebOne) - HTTP 1.x proxy for web browsing on old browsers
 * [Telnet](Telnet) - Legacy remote access terminal/CLI connection
 
+## Microsoft XBox (aka "OG XBox")
+* [[extract-xiso]] Extract XBox ISO image contents to be compatible with XBox custom dash / loaders
+* [[xboxmanager]] Experimental tool to push/pull games to/from an XBox on the network
+
 ## Microsoft XBox 360
 * [[Samba]] - SMB1 enabled for XBox 360. Check this documentation to set the username and password
 * [[XBox360]] - dedicated config and documentation specific to the console side setup
@@ -69,6 +73,9 @@ For each item in the list, a link is provided to the specific tool/service docum
 ## Sony PlayStation 2 with OpenPS2Loader
 * [[Samba]] - SMB1 enabled for PlayStation 2 + OpenPS2Loader. Check this documentation to set the username and password
 * [OpenPS2Loader](OpenPS2Loader) specific configuration
+* [[nbd-client]] Remotely connect to a PS2 HDD with the console running OpenPS2Loader's NBD
+* [[hdl-dump]] Push games to PS2 HDD
+* [[pfsshell]] Manage data on PS2 HDD
 
 ## Sony PlayStation 3 with CFW/HEN and MultiMan or webMAN-MOD
 * [ps3netsrv](ps3netsrv) - PlayStation 3 network game booting and file streaming
