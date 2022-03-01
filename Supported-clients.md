@@ -5,13 +5,13 @@ This list of supported clients is incomplete. If you find other systems that wor
 For each item in the list, a link is provided to the specific tool/service documentation. In manufacturer alphabetical order:
 
 ## Apple GS/OS, System 6 - 7, Classic Mac OS 8 - 9
-* [Netatalk](Netatalk) - AFP (Apple Filing Protocol)
+* [Netatalk](Netatalk) - AFP (Apple Filing Protocol, including AppleTalk over DDP (non-IP))
 * [FTP](FTP) - File Transfer Protocol
 * [HTTP](HTTP) - Hyper Text Transfer Protocol
 * [WebOne](WebOne) - HTTP 1.x proxy for web browsing on old browsers
 
 ## Apple MacOSX 10.0 - 10.15
-* [Netatalk](Netatalk) - AFP (Apple Filing Protocol)
+* [Netatalk](Netatalk) - AFP (Apple Filing Protocol, including both DDP and IP based AppleTalk)
 * [Samba](Samba) - LANman, SMB, CIFS file sharing
 * [OpenSSH](OpenSSH) - SSH, SFTP and SCP remote access and file sharing
 * [FTP](FTP) - File Transfer Protocol
