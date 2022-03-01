@@ -51,11 +51,11 @@ For each item in the list, a link is provided to the specific tool/service docum
 * [[XBox360]] - dedicated config and documentation specific to the console side setup
 
 ## MiSTer FPGA
-* [Samba](Samba) - LANman, SMB, CIFS file sharing
+* [Samba](Samba) - LANman, SMB, CIFS file sharing (MiSTer auto-negotiates to SMB3)
 * [MiSTer FPGA](MiSTer-FPGA) specific configuration
 
-## Nintendo 2DS and 3DS, New Nintendo 2DS and 3DS, with FBI
-* [[3DS QR Codes]]
+## Nintendo 2DS and 3DS, New Nintendo 2DS and 3DS, with homebrew mods
+* [[3DS QR Codes]] - generate QR codes for CIA packages to install via FBI homebrew installer
 
 ## Nintendo GameCube
 * [[FSP]] - Lightweight ISO booting via Swiss and the GameCube Broadband Adaptor
@@ -64,7 +64,7 @@ For each item in the list, a link is provided to the specific tool/service docum
 * [[TNFS]] - Lightweight file sharing protocol designed for 8-bit computers
 
 ## Sony PlayStation 2 with OpenPS2Loader
-* [Samba](Samba) - LANman, SMB, CIFS file sharing
+* [[Samba]] - SMB1 enabled for PlayStation 2 + OpenPS2Loader. Check this documentation to set the username and password
 * [OpenPS2Loader](OpenPS2Loader) specific configuration
 
 ## Sony PlayStation 3 with CFW/HEN and MultiMan or webMAN-MOD
