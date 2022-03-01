@@ -12,14 +12,14 @@ For each item in the list, a link is provided to the specific tool/service docum
 
 ## Apple MacOSX 10.0 - 10.15
 * [Netatalk](Netatalk) - AFP (Apple Filing Protocol, including both DDP and IP based AppleTalk)
-* [Samba](Samba) - LANman, SMB, CIFS file sharing
+* [Samba](Samba) - LANman, SMB, CIFS file sharing, auto-negotiating support for SMB1/2/3
 * [OpenSSH](OpenSSH) - SSH, SFTP and SCP remote access and file sharing
 * [FTP](FTP) - File Transfer Protocol
 * [HTTP](HTTP) - Hyper Text Transfer Protocol
 * [WebOne](WebOne) - HTTP 1.x proxy for web browsing on old browsers
 
 ## Apple macOS 11 - 12
-* [Samba](Samba) - LANman, SMB, CIFS file sharing
+* [Samba](Samba) - LANman, SMB, CIFS file sharing, auto-negotiating support for SMB1/2/3
 * [OpenSSH](OpenSSH) - SSH, SFTP and SCP remote access and file sharing
 * [FTP](FTP) - File Transfer Protocol
 * [HTTP](HTTP) - Hyper Text Transfer Protocol
@@ -32,7 +32,7 @@ For each item in the list, a link is provided to the specific tool/service docum
 
 ## Microsoft MS-DOS 5.x - 7.x, FreeDOS 1.x
 * [EtherDFS](EtherDFS) - lightweight layer2 file sharing for MS-DOS
-* [Samba](Samba) - LANman, SMB, CIFS file sharing
+* [Samba](Samba) - LANman/NTLM, SMB, CIFS file sharing
 * [FTP](FTP) - File Transfer Protocol
 * [HTTP](HTTP) - Hyper Text Transfer Protocol
 * [WebOne](WebOne) - HTTP 1.x proxy for web browsing on old browsers
@@ -40,7 +40,7 @@ For each item in the list, a link is provided to the specific tool/service docum
 * [[TCPser]] - Hayes modem BBS / dialup emulation over serial connections
 
 ## Microsoft Windows 95 - 11
-* [Samba](Samba) - LANman, SMB, CIFS file sharing and auto protocol negotiation
+* [Samba](Samba) - LANman/NTLM, SMB, CIFS file sharing, auto-negotiating support for SMB1/2/3
 * [FTP](FTP) - File Transfer Protocol
 * [HTTP](HTTP) - Hyper Text Transfer Protocol
 * [WebOne](WebOne) - HTTP 1.x proxy for web browsing on old browsers
