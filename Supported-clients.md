@@ -51,7 +51,7 @@ For each item in the list, a link is provided to the specific tool/service docum
 
 ## Microsoft XBox (aka "OG XBox")
 * [[extract-xiso]] Extract XBox ISO image contents to be compatible with XBox custom dash / loaders
-* [[xboxmanager]] Experimental tool to push/pull games to/from an XBox on the network
+* [xboxmanager](https://github.com/sairuk/cockpit-xboxmanager) Experimental tool to push/pull games to/from an XBox on the network
 
 ## Microsoft XBox 360
 * [[Samba]] - SMB1 enabled for XBox 360. Check this documentation to set the username and password
