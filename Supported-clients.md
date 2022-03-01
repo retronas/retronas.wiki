@@ -69,3 +69,8 @@ For each item in the list, a link is provided to the specific tool/service docum
 
 ## Sony PlayStation 3 with CFW/HEN and MultiMan or webMAN-MOD
 * [ps3netsrv](ps3netsrv) - PlayStation 3 network game booting and file streaming
+
+## UNIX / Linux / BSD
+* [[OpenSSH]] Secure/encrypted remote file copying and command line
+* [[Telnet]] Legacy unencrypted remote command line
+* [[NFS]] UNIX Network File system versions, auto-negotiates versions 2, 3 or 4
