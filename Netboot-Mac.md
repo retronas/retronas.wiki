@@ -28,3 +28,4 @@ May require specific DHCP patches to operate
 * https://github.com/jamf/NetSUS/blob/master/NetBoot/usr/local/sbin/dhcp-4.2.4-P1_dhcp.c.patch
 * https://github.com/wdas/reposado
 * https://grahamgilbert.com/blog/2015/04/13/more-fun-with-autonbi/
+* https://static.afp548.com/mactips/netboot.html
