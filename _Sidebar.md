@@ -54,3 +54,9 @@ Other:
 * [[Other projects and sites]]
 * [[laptop-ao]]
 * [[Ideas]] potential future state stuff
+
+Advanced storage options:
+* [[BtrFS]] RAID, Snapshots, Compression, Deduplication (TBA)
+* [[FAT]] sub-mount (TBA)
+* [[MDRAID]] (TBA)
+* [[LVM]] (TBA)
