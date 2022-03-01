@@ -4,7 +4,7 @@ This list of supported clients is incomplete. If you find other systems that wor
 
 For each item in the list, a link is provided to the specific tool/service documentation. In manufacturer alphabetical order:
 
-## Apple Classic Mac OS 8 - 9
+## Apple GS/OS, System 6 - 7, Classic Mac OS 8 - 9
 * [Netatalk](Netatalk) - AFP (Apple Filing Protocol)
 * [FTP](FTP) - File Transfer Protocol
 * [HTTP](HTTP) - Hyper Text Transfer Protocol
