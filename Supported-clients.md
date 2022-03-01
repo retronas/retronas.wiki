@@ -7,6 +7,7 @@ For each item in the list, a link is provided to the specific tool/service docum
 ## Apple GS/OS, System 6 - 7, Classic Mac OS 8 - 9
 * [Netatalk](Netatalk) - AFP (Apple Filing Protocol, including AppleTalk over DDP (non-IP))
 * [FTP](FTP) - File Transfer Protocol
+* [[PyGopherd]] Gopher protocol for file browsing/sharing
 * [HTTP](HTTP) - Hyper Text Transfer Protocol
 * [WebOne](WebOne) - HTTP 1.x proxy for web browsing on old browsers
 
@@ -34,6 +35,7 @@ For each item in the list, a link is provided to the specific tool/service docum
 * [EtherDFS](EtherDFS) - lightweight layer2 file sharing for MS-DOS
 * [Samba](Samba) - LANman/NTLM, SMB, CIFS file sharing
 * [FTP](FTP) - File Transfer Protocol
+* [[PyGopherd]] Gopher protocol for file browsing/sharing
 * [HTTP](HTTP) - Hyper Text Transfer Protocol
 * [WebOne](WebOne) - HTTP 1.x proxy for web browsing on old browsers
 * [Telnet](Telnet) - Legacy remote access terminal/CLI connection
@@ -42,6 +44,7 @@ For each item in the list, a link is provided to the specific tool/service docum
 ## Microsoft Windows 95 - 11
 * [Samba](Samba) - LANman/NTLM, SMB, CIFS file sharing, auto-negotiating support for SMB1/2/3
 * [FTP](FTP) - File Transfer Protocol
+* [[PyGopherd]] Gopher protocol for file browsing/sharing
 * [HTTP](HTTP) - Hyper Text Transfer Protocol
 * [WebOne](WebOne) - HTTP 1.x proxy for web browsing on old browsers
 * [Telnet](Telnet) - Legacy remote access terminal/CLI connection
@@ -74,3 +77,4 @@ For each item in the list, a link is provided to the specific tool/service docum
 * [[OpenSSH]] Secure/encrypted remote file copying and command line
 * [[Telnet]] Legacy unencrypted remote command line
 * [[NFS]] UNIX Network File system versions, auto-negotiates versions 2, 3 or 4
+* [[PyGopherd]] Gopher protocol for file browsing/sharing
