@@ -11,6 +11,7 @@ sending NAK (4, Missing mode)
 May require specific DHCP patches to operate
 
 ### References
+* https://discussions.apple.com/thread/765305  extract netboot/applications .img from dmg
 * https://keith.github.io/xcode-man-pages/bootpd.8.html
 * https://lists.thekelleys.org.uk/pipermail/dnsmasq-discuss/2010q1/003638.html
 * https://github.com/jekkos/netboot-osx
