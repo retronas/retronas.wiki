@@ -1,6 +1,8 @@
 # Netboot - Mac
 Using dnsmasq + tftp-hpa, we wanted put support and dnsmasq-tftp is read only
 
+target was to netboot os9
+
 dnsmasq portion works, tftp returns this in verbose mode the the client stops the netboot and tries the next device (hdd)
 ```
 sending NAK (4, Missing mode)
@@ -9,6 +11,8 @@ sending NAK (4, Missing mode)
 May require specific DHCP patches to operate
 
 ### References
+* https://lists.thekelleys.org.uk/pipermail/dnsmasq-discuss/2010q1/003638.html
+* https://github.com/jekkos/netboot-osx
 * http://mike.passwall.com/macnc/ahowto.html
 * https://docs.google.com/spreadsheets/d/19EqaMTb7nOM0llvNgqG3gFjYa-QxPuvVWH8KtNdCJbc/edit?authkey=COLI2e4G&authkey=COLI2e4G#gid=0
 * https://www.macos.utah.edu/documentation/system_deployment/netboot/netboot_overview/mainColumnParagraphs/09/document/Inside_NetBooting.pdf
