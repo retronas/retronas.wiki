@@ -56,8 +56,8 @@ apple:~ appman$
 
 6. NetBoot.pkg is a directory, you'll want the NetBoot.pax.gz file from within it
 7. Confirm the NetBoot.pax.gz md5
- 1. `ls -la "/Volumes/NetBoot for Mac OS 9/English/NetBoot.pkg/Contents/Resources/NetBoot.pax.gz"
- 1. `cd  "/Volumes/NetBoot for Mac OS 9/English/NetBoot.pkg/Contents/Resources/"
+ 1. `ls -la "/Volumes/NetBoot for Mac OS 9/English/NetBoot.pkg/Contents/Resources/NetBoot.pax.gz"`
+ 1. `cd  "/Volumes/NetBoot for Mac OS 9/English/NetBoot.pkg/Contents/Resources/"`
  1. `md5 -r NetBoot.pax.gz` should be `8b7cf6b1894d87be17d2aef6fe600ee4`
 8. TBA
 
