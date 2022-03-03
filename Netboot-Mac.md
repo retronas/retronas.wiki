@@ -12,19 +12,24 @@ May require specific DHCP patches to operate
 
 
 ## Netboot MACOS9 (iMac G3)
-You'll need OSX to unpack the dmg, no other tools i've tried have worked that includes (dmg2img, apfs-fuse, 7z etc), these notes will be a combination of gui/cli based ssh to the Mac OSX10 instance, **needs to be fleshed out for final publish**
+You'll need OSX to unpack the dmg, no other tools i've tried have worked that includes (dmg2img, apfs-fuse, 7z etc), these notes will be a combination of gui/cli based ssh to the Mac OSX10 instance, and only focus on the English images
 
-file comes back as `data` not anything usefule
+**needs to be fleshed out for final publish**
+
+file comes back as `data` not anything useful
 ```
 apple:~/Desktop appman$ file NetBoot9.dmg 
 NetBoot9.dmg: data
 apple:~/Desktop appman$ 
 ```
 
-Tools
+### Tools
 - OSX (Tested 10.4)
-- [Pacifist](https://www.charlessoft.com/pacifist_olderversions.html)
 
+
+### Method
+
+#### Extract the NetBoot images
 1. Download NetBoot9.dmg (md5:`3020b3968cb5448ad74da8ca3f11ff40`)
 1. Drop NetBoot9.dmg onto your RetroNAS share (samba/afp)
 1. Copy the dmg from RetroNAS to the local disk (Desktop used hereafter)
@@ -42,7 +47,7 @@ $ hdiutil attach ~/Desktop/NetBoot9.dmg
 /dev/disk2s9        	Apple_HFS                      	/Volumes/NetBoot for Mac OS 9
 ```
 
-5. ls the new Volume `ls -la "/Volumes/NetBoot for Mac OS 9/English/"`
+1. ls the new Volume `ls -la "/Volumes/NetBoot for Mac OS 9/English/"`
 ```
 apple:~ appman$ ls -la "/Volumes/NetBoot for Mac OS 9/English/"
 total 160
@@ -53,14 +58,33 @@ drwxr-xr-x    4 appman  appman    136 Sep 19  2002 NetBoot Desktop Admin
 drwxr-xr-x    3 appman  appman    102 Sep 14  2002 NetBoot.pkg
 apple:~ appman$ 
 ```
+_(NB: Nesting isn't working in this listing ... weird)_
+1. NetBoot.pkg is a directory, you'll want the NetBoot.pax.gz file from within it
+1. Confirm the NetBoot.pax.gz md5
+  1. `ls -la "/Volumes/NetBoot for Mac OS 9/English/NetBoot.pkg/Contents/Resources/NetBoot.pax.gz"`
+  1. `cd  "/Volumes/NetBoot for Mac OS 9/English/NetBoot.pkg/Contents/Resources/"`
+  1. `md5 -r NetBoot.pax.gz` should be `8b7cf6b1894d87be17d2aef6fe600ee4`
+1. Copy NetBoot.pax.gz to a temporary folder on the Desktop
+  1. `mkdir ~/Desktop/NetBootTemp`
+  1. `cp "/Volumes/NetBoot for Mac OS 9/English/NetBoot.pkg/Contents/Resources/NetBoot.pax.gz" ~/Desktop/NetBootTemp`
+1. Unpack it NetBoot.pax.gz
+  1. `cd ~/Desktop/NetBootTemp
+  1. `gunzip NetBoot.pax.gx`
+  1. `pax -r -f Netboot.pax`
+1. Permit access to the new NetBootInstallation folder
+  1. `chmod 755 NetBootInstallation`
+1. Copy the files out of the folder to your RetroNAS
+  1. `Applications HD.img` (md5:`0c280a5bad5ef681b0d4c31981550009`)
+  1. `Mac OS ROM` (md5:`3c08de22aeaa7d7fdb14df848fbaa90d`)
+  1. `NetBoot HD.img` (md5:`fc2614528cb9b2cb6685d76e0b766bbe`)
 
-6. NetBoot.pkg is a directory, you'll want the NetBoot.pax.gz file from within it
-7. Confirm the NetBoot.pax.gz md5
- 1. `ls -la "/Volumes/NetBoot for Mac OS 9/English/NetBoot.pkg/Contents/Resources/NetBoot.pax.gz"`
- 1. `cd  "/Volumes/NetBoot for Mac OS 9/English/NetBoot.pkg/Contents/Resources/"`
- 1. `md5 -r NetBoot.pax.gz` should be `8b7cf6b1894d87be17d2aef6fe600ee4`
-8. TBA
 
+The rest is still too come, exciting right ... this is as far as I've gotten
+
+#### Setup the folders
+#### Install dnsmasq and tftp-hpa
+#### Install mac-netboot dnsmasq config
+#### Netboot the iMAC
 
 
 ### References
