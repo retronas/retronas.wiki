@@ -10,6 +10,59 @@ sending NAK (4, Missing mode)
 
 May require specific DHCP patches to operate
 
+
+## Netboot MACOS9 (iMac G3)
+You'll need OSX to unpack the dmg, no other tools i've tried have worked that includes (dmg2img, apfs-fuse, 7z etc), these notes will be a combination of gui/cli based ssh to the Mac OSX10 instance, **needs to be fleshed out for final publish**
+
+file comes back as `data` not anything usefule
+```
+apple:~/Desktop appman$ file NetBoot9.dmg 
+NetBoot9.dmg: data
+apple:~/Desktop appman$ 
+```
+
+Tools
+- OSX (Tested 10.4)
+- [Pacifist](https://www.charlessoft.com/pacifist_olderversions.html)
+
+1. Download NetBoot9.dmg (md5:`3020b3968cb5448ad74da8ca3f11ff40`)
+1. Drop NetBoot9.dmg onto your RetroNAS share (samba/afp)
+1. Copy the dmg from RetroNAS to the local disk (Desktop used hereafter)
+1. Mount the image `hdiutil attach ~/Desktop/NetBoot9.dmg`
+
+```
+$ hdiutil attach ~/Desktop/NetBoot9.dmg 
+/dev/disk2          	Apple_partition_scheme         	
+/dev/disk2s1        	Apple_partition_map            	
+/dev/disk2s2        	Apple_Driver43                 	
+/dev/disk2s3        	Apple_Driver43_CD              	
+/dev/disk2s5        	Apple_Driver_ATAPI             	
+/dev/disk2s6        	Apple_Driver_ATAPI             	
+/dev/disk2s7        	Apple_Patches                  	
+/dev/disk2s9        	Apple_HFS                      	/Volumes/NetBoot for Mac OS 9
+```
+
+5. ls the new Volume `ls -la "/Volumes/NetBoot for Mac OS 9/English/"`
+```
+apple:~ appman$ ls -la "/Volumes/NetBoot for Mac OS 9/English/"
+total 160
+drwxr-xr-x    5 appman  appman    170 Sep 19  2002 .
+drwxrwxr-t   10 appman  appman    374 Sep 19  2002 ..
+-rw-r--r--    1 appman  appman  79632 Jun 19  2002 About NetBoot.pdf
+drwxr-xr-x    4 appman  appman    136 Sep 19  2002 NetBoot Desktop Admin
+drwxr-xr-x    3 appman  appman    102 Sep 14  2002 NetBoot.pkg
+apple:~ appman$ 
+```
+
+6. NetBoot.pkg is a directory, you'll want the NetBoot.pax.gz file from within it
+7. Confirm the NetBoot.pax.gz md5
+ 1. `ls -la "/Volumes/NetBoot for Mac OS 9/English/NetBoot.pkg/Contents/Resources/NetBoot.pax.gz"
+ 1. `cd  "/Volumes/NetBoot for Mac OS 9/English/NetBoot.pkg/Contents/Resources/"
+ 1. `md5 -r NetBoot.pax.gz` should be `8b7cf6b1894d87be17d2aef6fe600ee4`
+8. TBA
+
+
+
 ### References
 * https://discussions.apple.com/thread/765305  extract netboot/applications .img from dmg
 ^ https://www.betaarchive.com/forum/viewtopic.php?t=28133
