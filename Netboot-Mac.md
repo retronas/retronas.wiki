@@ -68,7 +68,7 @@ _(NB: Nesting isn't working in this listing ... weird)_
   1. `mkdir ~/Desktop/NetBootTemp`
   1. `cp "/Volumes/NetBoot for Mac OS 9/English/NetBoot.pkg/Contents/Resources/NetBoot.pax.gz" ~/Desktop/NetBootTemp`
 1. Unpack it NetBoot.pax.gz
-  1. `cd ~/Desktop/NetBootTemp
+  1. `cd ~/Desktop/NetBootTemp`
   1. `gunzip NetBoot.pax.gx`
   1. `pax -r -f Netboot.pax`
 1. Permit access to the new NetBootInstallation folder
