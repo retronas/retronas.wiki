@@ -14,6 +14,7 @@ More information can be found here:
 
 gogrepo is a Python script that allows you to back up your entire GOG library, written by GitHub user "Eddie3", the original can be found here:
 * https://github.com/eddie3/gogrepo
+
 early 2022 the original project started failing to sync completely so we forked, fixed it and migrated RetroNAS across, our version can be found here
 * https://github.com/sairuk/gogrepo
 
