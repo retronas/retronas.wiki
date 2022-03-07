@@ -66,7 +66,7 @@ a dict object, basic menu structure is
 | prompt | (WUI only) overwrride the global button element text for this item | 
 | type | See *Types* | 
 | group | Used to group similar commands together, WUI only, not yet implemented |
-| command | the execution params for the item, dependant on type, colon seperated, dependant on runner support | 
+| command | the execution params for the item, dependant on type, colon seperated, dependant on runner support |
 
 ## Prefix
 This are pre-pended automatically based on type
@@ -87,7 +87,8 @@ More types are probably required but this is what we have at the moment
 | install  |  This is an installer type that executes `ansible_runner.sh`  |
 | script-static | A script of type static exists in `scripts/static` and execute with elevated privs |
 | input:[type] | This is a WIP, expected to be used for form generation |
-| dialogyn | A Yes/No dialog |
+| dialog_yn | A Yes/No dialog |
+| dialog_input | A dialog with an input field, used `input.sh` |
 
 # TUI
 The TUI Is driven from functions in `common.sh` and a standard menu file based on type of dialog requested for menus this `menu.sh`
