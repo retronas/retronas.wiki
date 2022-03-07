@@ -6,6 +6,12 @@ Getting started:
 * [[Installing RetroNAS]]
 * [[Storage]]
 
+Contributing
+* [[Bugs]]
+* [[Structure]]
+* [[Testing RetroNAS]]
+* [[Ideas]] potential future state stuff
+
 Multi-system protocols:
 * [[EtherDFS]] MS-DOS/FreeDOS
 * [[Netatalk]] AppleTalk/AFP
@@ -34,7 +40,6 @@ Services:
 * [[ROM import]] Smokemonsters SMDB
 * [[TCPser]] Software Hayes Modem
 
-
 Tools:
 * [[gogrepo]] Sync your GOG installers
 * [[SabreTools]] DAT management tool
@@ -47,16 +52,13 @@ On-Device Management:
 * [[pfsshell]] PFS shell / PFS fuse 
 * [xboxmanager](https://github.com/sairuk/cockpit-xboxmanager) An experimental XBOX Manager
 
-Other:
-* [[Generic ROMs folder]]
-* [[Bugs]]
-* [[Testing RetroNAS]]
-* [[Other projects and sites]]
-* [[laptop-ao]]
-* [[Ideas]] potential future state stuff
-
 Advanced storage options:
 * [[BtrFS]] RAID, Snapshots, Compression, Deduplication (TBA)
 * [[FAT]] sub-mount (TBA)
 * [[MDRAID]] (TBA)
 * [[LVM]] (TBA)
+
+Other:
+* [[Generic ROMs folder]]
+* [[Other projects and sites]]
+* [[laptop-ao]]
