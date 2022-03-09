@@ -86,19 +86,6 @@ It's advised to manually sync the user that all RetroNAS shares are exported as 
 
 ### SMB1 Security
 
-There's quite a bit of misinformation around enabling SMB1 on home networks being a security risk. The cited attack being the famous "Eternal Blue" attack on SMB1 servers:
-* https://en.wikipedia.org/wiki/EternalBlue
-
-Eternal Blue affects *Windows Servers* only, which includes Windows desktop versions that enable SMB1 and offer open shares.  This can be mitigated by disabling any shares on your retro Windows computers, and using them only as clients back to RetroNAS.
-
-Samba (the software used by RetroNAS to offer SMB1) is NOT exploitable after Samba version 4.6.4.  RetroNAS and Debian 11 use (Samba 4.13)[https://packages.debian.org/bullseye/samba].
-
-Samba will auto-negotiate the highest common level of the SMB protocol when clients connect in. 
-
-## Security
-
-### SMB1 Security
-
 There's quite a bit of misinformation around enabling SMB1 on home networks being a security risk. The cited attack being the infamous "EternalBlue" attack on Windows SMB1 servers:
 * https://en.wikipedia.org/wiki/EternalBlue
 
