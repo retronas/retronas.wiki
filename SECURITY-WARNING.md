@@ -2,7 +2,9 @@
 
 RetroNAS installs and enables numerous legacy protocols, many of which are highly insecure by design (in order to be compatible with legacy/retro computers and operating systems). These protocols frequently have known, unfixable exploits due to their legacy nature, and often transmit information such as your Raspberry Pi's usernames and passwords in cleartext (unencrypted). Some of the protocols implemented offer encryption that is very old, and trivially crackable on modern, high-powered CPUs and GPUs. 
 
-Please take every effort to keep RetroNAS behind a router/firewall on a private network, and never put it on a device with a public IP address.
+Do not use RetroNAS to store personal, private or confidential data. 
+
+Keep RetroNAS behind a router/firewall on a private network, and never put it on a device with a public IP address.
 
 Putting your entire retro network on a separate subnet or VLAN behind an internal firewall is also recommended if you have the equipment/skills.
 
