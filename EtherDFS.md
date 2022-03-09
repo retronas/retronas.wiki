@@ -94,3 +94,8 @@ Using the CD-ROM speed measurement tool included with the game "Dune", the follo
 * Grant's Pentium 200MMX with Intel Pro 100Mbit/s PCI NIC: 2253 KB/s
 
 ![etherdfs_grant_pentium200mmx.jpg](https://raw.githubusercontent.com/wiki/danmons/retronas/images/etherdfs_grant_pentium200mmx.jpg)
+
+## Further reading
+
+See Pierre32's excellent Medium blog for interesting things to do with EtherDFS and Samba on DOS and Windows:
+* https://pierre32.medium.com/
