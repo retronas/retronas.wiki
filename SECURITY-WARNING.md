@@ -13,4 +13,10 @@ Please also remember that data on a NAS isn't a backup just by itself. If you ca
 * 2 copies onsite on different systems/media
 * 1 copy offsite
 
+Likewise any person with a military background will tell you gleefully that "two is one, and one is none". 
+
 Fire, flood and fat-fingers can all cause data loss.  Please take care. 
+
+# Protocol-specific security notes
+
+## [[Samba#Security]]
