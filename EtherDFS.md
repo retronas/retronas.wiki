@@ -4,7 +4,7 @@
 
 EtherDFS is a lightweight layer 2 file sharing and drive mapping protocol for MS-DOS. It requires far less CPU and memory than alternatives, doesn't require a full TCP/IP stack (unlike heavy-weight options like Microsoft or LANMan style file sharing), and can be mounted like a real DOS drive letter (unlike FTP). 
 
-EtherDFS is written by Brian Holdsworth.  Find the main project here:
+EtherDFS is written by Mateusz Vistelink and Brian Holdsworth.  Find the main project here:
 * [EtherDFS Client](https://github.com/BrianHoldsworth/etherdfs-client)
 * [EtherDFS Server](https://github.com/BrianHoldsworth/etherdfs-server)
 
