@@ -22,3 +22,7 @@ Please note that all content, including files, filenames, usernames and password
 ## Usage
 
 Run any standard FTP client, and point it to the RPi's IP address on the default FTP port (TCP port 21).  Use your RetroNAS/RPi's standard username and password to log in and transfer files in either direction (to or from your RetroNAS/RPi). 
+
+## Security
+
+FTP transmits usernames and passwords in cleartext (unencrypted data that can be seen real time as it is transmitted on a network), and transfers all data unencrypted. Do not use FTP to store or transfer personal, private or confidential information. 
