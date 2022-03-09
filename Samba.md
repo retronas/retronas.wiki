@@ -93,7 +93,7 @@ Eternal Blue affects *Windows Servers* only, which includes Windows desktop vers
 
 Samba (the software used by RetroNAS to offer SMB1) is NOT exploitable after Samba version 4.6.4.  RetroNAS and Debian 11 use a fully security patched [Samba 4.13.X](https://packages.debian.org/bullseye/samba).
 
-Samba will auto-negotiate the highest common level of the SMB protocol when clients connect in. It can simultaneously handle legacy SMB1 clients connecting in, as well as the very latest SMB 3.1.1 clients (Windows 10, Windows 11, and other Samba clients like [[MiSTer-FPGA]]).  You can log on to your RetroNAS device via SSH and run the `smbstatus -vv` command to see every single connection and SMB protocol version.
+Samba will auto-negotiate the highest common level of the SMB protocol when clients connect in. It can simultaneously handle legacy SMB1 clients connecting in, as well as the very latest SMB 3.1.1 clients (Windows 10, Windows 11, modern macOS, and modern Linux clients like [[MiSTer-FPGA]]).  You can log on to your RetroNAS device via SSH and run the `smbstatus -vv` command to see every active connection and SMB protocol version used separately by each.
 
 ### NTLM Security
 
