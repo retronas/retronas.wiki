@@ -82,6 +82,38 @@ The default username for all RetroNAS shares is "pi", which is the default usern
 
 It's advised to manually sync the user that all RetroNAS shares are exported as (defaulted to "pi", the default RPiOS user) so that RPiOS/Llinux and Samba match.  You can use either the `passwd` command from the RPiOS command line, or [Cockpit](Cockpit) to set the Linux password, and browse to "Global Configuration" -> "Configure RetroNAS Password" to set the SMB password.
 
+## Security
+
+### SMB1 Security
+
+There's quite a bit of misinformation around enabling SMB1 on home networks being a security risk. The cited attack being the famous "Eternal Blue" attack on SMB1 servers:
+* https://en.wikipedia.org/wiki/EternalBlue
+
+Eternal Blue affects *Windows Servers* only, which includes Windows desktop versions that enable SMB1 and offer open shares.  This can be mitigated by disabling any shares on your retro Windows computers, and using them only as clients back to RetroNAS.
+
+Samba (the software used by RetroNAS to offer SMB1) is NOT exploitable after Samba version 4.6.4.  RetroNAS and Debian 11 use (Samba 4.13)[https://packages.debian.org/bullseye/samba].
+
+Samba will auto-negotiate the highest common level of the SMB protocol when clients connect in. 
+
+## Security
+
+### SMB1 Security
+
+There's quite a bit of misinformation around enabling SMB1 on home networks being a security risk. The cited attack being the famous "Eternal Blue" attack on SMB1 servers:
+* https://en.wikipedia.org/wiki/EternalBlue
+
+Eternal Blue affects *Windows Servers* only, which includes Windows desktop versions that enable SMB1 and offer open shares.  This can be mitigated by disabling any shares on your retro Windows computers, and using them only as clients back to RetroNAS.
+
+Samba (the software used by RetroNAS to offer SMB1) is NOT exploitable after Samba version 4.6.4.  RetroNAS and Debian 11 use (Samba 4.13)[https://packages.debian.org/bullseye/samba].
+
+Samba will auto-negotiate the highest common level of the SMB protocol when clients connect in. It can simultaneously handle legacy SMB1 clients connecting in, as well as the very latest SMB 3.1.1 clients (Windows 10, Windows 11, and other Samba clients like [[MiSTer-FPGA]]).  You can log on to your RetroNAS device via SSH and run the `smbstatus -vv` command to see every single connection and SMB protocol version.
+
+### NTLM Security
+
+NTLM is a legacy challenge-response authentication system enabled by RetroNAS. It uses legacy hashing and encryption tools that are trivially crackable in the 21st century. In this regard, consider NTLM to offer as little security as plain-text protocols like [[FTP]] or [[Telnet]] that send usernames and passwords in cleartext, or [[FTP]], [[HTTP]], [[Telnet]], [[NFS]] versions 2 and 3 that send data unencrypted. 
+
+This applies to DOS and Win9X/WinMe clients only.  If a modern SMB client connects (Windows 2000 and up, MacOSX/macOS, Linux, [[MiSTer-FPGA]] etc) these will auto-negotiate more modern protocol.  To see which clients are using which protocols, log on to your RetroNAS device via SSH and run `smb-status -vv`. 
+
 ## Items enabled
 
 RetroNAS enables the following protocols, algorithms, tools and APIs, many of which are extremely insecure, but necessary for older systems to work:
