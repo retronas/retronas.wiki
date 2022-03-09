@@ -111,6 +111,7 @@ Samba will auto-negotiate the highest common level of the SMB protocol when clie
 ### NTLM Security
 
 NTLM is a legacy challenge-response authentication system enabled by RetroNAS. It uses legacy hashing and encryption tools that are trivially crackable in the 21st century. In this regard, consider NTLM to offer as little security as plain-text protocols like [[FTP]] or [[Telnet]] that send usernames and passwords in cleartext, or [[FTP]], [[HTTP]], [[Telnet]], [[NFS]] versions 2 and 3 that send data unencrypted. 
+* https://en.wikipedia.org/wiki/NT_LAN_Manager
 
 This applies to DOS and Win9X/WinMe clients only.  If a modern SMB client connects (Windows 2000 and up, MacOSX/macOS, Linux, [[MiSTer-FPGA]] etc) these will auto-negotiate more modern protocol.  To see which clients are using which protocols, log on to your RetroNAS device via SSH and run `smb-status -vv`. 
 
