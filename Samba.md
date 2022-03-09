@@ -41,6 +41,8 @@ Sony PlayStation 2 running the [OpenPS2Loader](OpenPS2Loader) homebrew can read 
 
 [MiSTer FPGA](MiSTer-FPGA) can mount CIFS shares and load ROM, ISO, BIN/CUE, VHD and many more image formats. 
 
+[[XBox360]] can mount SMB servers to load games over network from RetroNAS.
+
 ## Apple Bonjour
 
 Samba will advertise itself via Avahi (an open source version of the Zero-configuration protocols that make up Bonjour) to Mac clients.  More information here:
@@ -75,6 +77,8 @@ To confirm Samba is installed and running, run RetroNAS and navigate to "Check s
 To extend this for PlayStation 2, choose "Sony PS2 OpenPS2Loader SMB Config".  This will create a "ps2" share that OpenPS2Loader ("OPL2") can use directly, and below it the following shares needed for OPL2.  See the [OpenPS2Loader](OpenPS2Loader) wiki page for details.
 
 To extend this for the MiSTer FPGA, choose "MiSTer FPGA CIFS config".  This will create a "mister" share that can be accessed via the MiSTer cores when loading games and software.  See the [MiSTer FPGA](MiSTer-FPGA) wiki page for more details.
+
+To extend this for XBox360, choose "Microsoft XBox 360 SMB config". This will create an "xbox360" share that can be accessed via a modded XBox360 running a custom dash to load games over the network. See the [[XBox360]] wiki page for more details. 
 
 ## Usernames and passwords
 
