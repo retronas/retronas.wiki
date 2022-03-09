@@ -94,3 +94,8 @@ RetroNAS enables the following protocols, algorithms, tools and APIs, many of wh
   * https://en.wikipedia.org/wiki/NT_LAN_Manager
 * LANMAN (LAN Manager) hash, a password hashing algorithm used in much older versions of Windows.  Very weak and easily broken. 
   * https://en.wikipedia.org/wiki/LAN_Manager
+
+## Further reading
+
+See Pierre32's excellent Medium blog for interesting things to do with EtherDFS and Samba on DOS and Windows:
+* https://pierre32.medium.com/
