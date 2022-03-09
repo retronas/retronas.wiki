@@ -16,7 +16,7 @@ WebOne is written in Microsoft .NET ("Dot Net"), and requires the .NET Core 3.1.
 
 A newer RPi3 or RPi4 will have no problems. 
 
-## SECURITY WARNING
+## Security
 
 WebOne brings compatibility to computers that existed in an era gone by when encryption was weaker or non-existent, and certain security features like ad-blocking didn't exist.  WebOne has some built in settings to block a few bad sites, however there's still a lot of awful stuff on the modern Internet that can cause an old computer harm.  Similarly, WebOne breaks encryption and security intentionally (to be more compatible with old browsers that can't do this).  So please be very careful when using it to enter usernames and passwords into sites, and don't do anything silly like access your banking and finance tools via old computers (even if you really, really hate new computers). 
 
