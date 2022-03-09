@@ -20,5 +20,6 @@ Likewise any person with a military background will tell you assuredly that "two
 Fire, flood and fat-fingers can all cause data loss.  Please take care. 
 
 # Protocol-specific security notes
+* [[FTP#Security]]
 * [[Samba#Security]]
 * [[WebOne#Security]]
