@@ -99,7 +99,7 @@ Samba will auto-negotiate the highest common level of the SMB protocol when clie
 
 ### SMB1 Security
 
-There's quite a bit of misinformation around enabling SMB1 on home networks being a security risk. The cited attack being the infamous "EternalBlue" attack on SMB1 servers:
+There's quite a bit of misinformation around enabling SMB1 on home networks being a security risk. The cited attack being the infamous "EternalBlue" attack on Windows SMB1 servers:
 * https://en.wikipedia.org/wiki/EternalBlue
 
 Eternal Blue affects *Windows Servers* only, which includes Windows desktop versions that enable SMB1 and offer open shares.  This can be mitigated by disabling any shares on your retro Windows computers, and using them only as clients back to RetroNAS.
