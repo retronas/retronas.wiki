@@ -15,6 +15,9 @@ Here's a very small list of a few interesting ones:
 * RGBtoHDMI - Use a Raspberry Pi to take video signals from old computers with up to 12bit RGB analogue output and scale them up lag-free to modern high resolution HDMI displays:
   * https://github.com/hoglet67/RGBtoHDMI
 
+# Blogs / channels / guides
+* See Pierre32's Medium blog for interesting DOS and Windows things done with RetroNAS:
+  * https://pierre32.medium.com/
 
 # Community Discussions
 This is not a definitive listing, but you might find helpful info from the community in any of the below
