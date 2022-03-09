@@ -21,3 +21,4 @@ Fire, flood and fat-fingers can all cause data loss.  Please take care.
 
 # Protocol-specific security notes
 * [[Samba#Security]]
+* [[WebOne#Security]]
