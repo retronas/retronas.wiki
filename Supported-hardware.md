@@ -2,16 +2,16 @@
 
 ## Raspberry Pi models and RPiOS
 
-RetroNAS currently supports any Raspberry Pi that runs Raspberry Pi OS 11, based on Debian 11 "Bullseye", initially released October 2021. 
+RetroNAS currently supports any Raspberry Pi that runs Raspberry Pi OS 11, based on Debian 11 "Bullseye", initially released October 2021. 64bit RPiOS is recommended for better support with very large hard drives.
 
 You can find Raspberry Pi OS ("RPiOS") downloads on the Raspberry Pi foundation's official website:
 * https://www.raspberrypi.com/software/operating-systems/
 
-Older versions (10 Buster, aka "Raspberry Pi OS Legacy", etc) may work for certain features, however they remain untested and unsupported. Similarly OSes such as Ubuntu may work, but also remain untested and unsupported.
+Older versions (10 Buster, aka "Raspberry Pi OS Legacy", etc) may work for certain features, however they remain untested and unsupported. Similarly OSes such as Ubuntu may work for some items, but also remain untested and unsupported. Please do not submit bugs/issues for anything that isn't Debian 11.
 
 ## x86, x86_64, Intel and AMD CPUs
 
-RetroNAS is supported on all PC hardware that supports Debian 11 Bullseye.  That includes modern Intel and AMD CPUs, as well as virtual machines that run on them (e.g.: Intel or AMD based PCs and Macs running Debian 11 VMs).  See the notes below about 32bit vs 64bit software.  Also see the notes below about VMs and networking requirements.
+RetroNAS is supported on all PC hardware that supports Debian 11 Bullseye.  That includes modern Intel and AMD CPUs, as well as virtual machines that run on them (e.g.: Intel or AMD based PCs and Macs running Debian 11 VMs).  64bit is recommended for better support with very large hard drives.  Also see the notes below about VMs and networking requirements.
 
 Note that the official name for x86_64 (sometimes referred to as "x64") is "AMD64".  When this is listed on a Linux distribution it doesn't refer to the CPU brand (i.e.: it's not "AMD only"). The official CPU architecture is named AMD64, and supports all Intel and AMD 64bit x86 CPUs. 
 
@@ -34,9 +34,9 @@ Any cheap home Internet router/firewall device is adequate to offer DHCP and IP 
 
 The vast majority of RetroNAS tools use TCP or UDP over IPv4.  IPv6 is completely untested (and many very old operating systems are unable to use it anyway). There is one non-IP protocol currently (EtherDFS, mentioned above) with a few others in planning (documentation to be provided once they are added). 
 
-## 32bit and 64bit
+## 32bit or 64bit ?
 
-Either 32bit or 64bit RPiOS will work fine, however RPiOS 64bit is also recommended for performance.  As of February 2022 RPiOS 64bit is officially supported by the Raspberry Pi foundation, and can be downloaded here:
+RetroNAS is recommended to be installed on 64bit software where possible.  As of February 2022 RPiOS 64bit is officially supported by the Raspberry Pi foundation, and can be downloaded here:
 * https://www.raspberrypi.com/software/operating-systems/#raspberry-pi-os-64-bit
 
 Note that 64bit Raspberry Pi OS will only work on models that come with 64bit CPUs, which at time of writing are the following models:
@@ -44,11 +44,15 @@ Note that 64bit Raspberry Pi OS will only work on models that come with 64bit CP
 * RPi Model 4B and 400
 * RPi Zero 2W
 
+32bit installs will work, however can have issues with very large hard disks. Please only choose 32bit if your hardware cannot support 64bit.
+
 For PC or VM hardware, likewise 64bit builds are recommended where possible. 
 
 Older x86 hardware may require 32bit, and Debian 11 will support 32bit x86 as far back as the "i686" architecture, including Intel Pentium Pro, Intel Pentium II, AMD K6-III+ and AMD K7.
 
 When downloading Debian 11 for PC/x86 architecture, 32bit is referred to as "i386", and 64bit (both AMD and Intel) is referred to as "AMD64". 
+
+When downloading Debian 11 for ARM architecture (including Raspberry Pi) architecture, 32bit is referred to as "armhf", and 64bit is referred to as "aarch64" or sometimes "ARM64". 
 
 ## Memory requirements
 
