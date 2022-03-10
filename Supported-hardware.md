@@ -71,7 +71,7 @@ Downloads and machine architectures available here:
 
 For virtualised setups, ensure you've bridged your Virtual Machine's network interface with the rest of your network (don't use "NAT" style virtual networking), and everything else should work identically.
 
-64bit is recommended, however 32bit should work equally as well. 
+64bit is recommended for better performance and support of very large hard drives, however 32bit should also work. 
 
 Like the Raspberry Pi, RAM depends entirely on how many services you have enabled.  For a simple 1-service system with no desktop GUI, as low as 512MB RAM should work fine.  Add a desktop GUI and a few more services, and 1-2GB is recommended. 
 
@@ -79,4 +79,4 @@ Many home/personal NAS devices offer VM support these days, and again can instal
 
 ## Apple M1
 
-The Apple M1 CPU is an aarch64 based architecture CPU (ARM 64bit), and somewhat similar to the Raspberry Pi 4.  macOS is NOT supported, however a VM running on macOS running Debian 11's aarch64 (aka "ARM64") build will work.  See the notes above about networking and memory requirements. 
+The Apple M1 CPU is an aarch64 based architecture CPU (ARM 64bit), and somewhat similar to the Raspberry Pi 4.  macOS is NOT supported, however a VM running on macOS running Debian 11's "aarch64" (aka "ARM64") build will work.  See the notes above about networking and memory requirements. 
