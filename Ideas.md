@@ -125,6 +125,7 @@ One day, pie in the sky stuff. nothing here is a commitment
   * [[240p test suite]] images
   * FreeDOS
   * GParted
+  * Open source games/ROMs ("Bad Apple" demo for various console/computer systems, etc)
 
 ## File copying (on device)
 * ~~[[Cockpit]] Good file copy/management tool see: cockpit-navigator~~
