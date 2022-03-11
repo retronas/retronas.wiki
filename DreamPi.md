@@ -16,7 +16,7 @@ I have forked it [here]() and begun trying to port it to python3
 * Clone my git repo
 * `cd dreampi/bin`
 * `apt install dnsutils libnetfilter-queue1 libnetfilter-queue-dev`
-* `apt install ./dc*
+* `apt install ./dc*`
 * `cd ..`
 * `python3 -m pip install -r requirements.txt`
 * `./dreampi --no-daemon`
