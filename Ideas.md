@@ -141,7 +141,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 
 ## Bulletin Board / BBS tools
 * Native Hosted, DOS VM maybe, expose local file system for file downloads
-* Dialup integration via DreamPi
+* Dialup integration via [[DreamPi]]
 * IP based for ppp connections. telnet connections
 
 ## DECnet
@@ -150,7 +150,7 @@ One day, pie in the sky stuff. nothing here is a commitment
   * https://www.kernel.org/doc/html/latest/networking/decnet.html
 
 ## Dialup modem
-* DreamPi - https://github.com/Kazade/dreampi
+* [[DreamPi]] - https://github.com/Kazade/dreampi || https://github.com/sairuk/dreampi 
   * Test with other devices/OSes that can do dialup
   * RetroNAS access over modem
   * Internet access over modem (optionally via WebOne)
