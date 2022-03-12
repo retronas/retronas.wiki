@@ -25,14 +25,36 @@ Can expect to see something like
 
 ```
 root@raspberrypi:/opt/retronas/bin/dreampi# ./dreampi.py --no-daemon
+AFO routing enabled
+Starting dcvoip process - Thanks Jonas Karlsson!
+Starting dcgamespy process - Thanks Jonas Karlsson!
+Starting dc2k2 process - Thanks Jonas Karlsson!
 Detecting connection and modem...
 Internet connected and device found!
 Dreamcast IP: 192.168.0.252
 Opening serial interface to ttyACM0
+Serial device settings
+ Baud: 57600
+ Bytes: 8
+ Parity: N
+ StopBits: 1
+ XON/XOFF: False
+ RTS/CTS: False
+ DSR/DTR: False
+Initiating Reset
 ATZ0
+OK
 ATE0
+OK
+ATX0
+OK
+Start Dial Tone
 AT+FCLASS=8
+OK
 AT+VLS=1
+OK
 AT+VSM=1,8000
-AT+VTX 
+OK
+AT+VTX
+CONNECT
 ```
