@@ -59,6 +59,17 @@ AT+VTX
 CONNECT
 ```
 
+Breakdown of the above `AT` commands
+| Command | Function  |
+| ------------ | ------------ |
+| ATZ0 |  Soft reset, restore profile 0  |
+| ATE0 | Disable command echo  |
+| ATX0  | Disable Dialtone and Busy signal detection with Basic command set  |
+| AT+FCLASS=8 |  Service Class ID,   `8` enter Voice Mode|
+| AT+VLS=1 |  Voice Line Select, Source/Destination selection, label `1` is DCE off-hook, connected to Telco provided with power to detect hook condition |
+| AT+VSM=1,8000 |  Voice compression method and sampling rate specifications  |
+| AT+VTX  |  Start the Voice Transmission Process  |
+
 # References
 * https://files.sandberg.world/support/manual/130-16%20AT%20Commands.pdf
 * https://www.gutenberg.org/files/33437/33437-h/33437-h.htm
@@ -66,6 +77,7 @@ CONNECT
 * https://en.wikipedia.org/wiki/Plain_old_telephone_service
 * https://tldp.org/HOWTO/Modem-HOWTO-12.html
 * https://tldp.org/HOWTO/Modem-HOWTO-18.html
+* https://ads.usr.com/support/5637/5637-ug/ref_voice.html
 
 TIL ZOC is still in development (rejoice)
 * https://www.emtec.com/downloads/zoc/
