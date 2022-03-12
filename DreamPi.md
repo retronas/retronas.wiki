@@ -70,6 +70,19 @@ Breakdown of the above `AT` commands
 | AT+VSM=1,8000 |  Voice compression method and sampling rate specifications  |
 | AT+VTX  |  Start the Voice Transmission Process  |
 
+
+# Command line options
+|  Option  | Description  |
+| ------------ | ------------ |
+| --no-daemon  | Run in the foreground, do not daemonize  |
+| --disable-dial-tone |  Don't use the dail tone mode, no voice/wav broadcast  |
+| start  |  start and daemonize  |
+| stop  |  stop dreampi daemon |
+| restart  | restart dreampi daemon |
+
+
+
+
 # References
 * https://files.sandberg.world/support/manual/130-16%20AT%20Commands.pdf
 * https://www.gutenberg.org/files/33437/33437-h/33437-h.htm
