@@ -13,4 +13,5 @@ I have forked it [here](https://github.com/sairuk/dreampi) and begun trying to p
 
 Additional info [here](https://github.com/sairuk/dreampi/wiki/Notes-on-DreamPi)
 
-This is currently blocked due to additional hardware requirements to initiate the connection
+# Roadblocks
+This is currently blocked from inclusion in RetroNAS due to additional hardware requirements to initiate the connection to test the code further
