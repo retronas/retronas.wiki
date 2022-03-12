@@ -12,3 +12,5 @@ Starting to look at DreamPi
 I have forked it [here](https://github.com/sairuk/dreampi) and begun trying to port it to python3
 
 Additional info [here](https://github.com/sairuk/dreampi/wiki/Notes-on-DreamPi)
+
+This is currently blocked due to additional hardware requirements to initiate the connection
