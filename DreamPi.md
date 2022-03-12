@@ -58,3 +58,14 @@ OK
 AT+VTX
 CONNECT
 ```
+
+# References
+* https://files.sandberg.world/support/manual/130-16%20AT%20Commands.pdf
+* https://www.gutenberg.org/files/33437/33437-h/33437-h.htm
+* https://electronics.stackexchange.com/questions/324590/why-telephone-dc-voltage-drops-to-about-8-volts
+* https://en.wikipedia.org/wiki/Plain_old_telephone_service
+* https://tldp.org/HOWTO/Modem-HOWTO-12.html
+* https://tldp.org/HOWTO/Modem-HOWTO-18.html
+
+TIL ZOC is still in development (rejoice)
+* https://www.emtec.com/downloads/zoc/
