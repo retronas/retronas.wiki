@@ -56,7 +56,7 @@ To use multiple mount options, separate them with a comma and no spaces.  For ex
 ```
 compress=lzo,noatime
 ```
-Will tell BtrFS to use compression on the file system, as well as never store "atime" (access time) data on disk.  This is very useful to reduce file IO on low end systems like Raspberry Pis where you may not care to store the time of every file read.
+Will tell BtrFS to use compression on the file system, as well as never store "atime" (access time) data on disk.  This is very useful to reduce file IO on low end systems like Raspberry Pis where you may not care to store the timestamp on disk of every file read or access.
 
 ## Checking compression levels
 
