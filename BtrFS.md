@@ -106,7 +106,9 @@ TBA
 
 You can mount a BtrFS formatted drive in Windows. This is useful if you want to connect the drive directly and manage the contents, or utilise faster USB3 connectivity on a desktop computer to transfer initially large data sets before migrating the drive to a 1GbE connected NAS.
 
-Install the WinBtrFS driver on Windows, reboot, and then attach the drive:
+WinBtrFS supports WindowsXP and up.
+
+Install the WinBtrFS driver on Windows, set your mount options in the Windows system registry, reboot, and then attach the drive:
 * https://github.com/maharmstone/btrfs
 
 Ensure you read the section on mount options.  You will need to set compression algorithms to match what you intend to use on your RetroNAS device.  These will need to be set in the Windows system registry before you mount your drive:
