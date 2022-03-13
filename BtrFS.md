@@ -14,6 +14,9 @@ BtrFS is a next-generation, "copy on write" (aka "CoW") file system that support
 * Instant RAID creation - no long waits to generate large RAID sets
 * Ability to hot-convert between RAID levels, add in new disks, resize, re-balance data, etc
 
+The official BtrFS project page including status and command references can be found here:
+* https://btrfs.wiki.kernel.org
+
 ## Why BtrFS for RetroNAS?
 
 Many file systems exist in Linux, and the platform can be somewhat overwhelming when it comes to choice of file systems.
