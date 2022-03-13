@@ -104,7 +104,7 @@ TBA
 
 ## BtrFS in Windows
 
-You can mount a BtrFS formatted drive in Windows. This is useful if you want to connect the drive directly and manage the contents, or utilise faster USB3 connectivity on a desktop computer to transfer initially large data sets before migrating the drive to a 1GbE connected NAS.
+You can mount a BtrFS formatted drive in Windows. This is useful if you want to connect the drive directly and manage the contents, or utilise faster USB3 connectivity (4.8Gbit/s max, depending on drive speed) on a desktop computer to transfer initially large data sets before migrating the drive to a 1GbE Ethernet NAS.
 
 WinBtrFS supports WindowsXP and up.
 
