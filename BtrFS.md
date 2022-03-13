@@ -37,7 +37,7 @@ With inline transparent compression (zstd recommended for Intel systems, lzo rec
 
 ## How to use BtrFS - single disk
 
-When formatting a single disk for your RetroNAS top level share, simply choose "BtrFS" as your file system instead of other Linux file systems such as ext4 or XFS.
+When formatting a single disk for your RetroNAS top level share using [[Cockpit]], simply choose "BtrFS" as your file system instead of other Linux file systems such as ext4 or XFS.
 
 ## Mount options and compression
 
