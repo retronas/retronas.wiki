@@ -17,6 +17,8 @@ BtrFS is a next-generation, "copy on write" (aka "CoW") file system that support
 The official BtrFS project page including status and command references can be found here:
 * https://btrfs.wiki.kernel.org
 
+There are currently 24 unique entities from approximately 10 large companies all contributing to BtrFS.  It is not under control or at the mercy of any one single company, entity or individual.  BtrFS is included in the Linux kernel and distributed with all modern Linux systems. 
+
 ## Why BtrFS for RetroNAS?
 
 Many file systems exist in Linux, and the platform can be somewhat overwhelming when it comes to choice of file systems.
