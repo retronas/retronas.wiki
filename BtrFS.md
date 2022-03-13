@@ -74,6 +74,8 @@ The line below that says "none" tells us how much of the data was uncompressible
 
 And finally, the "zstd" row tells us that a total of 2.5GB was compressed down to 1.2GB using zstd specifically, resulting in that compressible data being 49% of its original size (smaller % numbers are better).
 
+So any high level tool such as `ls` or checking this file via [[Samba]] in Windows using right-click -> properties will report the file as the full 2.7GB. However, on-disk, only 1.4GB of space is actually consumed.  To all external systems such as [[Samba]], [[OpenPS2Loader]], etc, the file looks normal, and no "unzip" style operation is required to access the contents.  BtrFS handles all of this transparently in the background. 
+
 This can be repeated for an entire directory.  For example:
 
 ```
