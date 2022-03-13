@@ -101,3 +101,10 @@ TBA.  Note that extra disks can be added after a single drive has been formatted
 ## Deduplication
 
 TBA
+
+## BtrFS in Windows
+
+You can mount a BtrFS formatted drive in Windows. This is useful if you want to connect the drive directly and manage the contents, or utilise faster USB3 connectivity on a desktop computer to transfer initially large data sets before migrating the drive to a 1GbE connected NAS.
+
+Install the WinBtrFS driver on Windows, reboot, and then attach the drive:
+* https://github.com/maharmstone/btrfs
