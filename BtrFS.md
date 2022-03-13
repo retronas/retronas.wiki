@@ -109,5 +109,5 @@ You can mount a BtrFS formatted drive in Windows. This is useful if you want to 
 Install the WinBtrFS driver on Windows, reboot, and then attach the drive:
 * https://github.com/maharmstone/btrfs
 
-Ensure you read the section on mount options.  You will need to set compression algorithms to match what you intend to use on your RetroNAS device.  These will need to be set in the system registry before you mount your drive:
+Ensure you read the section on mount options.  You will need to set compression algorithms to match what you intend to use on your RetroNAS device.  These will need to be set in the Windows system registry before you mount your drive:
 * https://github.com/maharmstone/btrfs#Mount-options
