@@ -53,7 +53,7 @@ On-Device Management:
 * [xboxmanager](https://github.com/sairuk/cockpit-xboxmanager) An experimental XBOX Manager
 
 Advanced storage options:
-* [[BtrFS]] RAID, Snapshots, Compression, Deduplication (TBA)
+* [[BtrFS]] RAID, Snapshots, Compression, Deduplication
 * [[FAT]] sub-mount (TBA)
 * [[MDRAID]] (TBA)
 * [[LVM]] (TBA)
