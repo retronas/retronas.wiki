@@ -139,7 +139,7 @@ cd /media/fat/ioping/usr/bin
 # Test the MicroSD card
 ./ioping /
 # Test the CIFS mount
-./ioping /media/fat/cifs/games/
+./ioping /media/fat/cifs/
 ```
 
 My test system is a Raspberry Pi 4 with a Hitachi 3TB 7200 RPM spindle drive in a USB3 caddy (model HUA723030ALA640) formatted as [[BtrFS]]. The system is connected by 1GbE wired Ethernet, with 2 network switches and roughly 50m of Cat5e cable between the MiSTer device and the RPi4. Results:
