@@ -142,7 +142,7 @@ cd /media/fat/ioping/usr/bin
 ./ioping /media/fat/cifs/games/
 ```
 
-My test system is a Raspberry Pi 4 with a Hitachi 3TB 7200 RPM spindle drive in a USB3 caddy (model HUA723030ALA640).  Results:
+My test system is a Raspberry Pi 4 with a Hitachi 3TB 7200 RPM spindle drive in a USB3 caddy (model HUA723030ALA640) formatted as [[BtrFS]].  Results:
 
 ```
 ./ioping /media/fat/cifs/
