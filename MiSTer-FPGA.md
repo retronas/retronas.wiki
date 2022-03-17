@@ -109,7 +109,7 @@ Once done, it will modify the MiSTer internal Linux system to re-run the script 
 
 Certain cores such as the PSX core require some strict timings for successful reads.  In the PSX core's case, 6ms is the maximum latency (i.e.: the total time taken for a single data read to be accessed).  This is a very different measurement to bandwidth, where we normally measure things in MB/s.  Latency instead is measured in time, again with the PSX core requiring 6ms (six milliseconds) or faster (i.e.: smaller number) to make it back into the system memory.
 
-We can test that latency with a handy tool called "ioping".  Similar to a regular network ping, this will measure how long a total round trip of the system asking for a 4KB block of data and then getting that block of data.
+We can test that latency with a handy tool called "ioping".  Similar to a regular network ping, this will measure how long a total round trip for the system to request and receive a 4KB block of data and then getting that block of data.
 
 We can download the Debian Bullseye armhf binary of ioping and use that directly on MiSTer.  To do so
 
@@ -157,4 +157,4 @@ My test system is a Raspberry Pi 4 with a Hitachi 3TB 7200 RPM spindle drive in 
 4 KiB <<< /media/fat/cifs/ (cifs //192.168.3.200/mister 2.73 TiB): request=9 time=1.12 ms
 ```
 
-Here we can see random 4KB IO read times are taking a total round trip of consistently under 1.5ms, well under the 6.0ms hard requirement for the PSX core. 
+Here we can see random 4KB IO read times are taking a total round trip of consistently under 1.6ms, well under the 6.0ms hard requirement for the PSX core. 
