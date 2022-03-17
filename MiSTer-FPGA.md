@@ -109,7 +109,7 @@ Once done, it will modify the MiSTer internal Linux system to re-run the script 
 
 Certain cores such as the PSX core require some strict timings for successful reads.  In the PSX core's case, 6ms is the maximum latency (i.e.: the total time taken for a single data read to be accessed).  This is a very different measurement to bandwidth, where we normally measure things in MB/s.  Latency instead is measured in time, again with the PSX core requiring 6ms (six milliseconds) or faster (i.e.: smaller number) to make it back into the system memory.
 
-We can test that latency with a handy tool called "ioping".  Similar to a regular network ping, this will measure how long a total round trip for the system to request and receive a 4KB block of data and then getting that block of data.
+We can test that latency with a handy tool called "ioping".  Similar to a regular network ping, this will measure how long a total round trip for the system to request and receive a 4KB block of data and have it ready for the FPGA core to access.
 
 We can download the Debian Bullseye armhf binary of ioping and use that directly on MiSTer.  To do so
 
