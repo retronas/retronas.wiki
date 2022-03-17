@@ -104,3 +104,57 @@ cd /media/fat/Scripts
 ```
 
 Once done, it will modify the MiSTer internal Linux system to re-run the script automatically on boot, as long as the `MOUNT_AT_BOOT="true"` option is set inside `cifs_mount.ini` (see above for instructions). 
+
+## Latency performance
+
+Certain cores such as the PSX core require some strict timings for successful reads.  In the PSX core's case, 6ms is the maximum latency (i.e.: the total time taken for a single data read to be accessed).  This is a very different measurement to bandwidth, where we normally measure things in MB/s.  Latency instead is measured in time, again with the PSX core requiring 6ms (six milliseconds) or faster (i.e.: smaller number) to make it back into the system memory.
+
+We can test that latency with a handy tool called "ioping".  Similar to a regular network ping, this will measure how long a total round trip of the system asking for a 4KB block of data and then getting that block of data.
+
+We can download the Debian Bullseye armhf binary of ioping and use that directly on MiSTer.  To do so
+
+* Ensure you've run cifs_mount.sh and that the CIFS share from RetroNAS is mounted.  You can verify this with the command `mount | grep cifs`
+* Run the following commands to download ioping:
+
+```
+# Change to the MiSTer MicroSD mount
+cd /media/fat
+# Make a temporary directory to use the tool
+mkdir ioping
+cd ioping
+# Download the ioping compressed archive
+wget http://ftp.debian.org/debian/pool/main/i/ioping/ioping_1.2-1_armhf.deb
+# Decompress the archive
+ar -vx ioping_1.2-1_armhf.deb
+# Decompress the data portion
+tar xvJf data.tar.xz
+```
+
+* Change to the binary directory, and use the tool to test various parts of the system
+* ioping runs constantly.  Cancel it with Control+C on your keyboard.
+
+```
+# Change to ioping binary dir
+cd /media/fat/ioping/usr/bin
+# Test the MicroSD card
+./ioping /
+# Test the CIFS mount
+./ioping /media/fat/cifs/games/
+```
+
+My test system is a Raspberry Pi 4 with a Hitachi 3TB 7200 RPM spindle drive in a USB3 caddy (model HUA723030ALA640).  Results:
+
+```
+./ioping /media/fat/cifs/
+4 KiB <<< /media/fat/cifs/ (cifs //192.168.3.200/mister 2.73 TiB): request=1 time=1.05 ms (warmup)
+4 KiB <<< /media/fat/cifs/ (cifs //192.168.3.200/mister 2.73 TiB): request=2 time=1.60 ms
+4 KiB <<< /media/fat/cifs/ (cifs //192.168.3.200/mister 2.73 TiB): request=3 time=1.38 ms
+4 KiB <<< /media/fat/cifs/ (cifs //192.168.3.200/mister 2.73 TiB): request=4 time=1.47 ms
+4 KiB <<< /media/fat/cifs/ (cifs //192.168.3.200/mister 2.73 TiB): request=5 time=1.17 ms
+4 KiB <<< /media/fat/cifs/ (cifs //192.168.3.200/mister 2.73 TiB): request=6 time=1.10 ms
+4 KiB <<< /media/fat/cifs/ (cifs //192.168.3.200/mister 2.73 TiB): request=7 time=1.03 ms (fast)
+4 KiB <<< /media/fat/cifs/ (cifs //192.168.3.200/mister 2.73 TiB): request=8 time=1.34 ms
+4 KiB <<< /media/fat/cifs/ (cifs //192.168.3.200/mister 2.73 TiB): request=9 time=1.12 ms
+```
+
+Here we can see random 4KB IO read times are taking a total round trip of consistently under 1.5ms, well under the 6.0ms hard requirement for the PSX core. 
