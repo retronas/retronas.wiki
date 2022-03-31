@@ -93,6 +93,10 @@ One day, pie in the sky stuff. nothing here is a commitment
 * Not Mac specific, despite name
 * listens on TCP/5000 by default, no conflicts
 
+## wrp
+* https://github.com/tenox7/wrp
+* Web Rendering Proxy. Another retro focused proxy that uses Chromium to render pages to static images. 
+
 ## GOG sync
 * Sync all GOG purchases to NAS on cron schedule
   * https://github.com/eddie3/gogrepo
