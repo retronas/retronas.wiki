@@ -83,9 +83,14 @@ Support is included for PS1/2/3 to use thise you will need ps3netsrv release 202
 
 ps3netsrv release 20220330 included fixes for sub directory parsing which is required to use the cd/dvd directories in the PS2ISO folders
 
-TO BE CONFIRMED
+### PS2 ISOs
 
-If you have a PS3 that does not support PS2 natively, you will need to use the PS2 Classics launcher and a set of encrypted isos. NB: These isos may not be compatible with OPL on a real PS2
+If you have a PS3 that does not support PS2 natively, you will need to use the PS2 Classics launcher and a set of ISO.BIN.ENC encrypted isos. NB: Encrypted isos and/or pkgs will not be compatible with OPL on a real PS2
+
+### Superslim models
+There are two methods for PS2 on PS3 for these models
+- HEN 2.0.2+ added encrypted iso support with the PS2 classics launcher, see PS2 ISOs section
+- HAN pkg methods are also supported on these models, pkgs will not be compatible with OPL on a real PS2
 
 ## Performance
 
