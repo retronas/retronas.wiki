@@ -77,6 +77,16 @@ You will be limited by the PS3's optical drive, which can only copy data at arou
 
 The writing process often breaks on-disk permissions.  To fix this, load RetroNAS, navigate to "Global Configuration" and then "Fix on-disk permissions".  Select the `ps3` folder and hit enter. This will change the on-disk permissions of that folder and all items below it to be usable by all RetroNAS services. 
 
+## Playstation 1/2/3
+
+Support is included for PS1/2/3 to use thise you will need ps3netsrv release 20220330 or greater. RetroNAS will always grab and compile the latest ps3netsrv at installation time.
+
+ps3netsrv release 20220330 included fixes for sub directory parsing which is required to use the cd/dvd directories in the PS2ISO folders
+
+TO BE CONFIRMED
+
+If you have a PS3 that does not support PS2 natively, you will need to use the PS2 Classics launcher and a set of encrypted isos. NB: These isos may not be compatible with OPL on a real PS2
+
 ## Performance
 
 You can use WiFi, however it will be VERY slow. The PS3 shipped with an 802.11g WiFi chip with a theoretical maximum of 54 Mbit/s (~6 MB/s), although in reality speeds are about half that. Conversely its wired Ethernet port is Gigabit (1000 Mbit/s, ~100 MB/s) spec, although maximum speeds are somewhat lower in reality, they are still much faster than WiFi (and faster than the PS3 optical drive too).
