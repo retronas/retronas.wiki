@@ -112,3 +112,11 @@ Some tests:
 Peak transfer speeds are difficult to benchmark, as they're either capped by the internal hard disk (where some games can copy data from optical disk to hard disk, for example), or by the peak 256 MB RAM of the PS3, which is filled quite quickly by faster transfer methods. 
 
 Network load times are certainly faster than optical drive, and likewise seek times are far lower.  However it is likely that an internal SSD drive, even at SATA1 limits, could offer slightly faster speeds, with the disadvantage of space limitations.  Larger spindle drives in the 4TB+ range can easily push over the 1 Gbit/s (100 MB/s) speeds of both the RPi4 and PS3 Gigabit Ethernet ports, be USB3 attached to the RPi4 (5 Gbit/s | 500 MB/s), and offer comparable speeds to an internal SATA1 SSD with far more space.
+
+## Troubleshooting
+If you are having issues with ps3netsrv on RetroNAS the best course of action is
+1. Reinstall ps3netserv from the Install menu to get the latest version
+1. Update webMAN-MOD from the ondevice updater ... webMAN Games > webMAN Setup > Update webMAN MOD > Install, then reboot after update.
+1. Collect as much information about your issue as possible and raise a ticket with us* or the [upstream](https://github.com/aldostools/webMAN-MOD/issues) project. 
+
+\* we may review your information and advise to raise a ticket with the upstream project
