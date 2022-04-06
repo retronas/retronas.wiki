@@ -70,14 +70,19 @@ a dict object, basic menu structure is
 
 ## Prefix
 This are pre-pended automatically based on type
+
 | Term  | Description  |
 | ------------ | ------------ |
 | d-  |  Dialog prefix, a standard menu  |
 | s-  |  Script prefix   |
-| m- | Modal prefix | 
+| m- | Modal prefix |
+| i- | input dialog |
+| f- | form dialog |
+| y- | yes/no dialog |
 
 ## Types
 More types are probably required but this is what we have at the moment
+
 | Type | Description |
 | ------------ | ------------ |
 | menu  |  Menu navigation and top level menus have this type |
@@ -89,6 +94,9 @@ More types are probably required but this is what we have at the moment
 | input:[type] | This is a WIP, expected to be used for form generation |
 | dialog_yn | A Yes/No dialog |
 | dialog_input | A dialog with an input field, used `input.sh` |
+| service_status | Query a systemd service |
+| form | form based dialog (theoretical) |
+
 
 # TUI
 The TUI Is driven from functions in `common.sh` and a standard menu file based on type of dialog requested for menus this `menu.sh`
