@@ -30,13 +30,15 @@ The tools do support zipped ROMs (files ending in the ".zip" extension), however
 
 Copy your "unorganised" ROMs into the `romimport` folder in the top level of your RetroNAS device.  You can use any copy method you like - [[Samba]], [[Netatalk]], [[FTP]], SFTP/SCP, etc.  Filenames don't matter, as the tools match on checksum ("digital fingerprint").
 
-Run `sudo /opt/retronas/retronas.sh` and navigate to "Run Tools and Scripts" and then "ROM import via Smokemonster SMDBs".
+Run `retronas` and navigate to "Tools" and then "ROM import via Smokemonster SMDBs".
 
 You will see a page that explains the process and asks you if you wish to proceed.  Select "Yes" to run the tool.
 
 The tool will update itself on each run from the latest SMDBs on GitHub, then scan selected SMDBs to copy the ROMs from `romimport` into the relevant sub-folder within `roms` - the [[Generic ROMs folder]], rename them as well as hardlink them to various sub-categories if relevant. They can then be accessed by connected client systems.
 
 If you don't need the contents of the `romimport` folder, feel free to delete files from there after the tool completes.  However you should verify that all titles have appeared as you expect before doing so. 
+
+After a scan completes, if you are missing any title they will be listed in the applicable _missing.txt file in the romimport folder.
 
 The tool will never over-write existing games.  If you find some of the ROMs aren't imported, there are several possibilities:
 
