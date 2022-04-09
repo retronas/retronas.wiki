@@ -181,6 +181,9 @@ One day, pie in the sky stuff. nothing here is a commitment
 * deluge-web https://deluge-torrent.org/ 
 * rtorrent
 
+## jDownloader
+* jDownloader software https://jdownloader.org/
+
 # GUI <a name="gui"></a>
 
 ## GUI remote access
