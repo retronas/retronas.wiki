@@ -70,6 +70,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 ## Carts
 * uCON64 dumping / launching
 * Retrode Symlinks for MiSTer as per https://www.youtube.com/watch?v=pyLp56LpfoM
+* GB Cart dumper https://github.com/Palmr/cart-dumper
 
 # Tools <a name="tools"></a>
 
