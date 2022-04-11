@@ -69,7 +69,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 
 ## Carts
 * uCON64 dumping / launching
-* Retron Symlinks for MiSTer as per https://www.youtube.com/watch?v=pyLp56LpfoM
+* Retrode Symlinks for MiSTer as per https://www.youtube.com/watch?v=pyLp56LpfoM
 
 # Tools <a name="tools"></a>
 
