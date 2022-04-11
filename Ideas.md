@@ -67,6 +67,9 @@ One day, pie in the sky stuff. nothing here is a commitment
   * http://wiki.redump.org/index.php?title=Dumping_Guides
   * https://github.com/SabreTools/MPF/
 
+## Carts
+* uCON64 dumping / launching
+* Retron Symlinks for MiSTer as per https://www.youtube.com/watch?v=pyLp56LpfoM
 
 # Tools <a name="tools"></a>
 
