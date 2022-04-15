@@ -44,6 +44,9 @@ Tools:
 * [[gogrepo]] Sync your GOG installers
 * [[SabreTools]] DAT management tool
 
+Physical Media:
+* [[DiscImageCreator]] dump redump.org compatible images
+
 On-Device Management:
 * [[ucon64]] A multi-purpose copier device tool
 * [[extract-xiso]] Manage XISOs
