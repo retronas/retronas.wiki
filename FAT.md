@@ -143,7 +143,7 @@ Our image now appears as 8TB of usable space.  We can make this permanent by add
 /data/retronas/vhd/etherdfs.img  /data/retronas/dos  msdos  loop,noatime,uid=pi,gid=pi  0 0 
 ```
 
-This will mount that file system on boot.  EtherDFS is configured to share out of the `dos` directory under the RetroNAS top level directory, and can now use the FAT32 file system there.  If the underlying file system is [[BtrFS]] configured with lzo compression, the entire image file and contents will be transparently lzo compressed in realtime.  We add the "noatime" flag to stop access time updates (i.e.: changes to the internal file system on reads), and set the UID/GID to the "pi" user (our default RetroNAS user).
+This will mount that file system on boot.  EtherDFS is configured to share out of the `dos` directory under the RetroNAS top level directory, and can now use the FAT32 file system there.  If the underlying file system is [[BtrFS]] configured with lzo (best for RPi or retro x86 level hardware) or zstd (best for modern x86 level hardware) compression, the entire image file and contents will be transparently compressed in realtime.  We add the "noatime" flag to stop access time updates (i.e.: changes to the internal file system on reads), and set the UID/GID to the "pi" user (our default RetroNAS user).
 
 This path can be accessed via [[Samba]] and SMB/CIFS file sharing from the top level directory.  We've used the "msdos" mount type to ensure long file names are truncated to keep MS-DOS happy. 
 
