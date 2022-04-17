@@ -45,7 +45,7 @@ Linux offers several methods to mount FAT volumes. Typically the "vfat" mount ty
 
 Mounting the file system can be done similarly in Linux's /etc/fstab (File System TABle) that mounts file systems at boot.  Specify "msdos" as the mount type here too.  
 
-There is no restriction on how the file system was originally formatted or mounted.  You can re-mount at a later date as type "msdos" without losing data.  Just take note of the automatic file name shortening feature, and that it's not always obvious how the file system will choose to number the files "~1", "~2" and so on.
+There is no restriction on how the file system was originally formatted or mounted.  You can re-mount at a later date as type "msdos" without losing data.  Just take note of the automatic file name shortening feature, and that it's not always obvious how the file system will choose to number the files "\~1", "\~2" and so on.
 
 ## Advanced usage
 
