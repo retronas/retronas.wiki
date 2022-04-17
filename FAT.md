@@ -166,7 +166,7 @@ du -shx /data/retronas/vhd/etherdfs.img
 557M    /data/retronas/vhd/etherdfs.img
 ```
 
-Our empty image file allocated around 256MB of data as part of the FAT formatting.  We add 3 files that are 100MB of random (uncomressible) data, "sync" (force write all cached data to disk) and re-check the image file.  It's grown around 300MB as expected.  Let's delete that data and see what happens:
+Our empty image file allocated around 256MB of data+metadata as part of the FAT formatting.  We add 3 files that are 100MB of random (uncomressible) data, "sync" (force write all cached data to disk) and re-check the image file.  It's grown around 300MB as expected.  Let's delete that data and see what happens:
 
 ```
 rm /data/retronas/dos/rand*
