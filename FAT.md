@@ -104,7 +104,7 @@ mkfs.fat 4.1 (2017-01-24)
 Warning: target too large, space at end will be left unused
 ```
 
-Notice we get a warning about the maximum size of FAT32 by default.  Let's mount it (assuming you have `/data/retronas/dos as an available folder, created by the EtherDFS installer by default.  If not, create it first with `mkdir`):
+Notice we get a warning about the maximum size of FAT32 by default.  Let's mount it (assuming you have `/data/retronas/dos` as an available folder, created by the EtherDFS installer by default.  If not, create it first with `mkdir`):
 
 ```
 sudo mount -t msdos -o loop,uid=pi,gid=pi /data/retronas/vhd/etherdfs.img /data/retronas/dos
