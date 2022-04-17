@@ -205,4 +205,4 @@ A good option from here is to run `fstrim` as a once-per-day command via CRON (n
 30 05 * * *   root   /usr/sbin/fstrim /data/retronas/dos
 ```
 
-Will run `fstrim` at 5:30am every morning, reclaiming any used space from deleted data prior to the previous run. 
+Will run `fstrim` at 5:30am every morning, reclaiming any used space from deleted data prior. 
