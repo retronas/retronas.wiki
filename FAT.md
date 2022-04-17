@@ -67,4 +67,131 @@ UUID=03ae24f3-47f0-406a-9218-fc88be809a7e  /data/retronas  ext4   defaults  0 0
 
 Or something to these effects.
 
-Let's create a loopback mounted FAT32 file system
+Let's create an empty file that we will format and loopback mount.  This file will contain a FAT32 filesystem within it, but exist as a file on top of our filesystem.  We'll create this as a sparse file - i.e.: it won't take up space until files exist within it.  In addition, if this file lives on top of a BtrFS volume, it will take advantage of BtrFS's inline compression and block level checksumming of the physical disk below it. 
+
+To create the file, we use the Linux `dd` command with some special options (this is all running as the "pi" user, or whatever user you have configured as your RetroNAS user):
+
+```
+mkdir /data/retronas/vhd
+cd /data/retronas/vhd
+dd if=/dev/zero of=/data/retronas/vhd/etherdfs.img bs=1G count=0 seek=8192
+```
+
+This creates an "8TB" sparse file, although it won't use up actual space until data is placed within it.  Verifying:
+
+```
+ls -lah etherdfs.img
+-rw-r--r-- 1 pi pi 8.0T Apr 17 12:50 etherdfs.img
+
+du -h --apparent-siz eetherdfs.img
+8.0T  etherdfs.img
+
+du -h etherdfs.img
+0       etherdfs.img
+```
+
+We can see the file takes up 0 bytes of space, but appears as if there's 8TB of space taken up.
+
+Let's format the file, and test the loopback mount
+
+```
+sudo mkfs.vfat -F 32 etherdfs.img
+```
+
+Which produces output:
+```
+mkfs.fat 4.1 (2017-01-24)
+Warning: target too large, space at end will be left unused
+```
+
+Notice we get a warning about the maximum size of FAT32 by default.  Let's mount it (assuming you have `/data/retronas/dos as an available folder, created by the EtherDFS installer by default.  If not, create it first with `mkdir`):
+
+```
+sudo mount -t msdos -o loop,uid=pi,gid=pi /data/retronas/vhd/etherdfs.img /data/retronas/dos
+df -hT /data/retronas/dos
+```
+
+Which produces output:
+
+```
+Filesystem     Type   Size  Used Avail Use% Mounted on
+/dev/loop0     msdos  2.0T   32K  2.0T   1% /data/retronas/dos
+```
+
+Notice the available space is only 2TB, which is the default for FAT32 formatted with 512 byte logical sector sizes.  We can change that all the way up to 4KB (4096 byte) logical sector sizes, giving us a maximum volume size of 16TB (the absolute maximum upper bounds of a a FAT32 file system). 
+
+Let's do that:
+
+```
+cd /data/retronas/vhd
+sudo umount /data/retronas/dos
+mkfs.vfat -F 32 -S 4096 etherdfs.img
+sudo mount -t msdos -o loop,uid=pi,gid=pi,noatime etherdfs.img /data/retronas/dos
+df -hT /data/retronas/dos
+```
+
+And we'll see output:
+
+```
+Filesystem     Type   Size  Used Avail Use% Mounted on
+/dev/loop0     msdos  8.0T  256K  8.0T   1% /data/retronas/dos
+```
+
+Our image now appears as 8TB of usable space.  We can make this permanent by adding a line in our `/etc/fstab` AFTER our top level `/data/retronas` entry:
+
+```
+/data/retronas/vhd/etherdfs.img  /data/retronas/dos  msdos  loop,noatime,uid=pi,gid=pi  0 0 
+```
+
+This will mount that file system on boot.  EtherDFS is configured to share out of the `dos` directory under the RetroNAS top level directory, and can now use the FAT32 file system there.  If the underlying file system is [[BtrFS]] configured with lzo compression, the entire image file and contents will be transparently lzo compressed in realtime.  We add the "noatime" flag to stop access time updates (i.e.: changes to the internal file system on reads), and set the UID/GID to the "pi" user (our default RetroNAS user).
+
+This path can be accessed via [[Samba]] and SMB/CIFS file sharing from the top level directory.  We've used the "msdos" mount type to ensure long file names are truncated to keep MS-DOS happy. 
+
+Because we used a sparse file system, we won't take up the full 8TB of space immediately, meaning that we can share the space fairly with the underlying file system.
+
+## Reclaiming space
+
+As we fill up the sparse file, space will be taken up.  Let's create some uncompressible files with random data and see the effect on our sparse image file:
+
+```
+du -h /data/retronas/vhd/etherdfs.img 
+257M    /data/retronas/vhd/etherdfs.img
+
+dd if=/dev/urandom of=/data/retronas/dos/rand1 bs=1M count=100
+dd if=/dev/urandom of=/data/retronas/dos/rand2 bs=1M count=100
+dd if=/dev/urandom of=/data/retronas/dos/rand3 bs=1M count=100
+sync
+
+du -shx /data/retronas/vhd/etherdfs.img 
+557M    /data/retronas/vhd/etherdfs.img
+```
+
+Our empty image file allocated around 256MB of data as part of the FAT formatting.  We add 3 files that are 100MB of random (uncomressible) data, "sync" (force write all cached data to disk) and re-check the image file.  It's grown around 300MB as expected.  Let's delete that data and see what happens:
+
+```
+rm /data/retronas/dos/rand*
+du -shx /data/retronas/vhd/etherdfs.img 
+557M    /data/retronas/vhd/etherdfs.img
+```
+
+The files were deleted, but we've not reclaimed any space.  We'll use the "fstrim" command, which applies the "TRIM" command to reclaim space on the actual disk surface.  This same command can be used to ensure flash (SSD, NVME, etc) media reclaims sector space, and it works with image files, loopback mounts, and other virtual storage too. 
+
+```
+sudo fstrim -v 
+/data/retronas/dos: 8 TiB (8795823800320 bytes) trimmed
+
+sync
+
+du -h /data/retronas/vhd/etherdfs.img 
+257M    /data/retronas/vhd/etherdfs.img
+
+du -h --apparent-size /data/retronas/vhd/etherdfs.img 
+8.0T    /data/retronas/vhd/etherdfs.img
+
+df -hT /data/retronas/dos/
+Filesystem     Type   Size  Used Avail Use% Mounted on
+/dev/loop0     msdos  8.0T  256K  8.0T   1% /data/retronas/dos
+
+```
+
+Our image / virtual hard disk has now returned to it's minimum 256MB size, despite still appearing like an 8TB FAT file system available to EtherDFS.
