@@ -194,7 +194,15 @@ Filesystem     Type   Size  Used Avail Use% Mounted on
 
 ```
 
-Our image / virtual hard disk has now returned to it's minimum 256MB size, despite still appearing like an 8TB FAT file system available to EtherDFS.
+Our image / virtual hard disk has now returned to it's minimum 256MB size, despite still appearing like an 8TB FAT file system available to EtherDFS.  
 
 For more information on the trim command/function, see this Wikipedia article:
 * https://en.wikipedia.org/wiki/Trim_(computing)
+
+A good option from here is to run `fstrim` as a once-per-day command via CRON (not advised to run constantly/hourly due to its speed impact on IO as it runs). For example, creating a file named `/etc/cron.d/dostrim` with the contents:
+
+```
+30 05 * * *   root   /usr/sbin/fstrim /data/retronas/dos
+```
+
+Will run `fstrim` at 5:30am every morning. 
