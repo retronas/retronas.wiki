@@ -41,7 +41,7 @@ Where:
 
 ## Mounting the FAT volume
 
-Linux offers several methods to mount FAT volumes. Typically the "vfat" mount type (i.e.: `mount -t vfat /dev/sdx1 /path/to/mountpoint`) is used, which allows advanced FAT features such as long file names to be used. Specific to [[EtherDFS]], it is recommended instead to use the "msdos" (i.e. `mount -t msdos /dev/sdx1 /path/to/mountpoint`) method.  This will use standard MS-DOS filename truncation, where long filenames will be shortened, and conflicting long filenames (e.g.: "longfilename1.txt" and "longfilename2.txt") will be shortened and numbered with tildes (i.e.: appearing as "LONGFI~1.TXT" and "LONGFI~2.TXT"). 
+Linux offers several methods to mount FAT volumes. Typically the "vfat" mount type (i.e.: `mount -t vfat /dev/sdx1 /path/to/mountpoint`) is used, which allows advanced FAT features such as long file names to be used. Specific to [[EtherDFS]], it is recommended instead to use the "msdos" (i.e. `mount -t msdos /dev/sdx1 /path/to/mountpoint`) method.  This will use standard MS-DOS filename truncation, where long filenames will be shortened, and conflicting long filenames (e.g.: "longfilename1.txt" and "longfilename2.txt") will be shortened and numbered with tilde characters (i.e.: appearing as "LONGFI\~1.TXT" and "LONGFI\~2.TXT"). 
 
 Mounting the file system can be done similarly in Linux's /etc/fstab (File System TABle) that mounts file systems at boot.  Specify "msdos" as the mount type here too.  
 
