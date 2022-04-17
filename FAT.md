@@ -174,7 +174,7 @@ du -shx /data/retronas/vhd/etherdfs.img
 557M    /data/retronas/vhd/etherdfs.img
 ```
 
-The files were deleted, but we've not reclaimed any space.  We'll use the "fstrim" command, which applies the "TRIM" command to reclaim space on the actual disk surface.  This same command can be used to ensure flash (SSD, NVME, etc) media reclaims sector space, and it works with image files, loopback mounts, and other virtual storage too. 
+The files were deleted, but we haven't reclaimed any space.  We'll use the "fstrim" command, which applies the "TRIM" disk operation to reclaim space on the actual disk surface.  This same command can be used to ensure flash (SSD, NVME, etc) media reclaims sector space, and it works with image files, loopback mounts, and other virtual storage too. 
 
 ```
 sudo fstrim -v /data/retronas/dos
