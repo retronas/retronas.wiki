@@ -57,7 +57,7 @@ On-Device Management:
 
 Advanced storage options:
 * [[BtrFS]] RAID, Snapshots, Compression, Deduplication
-* [[FAT]] sub-mount (TBA)
+* [[FAT]] Advanced guide to using FAT loopback mounts for EtherDFS
 * [[MDRAID]] (TBA)
 * [[LVM]] (TBA)
 
