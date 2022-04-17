@@ -74,8 +74,6 @@ Which should output something like the following on a Raspberry Pi 3 or 4 with a
 ```
 aarch64
 ```
-Linux retronas 5.15.30-v7l+ #1536 SMP Mon Mar 28 13:51:42 BST 2022 armv7l GNU/Linux
-```
 
 Or the following on an Intel or AMD x86 system in 64bit mode:
 ```
