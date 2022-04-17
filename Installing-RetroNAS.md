@@ -64,6 +64,26 @@ Release:        11
 Codename:       bullseye
 ```
 
+RetroNAS is strongly recommended to be run on 64bit hardware and software.  You can find out what your install is with the following command:
+
+```
+uname -m
+```
+
+Which should output something like the following on a Raspberry Pi 3 or 4 with a  64bit OS:
+```
+aarch64
+```
+Linux retronas 5.15.30-v7l+ #1536 SMP Mon Mar 28 13:51:42 BST 2022 armv7l GNU/Linux
+```
+
+Or the following on an Intel or AMD x86 system in 64bit mode:
+```
+x86_64
+```
+
+If you see something like "i386" or "armv7l", you're running in 32bit mode.  This is fine for simple tasks and smaller storage, however please note that there have been strange bugs reported with advanced tools like [[FSP]], [[ps3netsrv]] and very large hard disks under 32bit mode. 
+
 It is strongly recommended that your OS has been upgraded to the latest stable version and patch set, including both software and if you are on a Raspberry Pi, it's onboard firmware.  To do so, run the following commands:
 
 ```
