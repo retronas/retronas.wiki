@@ -17,9 +17,11 @@ The client project page is here, and `ETHERDFS.EXE` is available in the "bin" di
 
 ## A note on filesystems
 
-EtherDFS is a very low level protocol, and requires a file system on the server that real DOS machines can use - one that's case insensitive and understands DOS style metadata and file attributes.  It's strongly recommended to have the filesystem under the RetroNAS share be a FAT based filesystem (Any of the FAT family including FAT12, FAT16, FAT32, which are all described in Linux as "VFAT"). Native Linux file systems like ext4 and BtrFS probably won't work (either they'll act strange on certain requests, or not work at all). 
+EtherDFS is a very low level protocol, and requires a file system on the server that real DOS machines can use - one that's case insensitive and understands DOS style metadata and file attributes.  It's strongly recommended to have the filesystem under the RetroNAS share be a FAT based filesystem (Any of the FAT family including FAT12, FAT16, FAT32). Native Linux file systems like ext4 and BtrFS probably won't work (either they'll act strange on certain requests, or not work at all). 
 
-A guide will be coming soon demonstrating how to use the [Cockpit](Cockpit) web GUI to format and install USB storage on RetroNAS. 
+Linux offers a few ways to mount a FAT based file system.  Using the "vfat" file system type (i.e.: `mount -t vfat`), you can access a FAT formatted file system with long file names.  This is fine for Windows 95 and up, however EtherDFS and MS-DOS can run into troubles here.  Alternatively, the "msdos" (i.e.: `mount -t msdos`) mount option is recommended instead, as this will auto-truncate filenames (and use MS-DOS's "~1" notation on file name clashes to identify unique files). This ensures maximum compatibility with both MS-DOS and EtherDFS.
+
+See the [[FAT]] guide of the wiki for more information.
 
 ## A note on Networking and WiFi
 
