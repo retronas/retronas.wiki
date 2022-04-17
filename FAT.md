@@ -195,3 +195,6 @@ Filesystem     Type   Size  Used Avail Use% Mounted on
 ```
 
 Our image / virtual hard disk has now returned to it's minimum 256MB size, despite still appearing like an 8TB FAT file system available to EtherDFS.
+
+For more information on the trim command/function, see this Wikipedia article:
+* https://en.wikipedia.org/wiki/Trim_(computing)
