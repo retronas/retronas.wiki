@@ -13,7 +13,6 @@ BtrFS is a next-generation, "copy on write" (aka "CoW") file system that support
 * Advanced RAID and data duplication options, including the ability to use RAID efficiently on non-matching drives
 * Instant RAID creation - no long waits to generate large RAID sets
 * Ability to hot-convert between RAID levels, add in new disks, resize, re-balance data, etc
-* BtrFS coupled with Linux kernel 5.12 or newer is [[SMR]] aware and optimised
 
 The official BtrFS project page including status and command references can be found here:
 * https://btrfs.wiki.kernel.org
@@ -37,8 +36,6 @@ BtrFS solves some of these issues - it can dynamically resize and reshape it's R
 In a multi-drive setup, BtrFS's "RAID1" algorithm duplicates all chunks of data and metadata.  Across 3 mismatching (different sized) drives, BtrFS efficiently offers N-1 safety of data without wasting any drive space. 
 
 With inline transparent compression (zstd recommended for Intel systems, lzo recommended for ARM and RPi systems), and deduplication, BtrFS can save around 20% of disk space transparently - ideal for systems or emulators that cannot access file-compressed data such as zip or chd files.
-
-If you have purchased an [[SMR]] hard drive, BtrFS with Linux kernel 5.12 or newer has much better performance on these drives than legacy file systems. 
 
 ## How to use BtrFS - single disk
 
