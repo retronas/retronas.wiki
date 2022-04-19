@@ -58,7 +58,7 @@ On-Device Management:
 Advanced storage options:
 * [[BtrFS]] RAID, Snapshots, Compression, Deduplication
 * [[FAT]] Advanced guide to using FAT loopback mounts for EtherDFS
-* [[SMR]] Shingled Magnetic Recording hard drives
+* SMR Shingled Magnetic Recording hard drives (TBA)
 * [[MDRAID]] (TBA)
 * [[LVM]] (TBA)
 
