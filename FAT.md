@@ -83,7 +83,7 @@ This creates an "8TB" sparse file, although it won't use up actual space until d
 ls -lah etherdfs.img
 -rw-r--r-- 1 pi pi 8.0T Apr 17 12:50 etherdfs.img
 
-du -h --apparent-siz eetherdfs.img
+du -h --apparent-size etherdfs.img
 8.0T  etherdfs.img
 
 du -h etherdfs.img
@@ -118,7 +118,7 @@ Filesystem     Type   Size  Used Avail Use% Mounted on
 /dev/loop0     msdos  2.0T   32K  2.0T   1% /data/retronas/dos
 ```
 
-Notice the available space is only 2TB, which is the default for FAT32 formatted with 512 byte logical sector sizes.  We can change that all the way up to 4KB (4096 byte) logical sector sizes, giving us a maximum volume size of 16TB (the absolute maximum upper bounds of a a FAT32 file system).  We're using an 8TB sparse file, so we want to use the full 8TB of space. 
+Notice the available space is only 2TB, which is the default for FAT32 formatted with 512 byte logical sector sizes.  We can change that all the way up to 4KB (4096 byte) logical sector sizes, giving us a maximum volume size of 16TB (the absolute maximum upper bounds of a FAT32 file system).  We're using an 8TB sparse file, so we want to use the full 8TB of space. 
 
 Let's do that:
 
