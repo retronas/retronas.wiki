@@ -169,7 +169,7 @@ MiSTer's write performance is affected by the way in which MISTer immediately fl
 
 However for write-heavy ao486 applications (and presumably other Computer cores, although these are not tested yet), this behaviour can make write-heavy games and applications quite slow.  As a workaround, several tweaks can be made.
 
-The `mister` share in RetroNAS already ignores client sync requests (other shares obey client sync requests).  This is done by setting the `strict sync = no` option for the share alone (you can do this on any Samba server). 
+The `mister` share in RetroNAS already ignores client sync requests (other shares obey client sync requests).  This is done by setting the `strict sync = no` option for the share alone (you can do this on any Samba server, RetroNAS does it for you by default). 
 
 On the MiSTer side, you can add three more options to the `cifs_mount.sh` file.  Open the file in an editor and you'll see a section that defaults to:
 ```
