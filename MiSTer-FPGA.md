@@ -171,13 +171,7 @@ However for write-heavy ao486 applications (and presumably other Computer cores,
 
 The `mister` share in RetroNAS already ignores client sync requests (other shares obey client sync requests).  This is done by setting the `strict sync = no` option for the share alone (you can do this on any Samba server, RetroNAS does it for you by default). 
 
-On the MiSTer side, you can add three more options to the `cifs_mount.sh` file.  Open the file in an editor and you'll see a section that defaults to:
-```
-ADDITIONAL_MOUNT_OPTIONS=""
-```
-
-Edit this to look like the following:
-
+On the MiSTer side, you can add three more options to the `cifs_mount.ini` file.  Open the file in an editor either modify the existing setting or add it if missing:
 ```
 ADDITIONAL_MOUNT_OPTIONS="noatime,cache=loose,nostrictsync"
 ```
