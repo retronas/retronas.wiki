@@ -7,7 +7,7 @@ MiSTer FPGA is an open source, FPGA based device that simulates numerous classic
 See the main project wiki here:
 * https://github.com/MiSTer-devel/Main_MiSTer/wiki
 
-MiSTer FPGA can mount a CIFS share (provided by [[Samba]] to load ROM, ISO, BIN/CUE, VHD and numerous other images from a network share.
+MiSTer FPGA can mount a CIFS share (provided by [[Samba]]) to load ROM, ISO, BIN/CUE, VHD and numerous other images from a network share.
 
 Specific to the MiSTer's DE10Nano hardware, SMB/CIFS file loading over Gigabit Ethernet is the fastest method of accessing storage.  The onboard MicroSD card access is quite slow, and the USB ports are limited to USB2 which are not only quite slow, but half duplex.
 
