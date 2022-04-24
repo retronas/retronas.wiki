@@ -94,6 +94,10 @@ From there, navigate MiSTer cores as normal, and when loading ROM, ISO, BIN/CUE,
 
 The latest version of the MiSTer supplied scripts should put everything under `/media/fat/cifs` inside MiSTer as a single share with all directories below it. 
 
+## MiSTer changes, new cores
+
+MiSTer is a constantly changing project, and new cores are released frequently.  If you find that you can't load a new game's ROMs via CIFS, re-run the "Samba for MiSTer" installer from the RetroNAS menu.  This will never delete old information.  It will merely apply and configuration changes or symlink updates required to support new cores. 
+
 ## A note about MiSTer updates
 
 Sometimes MiSTer updates can prevent the `cifs_mount.sh` script from triggering automatically at boot.  To solve this, log in to your MiSTer via SSH (username "root", password "1"), and manually run the mount script one time:
@@ -105,7 +109,7 @@ cd /media/fat/Scripts
 
 Once done, it will modify the MiSTer internal Linux system to re-run the script automatically on boot, as long as the `MOUNT_AT_BOOT="true"` option is set inside `cifs_mount.ini` (see above for instructions). 
 
-## Latency performance
+## PSX core - Latency performance
 
 Certain cores such as the PSX core require some strict timings for successful reads.  In the PSX core's case, 6ms is the maximum latency (i.e.: the total time taken for a single data read to be accessed).  This is a very different measurement to bandwidth, where we normally measure things in MB/s.  Latency instead is measured in time, again with the PSX core requiring 6ms (six milliseconds) or faster (i.e.: smaller number) to make it back into the system memory.
 
@@ -158,3 +162,26 @@ My test system is a Raspberry Pi 4 with a Hitachi 3TB 7200 RPM spindle drive in 
 ```
 
 Here we can see random 4KB IO read times are taking a total round trip of consistently under 1.6ms, well under the 6.0ms hard requirement for the PSX core. 
+
+## ao486 core - Write performance
+
+MiSTer's write performance is affected by the way in which MISTer immediately flushes data to disk (rather than writing to memory cache and letting it get to disk seconds later).  This is done to ensure that a MiSTer device can be powered off at any time with minimal data loss (which is a good thing).
+
+However for write-heavy ao486 applications (and presumably other Computer cores, although these are not tested yet), this behaviour can make write-heavy games and applications quite slow.  As a workaround, several tweaks can be made.
+
+The `mister` share in RetroNAS already ignores client sync requests (other shares obey client sync requests).  This is done by setting the `strict sync = no` option for the share alone (you can do this on any Samba server). 
+
+On the MiSTer side, you can add three more options to the `cifs_mount.sh` file.  Open the file in an editor and you'll see a section that defaults to:
+```
+ADDITIONAL_MOUNT_OPTIONS=""
+```
+
+Edit this to look like the following:
+
+```
+ADDITIONAL_MOUNT_OPTIONS="noatime,cache=loose,nostrictsync"
+```
+
+Note that this can lead to issues if your MiSTer is using the same files for writing to as other MiSTer devices or computers.  If your MiSTer is the only device writing to the files specifically in the `mister` share, this is safe.  Any MiSTer devices only doing reads (i.e.: console ROM/CHD/BIN/CUE reading) don't need to apply this tweak.
+
+Doing so however roughly doubles the write speed of the ao486 core running an MS-DOS guest and writing to files or doing other disk operations (partitioning/formatting VHDs inside ao486 DOS, etc). 
