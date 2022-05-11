@@ -30,6 +30,7 @@ Specific system configurations:
 * [[ps3netsrv]] PlayStation 3
 * [[XBox360]]
 * [[MiSTer FPGA]]
+* [[Batocera]]
 * [[3DS QR codes]] Nintendo 3DS and 2DS
 * [[FSP]] Nintendo GameCube
 
