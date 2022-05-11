@@ -1,7 +1,7 @@
 # Batocera
 
 ## About
-
+Batocera.linux project is a dedicated gaming OS focused on retrogaming. It can support remote mounted storage and as such has been added to RetroNAS
 
 
 ## Generic ROMs folder
