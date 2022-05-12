@@ -24,7 +24,7 @@ The `/other` directory is a bit of a dumping ground for systems, time for a clea
 | `other/mits_altair8800` | `mits/altair8800` |
 | `other/pelvarazdin_orao` | `pelvarazdin/orao` |
 | `other/sord_m5` | `sord/m5` |
-| `other/spectravideo_sv328 |  `spectravideo/sv328` |
+| `other/spectravideo_sv328` |  `spectravideo/sv328` |
 | `other/tatung_einstein` | `tatung/einstein` |
 | `other/tesla_ondraspo186` | `tesla/ondraspo186` |
 | `other/tesla_pmd85` | `tesla/pmd85` |
