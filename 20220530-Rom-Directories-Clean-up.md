@@ -11,7 +11,7 @@ The `/other` directory is a bit of a dumping ground for systems, time for a clea
 | `other/antonic_galaksija` | `antonic/galaksija` |
 | `other/cambridge_edsac`  | `cambridge/edsac`  |
 | `other/camputers_lynx`  |  `camputers/lynx` |
-| `other/compukit_uk101`  | `compukit/uk101  |
+| `other/compukit_uk101`  | `compukit/uk101`  |
 | `other/electronika_bk`  | `electronika/bk`  |
 |   |   |
 |   |   |
