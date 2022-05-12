@@ -1,7 +1,39 @@
-# Rom Directories Clean up (other)
+# Rom Directories Clean up of /other
 
-## Reason
-The `/other` directory is a bit of a dumping ground for systems, time for a clean up
+## Reasoning
+The `/other` directory was a of a dumping ground for systems at the beginning of the project, time for a clean up
+
+## What do you need to do?
+Nothing initially, do note though that if you do a reinstall your rom directories will use the new paths, the symlinks used by services will also point to the new paths so some of you roms (see table below) may _appear_ to be missing.
+
+Your roms will be untouched and you can copy/move them from the old to the new directories at your leisure
+
+### When you are ready you can either 
+- Manually migrate your directories to the new locations (as listed in the table below)
+- (feeling brave?) you can run the script `migrate_romdirs.py` and it will attempt to move your directories to the new structure for you.
+
+```
+cd /opt/retronas/script/maint
+sudo chmod +x ./migrate_romdirs.py
+sudo ./migrate_romdirs.py
+```
+
+the output will comeback as per below
+```
+Creating parent directory: /data/retronas/roms/antonic
+Dest /data/retronas/roms/antonic/galaksija, doesn't exist, this is good we can move to this location
+Moving /data/retronas/roms/other/antonic_galaksija to /data/retronas/roms/antonic/galaksija
+Creating parent directory: /data/retronas/roms/cambridge
+Dest /data/retronas/roms/cambridge/edsac, doesn't exist, this is good we can move to this location
+Moving /data/retronas/roms/other/cambridge_edsac to /data/retronas/roms/cambridge/edsac
+Creating parent directory: /data/retronas/roms/camputers
+```
+
+### Once the new layout is applied 
+You will have to **rerun your installers to update the symlinks** for the services you are using (e.g MiSTer), until this done the symlinks will still point to the old location.
+
+
+## Rom Directory changes log
 
 | old | new  |
 | ------------ | ------------ |
@@ -33,7 +65,3 @@ The `/other` directory is a bit of a dumping ground for systems, time for a clea
 | `other/vectrex` | `vectrex` |
 | `other/videotechnology_vtechlaser` | `videotechnology/vtechlaser` |
 | `other/3do` | `panasonic/3do` |
-
-
-## What do you need to do?
-If you use any of these systems and want the new directory structure ..... TBA
