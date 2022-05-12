@@ -4,7 +4,7 @@
 The `/other` directory was a of a dumping ground for systems at the beginning of the project, time for a clean up
 
 ## What do you need to do?
-Nothing initially, do note though that if you do a reinstall your rom directories will use the new paths, the symlinks used by services will also point to the new paths so some of you roms (see table below) may _appear_ to be missing.
+Nothing initially, do note though that if you do a reinstall your rom directories will use the new paths, the symlinks used by services will also point to the new paths so some of your roms (see table below) may _appear_ to be missing.
 
 Your roms will be untouched and you can copy/move them from the old to the new directories at your leisure
 
