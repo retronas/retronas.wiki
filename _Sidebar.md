@@ -5,6 +5,7 @@ Getting started:
 * [[Supported hardware]]
 * [[Installing RetroNAS]]
 * [[Storage]]
+* [[Notices]]
 
 Contributing
 * [[Bugs]]
