@@ -19,7 +19,7 @@ The `/other` directory is a bit of a dumping ground for systems, time for a clea
 | `other/generalinstrument_ay38500` | `generalinstrument/ay38500` |
 | `other/interact_homecomputer` | `interact/homecomputer` |
 | `other/interton_vc4000` | `interton/vc4000` |
-| `other/jupiter_ace | `jupiter/ace` |
+| `other/jupiter_ace` | `jupiter/ace` |
 | `other/milesgordon_samcoupe` | `milesgordon/samcoupe` |
 | | |
 | | |
