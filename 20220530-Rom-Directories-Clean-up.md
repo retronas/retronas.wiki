@@ -29,9 +29,15 @@ Moving /data/retronas/roms/other/cambridge_edsac to /data/retronas/roms/cambridg
 Creating parent directory: /data/retronas/roms/camputers
 ```
 
+### Failed to move in dir-mode?
+If you have inadvertently run the playbooks to build the new path structure before migration you can try to run the script in `--file-mode` this will copy your files one by one (instead of moving the dirs) to the new path, confirm filesizes match from old to new and then remove the old file if deemed OK. (Make sure you have appropriate backups in place)
+
+```
+sudo ./migrate_romdirs.py --file-mode
+```
+
 ### Once the new layout is applied 
 You will have to **rerun your installers to update the symlinks** for the services you are using (e.g MiSTer), until this done the symlinks will still point to the old location.
-
 
 ## Rom Directory changes log
 
