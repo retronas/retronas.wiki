@@ -15,4 +15,17 @@ The `/other` directory is a bit of a dumping ground for systems, time for a clea
 | `other/electronika_bk`  | `electronika/bk`  |
 | `other/emerson_arcadia2001`  | `emerson/arcadia2001`  |
 | `other/entex_adventurevision`  | `entex/adventurevision`  |
+| `other/fairchild_channelf` | `fairchild/channelf` |
+| `other/generalinstrument_ay38500` | `generalinstrument/ay38500` |
+| `other/interact_homecomputer` | `interact/homecomputer` |
+| `other/interton_vc4000` | `interton/vc4000` |
+| `other/jupiter_ace | `jupiter/ace` |
+| `other/milesgordon_samcoupe` | `milesgordon/samcoupe` |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
 | | |
