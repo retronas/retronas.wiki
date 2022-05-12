@@ -13,7 +13,7 @@ Your roms will be untouched and you can copy/move them from the old to the new d
 - (feeling brave?) you can run the script `migrate_romdirs.py` and it will attempt to move your directories to the new structure for you.
 
 ```
-cd /opt/retronas/script/maint
+cd /opt/retronas/scripts/maint
 sudo chmod +x ./migrate_romdirs.py
 sudo ./migrate_romdirs.py
 ```
