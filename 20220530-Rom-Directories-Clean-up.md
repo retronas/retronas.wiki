@@ -33,5 +33,7 @@ The `/other` directory is a bit of a dumping ground for systems, time for a clea
 | `other/vectrex` | `vectrex` |
 | `other/videotechnology_vtechlaser` | `videotechnology/vtechlaser` |
 | `other/3do` | `panasonic/3do` |
-| | |
-| | |
+
+
+## What do you need to do?
+If you use any of these systems and want the new directory structure ..... TBA
