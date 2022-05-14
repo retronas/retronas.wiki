@@ -22,3 +22,18 @@ RetroNAS creates a directory called `batocera` (all lower case) under the top le
 
 Documentation how to setup Batocera to support game storage on a NAS is available at the [Batocera wiki](https://wiki.batocera.org/store_games_on_a_nas)
 
+## Quick Setup
+Refer to the official documentation for Batocera, a summary of the basic setup requirement on the Batocera side follows
+
+* Edit the config file `/boot/batocera-boot.conf`
+* Switch the system NETWORK mode `sharedevice=NETWORK`
+* Under the shareddevice line add mount directives in Batocera syntax
+
+
+  | Share | Directive |
+  |-------|-----------|
+  | ROMS  | `sharenetwork_smb1=ROMS@<retronas ip>:batocera/ROMS:username=<retronas username>,password=<retronas password>` |
+  | BIOS  | `sharenetwork_smb2=BIOS@<retronas ip>:batocera/BIOS:username=<retronas username>,password=<retronas password>` |
+  | SAVES | `sharenetwork_smb3=SAVES@<retronas ip>:batocera/SAVES:username=<retronas username>,password=<retronas password>` |
+
+* Save the config file and reboot
