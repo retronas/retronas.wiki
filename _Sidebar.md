@@ -61,6 +61,8 @@ Advanced storage options:
 * [[BtrFS]] RAID, Snapshots, Compression, Deduplication
 * [[FAT]] Advanced guide to using FAT loopback mounts for EtherDFS
 * SMR Shingled Magnetic Recording hard drives (TBA)
+* [[NTFS]] Advanced guide for NTFS formatted disks
+* [[SMB Loopback]] Advanced guide for RetroNAS re-mounting an existing SMB NAS
 * [[MDRAID]] (TBA)
 * [[LVM]] (TBA)
 
