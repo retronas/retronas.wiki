@@ -120,6 +120,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 * ~~[[SabreTools]] https://github.com/SabreTools/SabreTools~~
 * Symlinks/Hardlinks for deduplication (filesystem specific)
   * https://github.com/markfasheh/duperemov
+* ROM Verify SmokeMonster SMDB `verify-pack` support
 
 ## Cloud drives, cloud sync
 * rclone cloud sync / cloud drive mount
