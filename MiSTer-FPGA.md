@@ -179,22 +179,22 @@ cd /media/fat/ioping/usr/bin
 # Test the MicroSD card
 ./ioping /
 # Test the CIFS mount
-./ioping /media/fat/cifs/
+./ioping /media/fat/games/PSX/
 ```
 
 My test system is a Raspberry Pi 4 with a Hitachi 3TB 7200 RPM spindle drive in a USB3 caddy (model HUA723030ALA640) formatted as [[BtrFS]]. The system is connected by 1GbE wired Ethernet, with 2 network switches and roughly 50m of Cat5e cable between the MiSTer device and the RPi4. Results:
 
 ```
-./ioping /media/fat/cifs/
-4 KiB <<< /media/fat/cifs/ (cifs //192.168.3.200/mister 2.73 TiB): request=1 time=1.05 ms (warmup)
-4 KiB <<< /media/fat/cifs/ (cifs //192.168.3.200/mister 2.73 TiB): request=2 time=1.60 ms
-4 KiB <<< /media/fat/cifs/ (cifs //192.168.3.200/mister 2.73 TiB): request=3 time=1.38 ms
-4 KiB <<< /media/fat/cifs/ (cifs //192.168.3.200/mister 2.73 TiB): request=4 time=1.47 ms
-4 KiB <<< /media/fat/cifs/ (cifs //192.168.3.200/mister 2.73 TiB): request=5 time=1.17 ms
-4 KiB <<< /media/fat/cifs/ (cifs //192.168.3.200/mister 2.73 TiB): request=6 time=1.10 ms
-4 KiB <<< /media/fat/cifs/ (cifs //192.168.3.200/mister 2.73 TiB): request=7 time=1.03 ms (fast)
-4 KiB <<< /media/fat/cifs/ (cifs //192.168.3.200/mister 2.73 TiB): request=8 time=1.34 ms
-4 KiB <<< /media/fat/cifs/ (cifs //192.168.3.200/mister 2.73 TiB): request=9 time=1.12 ms
+./ioping /media/fat/games/PSX/
+4 KiB <<< /media/fat/games/PSX/ (cifs //192.168.3.200/mister 2.73 TiB): request=1 time=1.05 ms (warmup)
+4 KiB <<< /media/fat/games/PSX/ (cifs //192.168.3.200/mister 2.73 TiB): request=2 time=1.60 ms
+4 KiB <<< /media/fat/games/PSX/ (cifs //192.168.3.200/mister 2.73 TiB): request=3 time=1.38 ms
+4 KiB <<< /media/fat/games/PSX/ (cifs //192.168.3.200/mister 2.73 TiB): request=4 time=1.47 ms
+4 KiB <<< /media/fat/games/PSX/ (cifs //192.168.3.200/mister 2.73 TiB): request=5 time=1.17 ms
+4 KiB <<< /media/fat/games/PSX/ (cifs //192.168.3.200/mister 2.73 TiB): request=6 time=1.10 ms
+4 KiB <<< /media/fat/games/PSX/ (cifs //192.168.3.200/mister 2.73 TiB): request=7 time=1.03 ms (fast)
+4 KiB <<< /media/fat/games/PSX/ (cifs //192.168.3.200/mister 2.73 TiB): request=8 time=1.34 ms
+4 KiB <<< /media/fat/games/PSX/ (cifs //192.168.3.200/mister 2.73 TiB): request=9 time=1.12 ms
 ```
 
 Here we can see random 4KB IO read times are taking a total round trip of consistently under 1.6ms, well under the 6.0ms hard requirement for the PSX core. 
