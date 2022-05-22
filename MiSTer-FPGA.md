@@ -77,7 +77,7 @@ Navigate with the arrow keys on your keyboard and edit as you wish.  When comple
 * It will ask at the bottom of the screen: `File Name to Write: cifs_mount.ini`. Press `enter` to confirm. 
 * You will drop back to the command prompt with the file saved.
 
-Use the following values inside your cifs_mount.ini file. For the "ipaddress" part below, substitute in your RetroNAS device's IP address or you may use the NetBIOS name `retrosmb`. This is convenient if your RetroNAS device changes IP address due to DHCP. 
+Use the following values inside your `cifs_mount.ini` file. For the "ipaddress" part below, substitute in your RetroNAS device's IP address or you may use the NetBIOS name `retrosmb`. This is convenient if your RetroNAS device changes IP address due to DHCP. 
 
 ```
 SERVER="ipaddress"
@@ -86,13 +86,15 @@ USERNAME="pi"
 PASSWORD="yourpipassword"
 WAIT_FOR_SERVER="true"
 MOUNT_AT_BOOT="true"
+SINGLE_CIFS_CONNECTION="true"
+LOCAL_DIR="*"
 ```
 
 Once saved, on reboot your MiSTer FPGA will take a few seconds to get an IP address from your DHCP server.  Once done, it should automatically mount your CIFS share.  (If not, you can press F12 at the main MiSTer menu, navigate to the `Scripts` folder and run the `cifs_mount.sh` script).
 
 From there, navigate MiSTer cores as normal, and when loading ROM, ISO, BIN/CUE, VHD, etc files through the `F12` menus, the contents of your NAS should appear in MiSTer. 
 
-The latest version of the MiSTer supplied scripts should put everything under `/media/fat/cifs` inside MiSTer as a single share with all directories below it. 
+Note that this method will change the local (on MicroSD) `/media/fat/games` folder and mount your RetroNAS folder over the top.  If you had games on your MicroSD card, these will be hidden by the mount, which now sits over the top from MiSTer's point of view.  Your old games are not deleted, you can access them by running `cifs_umount.sh` to remove the NAS mount.  
 
 ## MiSTer changes, new cores
 
@@ -108,6 +110,36 @@ cd /media/fat/Scripts
 ```
 
 Once done, it will modify the MiSTer internal Linux system to re-run the script automatically on boot, as long as the `MOUNT_AT_BOOT="true"` option is set inside `cifs_mount.ini` (see above for instructions). 
+
+## Advanced mode - everything on a NAS, multi-MiSTer resource sharing
+
+The default supplied MiSTer FPGA folders in RetroNAS, i.e.: `BIOS`, `games`, `saves`, `savestates` and `wallpaper` all mount in over the top of your MiSTer's internal system under `/media/fat` on the local MicroSD card install.  You can take this one step further by creating any of the MiSTer internal folders that hold various cores, game content or addons to have these network mounted as well.
+
+Depending on the folders, if you have things like `_Arcade`, `_Console`, etc all network mounted, updating your MiSTer with scripts like `update_all.sh` will update all MiSTers on your network connected to the same NAS. 
+
+You will need to make sure your MiSTer has mounted the NAS correctly before you can select cores and features.  For extra safety, you can add the following example line to your `/media/fat/MiSTer.ini` file to force the system to wait for a mount point:
+
+```
+waitmount=/media/fat/_Console
+```
+
+Here's a suggested list of folders you can add to the `mister` share on RetroNAS:
+
+Cores:
+* _Arcade
+* _Computer
+* _Console
+* _Other
+* _Utility
+
+Extra addons:
+* cheats
+* docs
+* Filters
+* Filters_Audio
+* font
+* gamma
+* Presets
 
 ## PSX core - Latency performance
 
