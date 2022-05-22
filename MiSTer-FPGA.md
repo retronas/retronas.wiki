@@ -145,6 +145,10 @@ gamma
 Presets
 ```
 
+Note that having these on your NAS will mount them over the top of the same directories on your MiSTer's MicroSD card.  The originals on your MicroSD will never be deleted, but they will be hidden as long as the mount is active.  To see them again, run the `cifs_umount.sh` script. 
+
+If you have these existing directories on your MicroSD already (say, you've previously run `update_all.sh` to generate them), simply copy them over to your `mister` share on RetroNAS (you can use an SFTP tool like [CyberDuck](https://cyberduck.io/) to log into your MiSTer with its SSH credentials and copy files/folders across to the mounted RetroNAS `mister` share on your computer). 
+
 ## PSX core - Latency performance
 
 Certain cores such as the PSX core require some strict timings for successful reads.  In the PSX core's case, 6ms is the maximum latency (i.e.: the total time taken for a single data read to be accessed).  This is a very different measurement to bandwidth, where we normally measure things in MB/s.  Latency instead is measured in time, again with the PSX core requiring 6ms (six milliseconds) or faster (i.e.: smaller number) to make it back into the system memory.
