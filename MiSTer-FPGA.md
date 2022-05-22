@@ -115,7 +115,7 @@ Once done, it will modify the MiSTer internal Linux system to re-run the script 
 
 The default supplied MiSTer FPGA folders in RetroNAS, i.e.: `BIOS`, `games`, `saves`, `savestates` and `wallpaper` all mount in over the top of your MiSTer's internal system under `/media/fat` on the local MicroSD card install.  You can take this one step further by creating any of the MiSTer internal folders that hold various cores, game content or addons to have these network mounted as well.
 
-Depending on the folders, if you have things like `_Arcade`, `_Console`, etc all network mounted, updating your MiSTer with scripts like `update_all.sh` will update all MiSTers on your network connected to the same NAS. 
+Depending on the folders, if you have things like `_Arcade`, `_Console`, etc all network mounted, updating your MiSTer with scripts like `update_all.sh` will update all MiSTers on your network connected to the same NAS. (You will still need to run `update_all.sh` to update local files like the MiSTer menu and Linux system, however the script will detect up to date cores, games, cheats, shadow masks, etc and not re-download them on each MiSTer device). 
 
 You will need to make sure your MiSTer has mounted the NAS correctly before you can select cores and features.  For extra safety, you can add the following example line to your `/media/fat/MiSTer.ini` file to force the system to wait for a mount point:
 
