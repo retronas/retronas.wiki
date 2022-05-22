@@ -143,6 +143,7 @@ Filters_Audio
 font
 gamma
 Presets
+Shadow_Masks
 ```
 
 Note that having these on your NAS will mount them over the top of the same directories on your MiSTer's MicroSD card.  The originals on your MicroSD will never be deleted, but they will be hidden as long as the mount is active.  To see them again, run the `cifs_umount.sh` script. 
