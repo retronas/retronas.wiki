@@ -126,20 +126,24 @@ waitmount=/media/fat/_Console
 Here's a suggested list of folders you can add to the `mister` share on RetroNAS:
 
 Cores:
-* _Arcade
-* _Computer
-* _Console
-* _Other
-* _Utility
+```
+_Arcade
+_Computer
+_Console
+_Other
+_Utility
+```
 
 Extra addons:
-* cheats
-* docs
-* Filters
-* Filters_Audio
-* font
-* gamma
-* Presets
+```
+cheats
+docs
+Filters
+Filters_Audio
+font
+gamma
+Presets
+```
 
 ## PSX core - Latency performance
 
