@@ -16,7 +16,7 @@ PorkChop Express, owner of MiSTer Addons and the maintainer of excellent MiSTer 
 
 ## Video
 
-Click to watch the instructional video on YouTube (please also watch the [[Samba]] video for how to set your CIFS password):
+Note that some of the config in this video is now out of date, however it shows what's possible on MiSTer.  Please refer to the wiki entries below on the specific config you require.  Click to watch the instructional video on YouTube (please also watch the [[Samba]] video for how to set your CIFS password):
 
 [![Watch the video](https://img.youtube.com/vi/OrTctA-5kqk/hqdefault.jpg)](https://youtu.be/OrTctA-5kqk)
 
