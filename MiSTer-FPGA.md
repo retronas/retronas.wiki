@@ -152,7 +152,9 @@ If you have these existing directories on your MicroSD already (say, you've prev
 
 ## PSX core - Latency performance
 
-Certain cores such as the PSX core require some strict timings for successful reads.  In the PSX core's case, 6ms is the maximum latency (i.e.: the total time taken for a single data read to be accessed).  This is a very different measurement to bandwidth, where we normally measure things in MB/s.  Latency instead is measured in time, again with the PSX core requiring 6ms (six milliseconds) or faster (i.e.: smaller number) to make it back into the system memory.
+Certain cores such as the PSX core require some strict timings for successful reads.  In the PSX core's case, 6.6ms is the maximum latency (i.e.: the total time taken for a single data read to be accessed) for the complete round trip of data from FPGA core, through the ARM CPU, across the storage, and back. It is assumed that the FPGA core itself internally adds 1ms of latency, and the HPS (Hard Processor System, i.e.: the ARM CPU) adds 2ms of latency. So the upper bounds of the storage latency should be somewhere in the order of 3.6ms, with any number lower than that being acceptable.
+
+This is a very different measurement to bandwidth, where we normally measure things in MB/s.  Latency instead is measured in time, again with the PSX core requiring 6ms (six milliseconds) or faster (i.e.: smaller number) to make it back into the system memory.
 
 We can test that latency with a handy tool called "ioping".  Similar to a regular network ping, this will measure how long a total round trip for the system to request and receive a 4KB block of data and have it ready for the FPGA core to access.
 
@@ -202,7 +204,7 @@ My test system is a Raspberry Pi 4 with a Hitachi 3TB 7200 RPM spindle drive in 
 4 KiB <<< /media/fat/games/PSX/ (cifs //192.168.3.200/mister 2.73 TiB): request=9 time=1.12 ms
 ```
 
-Here we can see random 4KB IO read times are taking a total round trip of consistently under 1.6ms, well under the 6.0ms hard requirement for the PSX core. 
+Here we can see random 4KB IO read times are taking a total round trip of consistently under 1.6ms, well under the 3.6ms requirement for the PSX core. 
 
 ## ao486 core - Write performance
 
