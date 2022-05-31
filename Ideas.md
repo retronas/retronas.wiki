@@ -150,6 +150,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 * https://github.com/pasis/ipx
 * https://ftp.disconnected-by-peer.at/ncpfs/
 * https://github.com/cml37/dos-utils/blob/master/network/novell/servers/mars_nwe/mars_nwe_setup.txt
+* https://github.com/fragglet/ipxbox
 
 ## Bulletin Board / BBS tools
 * Native Hosted, DOS VM maybe, expose local file system for file downloads
