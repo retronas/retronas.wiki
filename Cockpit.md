@@ -47,3 +47,5 @@ You'll be presented with a login screen.  Log in as the "root" user with the mat
 
 From here, you can configure numerous system options, review logs, see network throughput, etc.
 
+## Troubleshooting
+Safari may not work with Cockpit and self-signed certificates, this may present as a login failure see [Issue #181](https://github.com/danmons/retronas/issues/181)
