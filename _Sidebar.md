@@ -32,6 +32,7 @@ Specific system configurations:
 * [[XBox360]]
 * [[MiSTer FPGA]]
 * [[Batocera]]
+* [[EmuELEC]] and derivatives
 * [[3DS QR codes]] Nintendo 3DS and 2DS
 * [[FSP]] Nintendo GameCube
 
