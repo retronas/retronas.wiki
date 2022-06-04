@@ -136,7 +136,7 @@ _Utility
 
 Extra addons:
 ```
-cheats
+Cheats
 docs
 Filters
 Filters_Audio
