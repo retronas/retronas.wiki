@@ -48,10 +48,12 @@ You'll then be presented with a connection dialog, which you'll need to edit.  S
 Click "edit" to save the details, and then "connect". 
 
 Initially you'll have no torrents running.  You can add torrents in several ways:
-* Download a `.torrent` file manually, and then copy it to the `bittorrent/auto-add` folder on your RetroNAS.  If you have [[Samba]] installed, this should appear as `\\RETROSMB\retronas\bittorrent\auto-add`
+* Download a `.torrent` file manually, and then copy it (or save it directly) to the `bittorrent/auto-add` folder on your RetroNAS.  If you have [[Samba]] installed, this should appear as `\\RETROSMB\retronas\bittorrent\auto-add`
 * Download a `.torrent` file and save it to your local machine.  In Deluge, click the "+Add" button, browse to the `.torrent` file you downloaded, and click "Add"
 * Copy the URL of either a `.torrent` file or a `magnet:?` link.  Within Deluge, click the "+Add" button, click the "Url" button in the dialog box, and paste in the URL of the link
 
 You should see the torrent begin to download, and files appear in `bittorrent/downloading`.  Once complete, the status of the torrent will change to "seeding", and the completed torrent is moved to `bittorrent/complete`.
+
+As above, if you have [[Samba]] installed, this should appear as `\\RETROSMB\retronas\bittorrent` with the relevant folders below it. 
 
 Make sure that you stop and remove the torrent from Deluge before moving it out of the `bittorrent/complete` folder.  If you fail to do so, Deluge detects that the file is missing, and begins downloading it again. 
