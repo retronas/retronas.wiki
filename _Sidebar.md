@@ -42,6 +42,7 @@ Services:
 * [[Syncthing]] file synchronization
 * [[ROM import]] Smokemonsters SMDB
 * [[TCPser]] Software Hayes Modem
+* [[BitTorrent]]
 
 Tools:
 * [[gogrepo]] Sync your GOG installers
