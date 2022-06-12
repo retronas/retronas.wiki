@@ -15,6 +15,8 @@ For more information, see the Wikipedia entry on BitTorrent here:
 RetroNAS installs the open source, web based BitTorrent client named Deluge.  See the project here:
 * https://deluge-torrent.org/
 
+The Internet Archive makes almost all of their online collections available via BitTorrent.  If you want to download particularly large files or software for old/retro computers and consoles, BitTorrent can be far more convenient than traditional HTTP/HTTPS downloads.
+
 ## Install
 
 In RetroNAS, head to "Install things" and then "BitTorrent". 
@@ -57,3 +59,12 @@ You should see the torrent begin to download, and files appear in `bittorrent/do
 As above, if you have [[Samba]] installed, this should appear as `\\RETROSMB\retronas\bittorrent` with the relevant folders below it. 
 
 Make sure that you stop and remove the torrent from Deluge before moving it out of the `bittorrent/complete` folder.  If you fail to do so, Deluge detects that the file is missing, and begins downloading it again. 
+
+## Finding Torrents
+
+The Internet Archive is a great place to find interesting torrents to download for retro consoles and computers.
+
+For example, take a look at the classic DOOM Shareware episide:
+* https://archive.org/details/DoomsharewareEpisode
+
+You'll see a Torrent link in the description page.  Use that to download the software quickly, have it available on your RetroNAS to share with your retro computer using something like [[EtherDFS]], but also keep the file seeding to help out the Internet Archive and donate bandwidth to share with others. 
