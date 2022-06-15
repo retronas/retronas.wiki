@@ -4,7 +4,7 @@ Contents:
 * [[#About]]
 * [[#Video]]
 * [[#Generic ROMs folder]]
-* [[#Install RetroNAS Services
+* [[#Install RetroNAS Services]]
 * [[#File paths on RetroNAS]]
 * [[#MiSTer FPGA configuration]]
 * [[#MiSTer changes, new cores]]
