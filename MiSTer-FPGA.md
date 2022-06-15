@@ -7,7 +7,7 @@ Contents:
 * [Install RetroNAS Services](#Install-RetroNAS-Services)
 * [File paths on RetroNAS](#File-paths-in-RetroNAS)
 * [MiSTer FPGA configuration](#MiSTer-FPGA-configuration)
-* [MiSTer changes, new cores](#MiSTer-changes,-new-cores)
+* [MiSTer changes and new cores](#MiSTer-changes-and-new-cores)
 * [A note about MiSTer updates](#A-note-about-MiSTer-updates)
 * [PSX core - Latency performance](#PSX-core---Latency-performance)
 * [ao486 core - Write performance](#ao486-core---Write-performance)
@@ -108,7 +108,7 @@ From there, navigate MiSTer cores as normal, and when loading ROM, ISO, BIN/CUE,
 
 Note that this method will change the local (on MicroSD) `/media/fat/games` folder and mount your RetroNAS folder over the top.  If you had games on your MicroSD card, these will be hidden by the mount, which now sits over the top from MiSTer's point of view.  Your old games are not deleted, you can access them by running `cifs_umount.sh` to remove the NAS mount.  
 
-## MiSTer changes, new cores
+## MiSTer changes and new cores
 
 MiSTer is a constantly changing project, and new cores are released frequently.  If you find that you can't load a new game's ROMs via CIFS, re-run the "Samba for MiSTer" installer from the RetroNAS menu.  This will never delete old information.  It will merely apply and configuration changes or symlink updates required to support new cores. 
 
