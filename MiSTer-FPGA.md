@@ -1,5 +1,17 @@
 # MiSTer FPGA
 
+Contents: 
+* [[#About]]
+* [[#Video]]
+* [[#Generic ROMs folder]]
+* [[#Install RetroNAS Services
+* [[#File paths on RetroNAS]]
+* [[#MiSTer FPGA configuration]]
+* [[#MiSTer changes, new cores]]
+* [[#A note about MiSTer updates]]
+* [[#PSX core - Latency performance]]
+* [[#ao486 core - Write performance]]
+
 ## About
 
 MiSTer FPGA is an open source, FPGA based device that simulates numerous classic video game consoles and computers.
