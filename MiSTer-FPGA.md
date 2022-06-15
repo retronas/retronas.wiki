@@ -2,15 +2,15 @@
 
 Contents: 
 * [About](#About) 
-* [[#Video]]
-* [[#Generic ROMs folder]]
-* [[#Install RetroNAS Services]]
-* [[#File paths on RetroNAS]]
-* [[#MiSTer FPGA configuration]]
-* [[#MiSTer changes, new cores]]
-* [[#A note about MiSTer updates]]
-* [[#PSX core - Latency performance]]
-* [[#ao486 core - Write performance]]
+* [Video](#Video)
+* [Generic ROMs folder](#Generic-ROMs-folder)
+* [Install RetroNAS Services](#Install-RetroNAS-Services)
+* [File paths on RetroNAS](#File-paths-in-RetroNAS)
+* [MiSTer FPGA configuration](#MiSTer-FPGA-configuration)
+* [MiSTer changes, new cores](#MiSTer-changes--new-cores)
+* [A note about MiSTer updates](#A-note-about-MiSTer-updates)
+* [PSX core - Latency performance](#PSX-core---Latency-performance)
+* [ao486 core - Write performance](#ao486-core---Write-performance)
 
 ## About
 
