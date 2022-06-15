@@ -1,7 +1,7 @@
 # MiSTer FPGA
 
 Contents: 
-* [[#About]]
+* [About](#About) 
 * [[#Video]]
 * [[#Generic ROMs folder]]
 * [[#Install RetroNAS Services]]
