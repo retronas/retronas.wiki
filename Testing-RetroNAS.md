@@ -12,6 +12,9 @@ Our [[Supported hardware]] page lists the target hardware for the project but fe
 
 If you are looking to support the project, testing is one of the most valuable ways to help. 
 
+# Branches
+RetroNAS is released in a dual phased rolling release where we have a testing branch and main branch. Where applicable there will also be feature branches. All of the active branches may be selected/switch too for the Update menu in the launcher.
+
 # Reporting Results
 Raising a [discussion](https://github.com/danmons/retronas/discussions) for new hardware/suggestions/new concepts or an [issue](https://github.com/danmons/retronas/issues) for problems with existing functionality on target hardware is the best way to get results logged against the project
 
