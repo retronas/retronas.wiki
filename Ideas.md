@@ -9,6 +9,8 @@ One day, pie in the sky stuff. nothing here is a commitment
 1. [GUI](#gui)
 1. [General](#general)
 1. [BLOCKED](#blocked)
+1. [Recent Systems](#recent)
+
 
 # Systems <a name="systems"></a>
 
@@ -250,3 +252,8 @@ One day, pie in the sky stuff. nothing here is a commitment
   * Test with other devices/OSes that can do dialup
   * RetroNAS access over modem
   * Internet access over modem (optionally via WebOne)
+
+
+# Recent systems  <a name="recent"></a>
+* PS4 - [HB-Store CDN Server](https://github.com/Gkiokan/hb-store-cdn-server)
+* Switch -  [Nut server](https://github.com/blawar/nut)
