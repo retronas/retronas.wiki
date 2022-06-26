@@ -9,6 +9,7 @@ Contents:
 * [MiSTer FPGA configuration](#MiSTer-FPGA-configuration)
 * [MiSTer changes and new cores](#MiSTer-changes-and-new-cores)
 * [A note about MiSTer updates](#A-note-about-MiSTer-updates)
+* [Advanced mode - everything on a NAS, multi-MiSTer resource sharing](#advanced-mode---everything-on-a-nas-multi-mister-resource-sharing)
 * [PSX core - Latency performance](#PSX-core---Latency-performance)
 * [ao486 core - Write performance](#ao486-core---Write-performance)
 
