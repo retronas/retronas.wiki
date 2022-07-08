@@ -192,8 +192,9 @@ One day, pie in the sky stuff. nothing here is a commitment
 * deluge-web https://deluge-torrent.org/ 
 * rtorrent
 
-## jDownloader
+## Download tools
 * jDownloader software https://jdownloader.org/
+* Aria2 
 
 # GUI <a name="gui"></a>
 
