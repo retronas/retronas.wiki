@@ -35,6 +35,8 @@ Specific system configurations:
 * [[EmuELEC]] and derivatives
 * [[3DS QR codes]] Nintendo 3DS and 2DS
 * [[FSP]] Nintendo GameCube
+* [[Fenrir-ODE Webserver]] Sega Saturn
+
 
 Services:
 * [[WebOne]] Web Proxy
