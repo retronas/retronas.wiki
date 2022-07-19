@@ -60,6 +60,7 @@ On-Device Management:
 * [[nbd-client]] Network Block Device
 * [[pfsshell]] PFS shell / PFS fuse 
 * [xboxmanager](https://github.com/sairuk/cockpit-xboxmanager) An experimental XBOX Manager
+* [[cue2pops]] BIN/CUE to VCD conversion
 
 Advanced storage options:
 * [[BtrFS]] RAID, Snapshots, Compression, Deduplication
