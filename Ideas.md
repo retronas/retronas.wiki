@@ -51,8 +51,8 @@ One day, pie in the sky stuff. nothing here is a commitment
 * XLINK Kai (multisystem) - https://www.teamxlink.co.uk/
 
 ## PS1/PS2
-* CUE2POPS / POP2CUE - on device conversion
-* POPS on SMB - https://bitbucket.org/ShaolinAssassin/popstarter-documentation-stuff/wiki/smb-mode
+* ~[[CUE2POPS]] / POP2CUE - on device conversion~
+* ~POPS on SMB - https://bitbucket.org/ShaolinAssassin/popstarter-documentation-stuff/wiki/smb-mode~
 
 ## Saturn
 * ~~[[Fenrir-ode Webserver]]~~
@@ -73,7 +73,7 @@ One day, pie in the sky stuff. nothing here is a commitment
   * https://github.com/SabreTools/MPF/
 
 ## Carts
-* uCON64 dumping / launching
+* ~[[uCON64]] dumping / launching~
 * Retrode Symlinks for MiSTer as per https://www.youtube.com/watch?v=pyLp56LpfoM
 * GB Cart dumper https://github.com/Palmr/cart-dumper
 
@@ -107,10 +107,10 @@ One day, pie in the sky stuff. nothing here is a commitment
 * Web Rendering Proxy. Another retro focused proxy that uses Chromium to render pages to static images. 
 
 ## GOG sync
-* Sync all GOG purchases to NAS on cron schedule
+* Sync all GOG purchases to NAS
   * https://github.com/eddie3/gogrepo
   * Mostly done, need multi-game select menu
-  * Convert to Cockpit GUI
+  * cron scheduled sync
 
 ## FTP client
 * Something web based preferably (curlftpfs+frontend?)
@@ -189,8 +189,7 @@ One day, pie in the sky stuff. nothing here is a commitment
   * Floppy imager to build iPXE floppy
 
 ## Torrent server with client install instructions
-* deluge-web https://deluge-torrent.org/ 
-* rtorrent
+* ~[[BitTorrent]] deluge-web https://deluge-torrent.org/~
 
 ## Download tools
 * jDownloader software https://jdownloader.org/
@@ -214,7 +213,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 * ZFS manager
   * https://github.com/45Drives/cockpit-zfs-manager
 
-* Custom Web UI Opportunities
+* Custom Web/Text UI Opportunities
   * XBOX Manager
   * PFSFuse/hdl_dump
   * Media managers (chd/iso/castool/floppies), (iso burning, disk(dd) imaging)
