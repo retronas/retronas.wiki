@@ -15,3 +15,4 @@ Add games to the POPS subfolder in the ps2 share this links to the `vcd` folder 
 
 Configure POPSTARTER as per the [project documentation ](https://bitbucket.org/ShaolinAssassin/popstarter-documentation-stuff/wiki/smb-mode)
 
+Refer to the [POPSTARTER SMB Compatiblity List](https://docs.google.com/spreadsheets/d/1LoLl_YVY2qlJN6F3Ubwd0AvqkeK0tbHqrIEjBiGmDpQ/edit#gid=0)
