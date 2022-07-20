@@ -43,8 +43,9 @@ Services:
 * [[Cockpit]] Web management
 * [[Syncthing]] file synchronization
 * [[ROM import]] Smokemonsters SMDB
-* [[TCPser]] Software Hayes Modem
+* [[TCPser]] software Hayes Modem
 * [[BitTorrent]]
+* [[aria2]] lightweight download utility.
 
 Tools:
 * [[gogrepo]] Sync your GOG installers
