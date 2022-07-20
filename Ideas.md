@@ -57,11 +57,6 @@ One day, pie in the sky stuff. nothing here is a commitment
 
 # Media <a name="media"></a>
 
-## Audio player for tape based computers
-* Linux mpd + web interface to play audio files (mobile compatible), e.g.:
-  * https://github.com/jcorporation/myMPD
-  * https://github.com/rain0r/ampd 
-
 ## ISO / CHD
 * ISO checksum tool
 * ISO <-> CHD converter (MAME chdman)
@@ -84,7 +79,9 @@ One day, pie in the sky stuff. nothing here is a commitment
   * Generic "wav" / "flac" formats
   * MAME castool frontend - https://docs.mamedev.org/tools/castool.html
 * Test with cheap 3.5mm audio jack to tape player hardware
-
+* Linux mpd + web interface to play audio files (mobile compatible), e.g.:
+  * https://github.com/jcorporation/myMPD
+  * https://github.com/rain0r/ampd 
 ## Floppy disk manager
 * Build a floppy builder
   * Take ideas from ISOify - https://github.com/danmons/isoify
