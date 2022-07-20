@@ -46,6 +46,7 @@ Services:
 * [[TCPser]] software Hayes Modem
 * [[BitTorrent]]
 * [[aria2]] lightweight download utility.
+* [[XLink Kai]] multi-platform 
 
 Tools:
 * [[gogrepo]] Sync your GOG installers
