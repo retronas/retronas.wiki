@@ -1,5 +1,3 @@
-# Ideas
-
 One day, pie in the sky stuff. nothing here is a commitment
 
 # Table of Contents
@@ -193,7 +191,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 
 ## Download tools
 * jDownloader software https://jdownloader.org/
-* Aria2 
+* ~[[Aria2]]~
 
 # GUI <a name="gui"></a>
 
@@ -203,6 +201,8 @@ One day, pie in the sky stuff. nothing here is a commitment
 * VNC and RDP access for tools that don't have web interfaces
   * ~~FileZilla (FTP push to devices like classic XBox)~~
   * ADT Pro for Linux (Apple II serial boot)
+* aria2 webui
+  * https://github.com/ziahamza/webui-aria2
 
 ## Cockpit extensions
 * SMB
