@@ -13,7 +13,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 # Systems <a name="systems"></a>
 
 ## Apple, AppleTalk, Mac, Apple II
-* ~~[[Netatalk]]~~
+
 * timelord and tardis
   * https://macintoshgarden.org/apps/tardis-and-timelord
 * A2BOOT (network boot Apple IIGS)
@@ -33,27 +33,11 @@ One day, pie in the sky stuff. nothing here is a commitment
   * Supports Sega NAOMI, Chihiro, Triforce arcade hardware
 * WiPiNetbooter - https://github.com/chunksin/WiPiNetbooter
 
-## Nintendo GameCube
-* ~~[[FSP]] + Swiss~~
-
-## ZX Spectrum
-* ~~[[TNFS]] / Fujinet~~
-
 ## DOS
 * PLIP (IP over Parallel port)
   * https://tldp.org/HOWTO/PLIP-1.html
 * ethflop, floppy block device over L2 ethernet
   * http://ethflop.sourceforge.net/
-
-## XBOX
-* XLINK Kai (multisystem) - https://www.teamxlink.co.uk/
-
-## PS1/PS2
-* ~[[CUE2POPS]] / POP2CUE - on device conversion~
-* ~POPS on SMB - https://bitbucket.org/ShaolinAssassin/popstarter-documentation-stuff/wiki/smb-mode~
-
-## Saturn
-* ~~[[Fenrir-ode Webserver]]~~
 
 # Media <a name="media"></a>
 
@@ -66,7 +50,6 @@ One day, pie in the sky stuff. nothing here is a commitment
   * https://github.com/SabreTools/MPF/
 
 ## Carts
-* ~[[uCON64]] dumping / launching~
 * Retrode Symlinks for MiSTer as per https://www.youtube.com/watch?v=pyLp56LpfoM
 * GB Cart dumper https://github.com/Palmr/cart-dumper
 
@@ -113,8 +96,6 @@ One day, pie in the sky stuff. nothing here is a commitment
   * https://github.com/sairuk/cockpit-xboxmanager
 
 ## ROM auditing
-* ~~[[ROM-import]] SmokeMonster SMDB https://github.com/frederic-mahe/Hardware-Target-Game-Database~~
-* ~~[[SabreTools]] https://github.com/SabreTools/SabreTools~~
 * Symlinks/Hardlinks for deduplication (filesystem specific)
   * https://github.com/markfasheh/duperemov
 * ROM Verify SmokeMonster SMDB `verify-pack` support
@@ -136,12 +117,8 @@ One day, pie in the sky stuff. nothing here is a commitment
   * GParted
   * Open source games/ROMs ("Bad Apple" demo for various console/computer systems, etc)
 
-## File copying (on device)
-* ~~[[Cockpit]] Good file copy/management tool see: cockpit-navigator~~
-
 ## Older PC file protocols/services
   * Kermit
-  * ~~[[pyGopherd]] Gopher~~
 
 ## IPX / NCPFS
 * https://github.com/pasis/ipx
@@ -166,7 +143,7 @@ One day, pie in the sky stuff. nothing here is a commitment
   * Test with null-modem compatible OSes - DOS, Win3.x, Win9x, Amiga, etc
   * RetroPi access over serial
   * Internet access over serial (optionally via WebOne)
-* ~~[[TCPSer]] Hayes compatible software mode~~
+
 
 ## Internet Access proxies
 * [[WebOne]]
@@ -184,11 +161,11 @@ One day, pie in the sky stuff. nothing here is a commitment
   * Floppy imager to build iPXE floppy
 
 ## Torrent server with client install instructions
-* ~[[BitTorrent]] deluge-web https://deluge-torrent.org/~
+* Tracker Instructions (Local)
 
 ## Download tools
 * jDownloader software https://jdownloader.org/
-* ~[[Aria2]]~
+
 
 # GUI <a name="gui"></a>
 
@@ -205,8 +182,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 * SMB
   * https://github.com/enira/cockpit-smb-plugin
   * https://github.com/45Drives/cockpit-file-sharing
-* ~~File manager:~~
-  * https://github.com/45Drives/cockpit-navigator
+
 * ZFS manager
   * https://github.com/45Drives/cockpit-zfs-manager
 
@@ -254,3 +230,23 @@ One day, pie in the sky stuff. nothing here is a commitment
 # Recent systems  <a name="recent"></a>
 * PS4 - [HB-Store CDN Server](https://github.com/Gkiokan/hb-store-cdn-server)
 * Switch -  [Nut server](https://github.com/blawar/nut)
+
+
+# Added
+* ~[[Aria2]]~
+* ~[[XLINK Kai]]~ (multisystem) - https://www.teamxlink.co.uk/
+* ~[[CUE2POPS]] / POP2CUE - on device conversion~
+  * ~POPS on SMB - https://bitbucket.org/ShaolinAssassin/popstarter-documentation-stuff/wiki/smb-mode~
+* ~~[[Fenrir-ode Webserver]]~~
+* ~~[[TCPSer]] Hayes compatible software mode~~
+* ~~[[Netatalk]]~~
+* ~~[[FSP]] + Swiss~~
+* ~~[[TNFS]] / Fujinet~~
+* ~[[uCON64]] dumping / launching~
+* ~~[[ROM-import]] SmokeMonster SMDB https://github.com/frederic-mahe/Hardware-Target-Game-Database~~
+* ~~[[SabreTools]] https://github.com/SabreTools/SabreTools~~
+* ~~[[Cockpit]] Good file copy/management tool see: cockpit-navigator~~
+* ~~[[pyGopherd]] Gopher~~
+* ~[[BitTorrent]] deluge-web https://deluge-torrent.org/~
+* ~~File manager:~~
+  * https://github.com/45Drives/cockpit-navigator
