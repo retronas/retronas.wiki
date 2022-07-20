@@ -1,5 +1,3 @@
-# aria2
-
 ## About
 aria2 is a lightweight multi-protocol & multi-source command line download tool. It supports HTTP/HTTPS, FTP, SFTP, BitTorrent and Metalink.
 
