@@ -8,6 +8,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 1. [General](#general)
 1. [BLOCKED](#blocked)
 1. [Recent Systems](#recent)
+1. [Added](#added)
 
 
 # Systems <a name="systems"></a>
@@ -232,7 +233,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 * Switch -  [Nut server](https://github.com/blawar/nut)
 
 
-# Added
+# Added <a name="added"></a>
 * ~[[Aria2]]~
 * ~[[XLINK Kai]]~ (multisystem) - https://www.teamxlink.co.uk/
 * ~[[CUE2POPS]] / POP2CUE - on device conversion~
