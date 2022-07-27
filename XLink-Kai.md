@@ -16,7 +16,7 @@ After installation the XLink Kai application will be run as a systemd service ex
 You may change the web ui port from the default, if you do, substitute the port as required for subsequent access.
 
 ### Finding games
-XLink Kai ui is not a server browser, as such you will not see active games listed in ui like other server browsers. You instead drop into a pool of players/consoles (almost like a vlan, its a stretch but run with it). Once in this pool your console will be able to see active games (or you will be able to host games)
+XLink Kai ui is not a server browser, as such you will not see active games listed in ui like other server browsers you may be used too. You instead drop into a pool of players/consoles (almost like a vlan, its a stretch but run with it). Once in this pool your _console_ will be able to see active games (or you will be able to host games)
 
 1. In the webui 
 2. Select Game Arenas
