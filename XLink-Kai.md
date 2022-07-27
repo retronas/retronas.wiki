@@ -36,6 +36,9 @@ You may need to allow promiscuous mode on your network for the xlink application
 ## Further Reading
 From here refer to the main project [wiki](https://www.teamxlink.co.uk/wiki/Main_Page) to setup specific games / ports
 
+## Security
+XLink Kai functions by capturing and inspecting packets on your networks, we suggest you isolate XLink from your main net when/if running. In RetroNAS you can start/stop the service as required. A default installation of XLink Kai will start the service immediately post install and enable the service to run on boot.
+
 ## Reference
 * [TeamXLink](https://www.teamxlink.co.uk/)
 * [Xemu Networking](https://xemu.app/docs/networking/)
