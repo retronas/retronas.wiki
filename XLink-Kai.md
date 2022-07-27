@@ -27,6 +27,9 @@ XLink Kai ui is not a server browser, as such you will not see active games list
 
 Refer to the [official documentation](https://www.teamxlink.co.uk/wiki/Main_Page) for Console/Game requirements
 
+## Hosting
+If you have UPNP enabled, XLink will take advantage of this so hosting games should not be an issue.
+
 ## Emulation
 XLink was originally built to support hardware based gaming, nowdays some emulators can now be configured and used with XLink as well. See the project pages in references to keep up to date with the current list. We have tested Xemu with Halo 2 on Debian with a bridged adapter under the Network setting successfully
 
@@ -43,7 +46,7 @@ If you see a 'progress bar' (this is ping) under users names in the web ui you h
 In the metrics dropdown check reachable is Yes, if so you have a successful connection to join games
 
 #### NAT Type
-If NAT Type reports strict, you will need to forward ports to host games, this should not affect (in our testing) joining games
+In the metrics tab if NAT Type reports strict, you will need to forward ports to host games, this should not affect (in our testing) joining games
 
 #### Consoles
 1. Check the metrics dropdown from the webui, consoles on your network should show up (eventually) at the bottom of the screen.
