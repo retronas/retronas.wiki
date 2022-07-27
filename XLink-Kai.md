@@ -25,7 +25,7 @@ XLink Kai ui is not a server browser, as such you will not see active games list
 5. Boot your console with the game and select System Link from the game menu (specific to the game)
 6. Join a game.
 
-Refer to the official documentation for Console/Game requirements
+Refer to the [official documentation](https://www.teamxlink.co.uk/wiki/Main_Page) for Console/Game requirements
 
 ## Emulation
 XLink was originally built to support hardware based gaming, nowdays some emulators can now be configured and used with XLink as well. See the project pages in references to keep up to date with the current list. We have tested Xemu with Halo 2 on Debian with a bridged adapter under the Network setting successfully
