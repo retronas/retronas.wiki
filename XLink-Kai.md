@@ -4,7 +4,7 @@ XLink Kai is a multi-platform online gaming service that leverages LAN support i
 It supports many platforms including Xbox, Xbox 360, Xbox One, Xbox Series S/X, PlayStation 2, PlayStation 3, PlayStation 4, PlayStation 5, Playstation Portable, PS Vita, GameCube, Wii, Wii U and Nintendo Switch
 
 ## Installation
-XLink support is available in the xlinkkai branch, once you are on this branch you can find the installer in the Experimental menu
+XLink support is available in the testing branch, once you are on this branch you can find the installer in the Experimental menu
 
 After installation the XLink Kai application will be run as a systemd service executed as your RetroNAS user.
 
