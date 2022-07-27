@@ -31,7 +31,30 @@ Refer to the [official documentation](https://www.teamxlink.co.uk/wiki/Main_Page
 XLink was originally built to support hardware based gaming, nowdays some emulators can now be configured and used with XLink as well. See the project pages in references to keep up to date with the current list. We have tested Xemu with Halo 2 on Debian with a bridged adapter under the Network setting successfully
 
 ## Troubleshooting
+
+### Promiscuous Mode
 You may need to allow promiscuous mode on your network for the xlink application to run successfully, this will be entirely dependent on your setup.
+
+### Config Setup
+#### Ping
+If you see a 'progress bar' (this is ping) under users names in the web ui you have a successful connection to XLink, red is high ping, green is low ping. Pick a low ping arena for the best experience.
+
+#### Reachable
+In the metrics dropdown check reachable is Yes, if so you have a successful connection to join games
+
+#### NAT Type
+If NAT Type reports strict, you will need to forward ports to host games, this should not affect (in our testing) joining games
+
+#### Consoles
+1. Check the metrics dropdown from the webui, consoles on your network should show up (eventually) at the bottom of the screen.
+
+2. If your console shows up but says the ip address is wrong. Pressing help will output a message in the channel with (we assume) generic IPs, first try finding a game, then revisit the ip setup if you think it is required. In our testing the ip reported it was incorrect, games were still able to be found/joined and then the message eventually came back the ip was OK.
+
+#### dmesg
+If you are still having trouble access the RetroNAS terminal as root and issue the below command, it will show you which interfaces are switching to promiscuous mode and any errors in doing so
+```
+dmesg | grep prom
+```
 
 ## Further Reading
 From here refer to the main project [wiki](https://www.teamxlink.co.uk/wiki/Main_Page) to setup specific games / ports
