@@ -31,10 +31,9 @@ One day, pie in the sky stuff. nothing here is a commitment
 ## Netboot - Arcade
 * [[PiForce]] - https://github.com/travistyoj/piforcetools
   * Supports Sega NAOMI, Chihiro, Triforce arcade hardware
-* WiPiNetbooter - https://github.com/chunksin/WiPiNetbooter
+* [WiPiNetbooter](https://github.com/chunksin/WiPiNetbooter)
 * [triforcetools.py](https://web.archive.org/web/20090824052208/http://debugmo.de:80/wp-content/uploads/2009/04/triforcetools.py) (Original)
-* [NetDIMM tools](https://github.com/HanOne/NetDIM
-MTools)
+* [NetDIMM tools](https://github.com/HanOne/NetDIMMTools)
 * [NaomiPi](https://github.com/ShaneMcC/naomipi)
 * [TiforceTools Webui)](https://github.com/sheeprine/triforcetools-webgui)
 * [netdimmutils pypi](https://pypi.org/project/netdimmutils/)
