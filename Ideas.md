@@ -6,10 +6,9 @@ One day, pie in the sky stuff. nothing here is a commitment
 1. [Tools](#tools)
 1. [GUI](#gui)
 1. [General](#general)
-1. [BLOCKED](#blocked)
+1. [Work In Progress](#wip)
 1. [Recent Systems](#recent)
 1. [Added](#added)
-
 
 # Systems <a name="systems"></a>
 
@@ -33,6 +32,13 @@ One day, pie in the sky stuff. nothing here is a commitment
 * [[PiForce]] - https://github.com/travistyoj/piforcetools
   * Supports Sega NAOMI, Chihiro, Triforce arcade hardware
 * WiPiNetbooter - https://github.com/chunksin/WiPiNetbooter
+* [triforcetools.py](https://web.archive.org/web/20090824052208/http://debugmo.de:80/wp-content/uploads/2009/04/triforcetools.py) (Original)
+* [NetDIMM tools](https://github.com/HanOne/NetDIM
+MTools)
+* [NaomiPi](https://github.com/ShaneMcC/naomipi)
+* [TiforceTools Webui)](https://github.com/sheeprine/triforcetools-webgui)
+* [netdimmutils pypi](https://pypi.org/project/netdimmutils/)
+* [naomiutils pypi](https://pypi.org/project/naomiutils)
 
 ## DOS
 * PLIP (IP over Parallel port)
@@ -219,7 +225,7 @@ One day, pie in the sky stuff. nothing here is a commitment
   * Addition single drive mounting
     * Data path per system as this [request](https://github.com/danmons/retronas/discussions/114#discussioncomment-2268347)
 
-# BLOCKED <a name="blocked"></a>
+# Work In Progress <a name="wip"></a>
 * [[Netboot Mac]]
 * [[Pi1541]]
 ## Dialup modem
