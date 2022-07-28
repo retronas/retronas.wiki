@@ -252,3 +252,4 @@ One day, pie in the sky stuff. nothing here is a commitment
 * ~[[BitTorrent]] deluge-web https://deluge-torrent.org/~
 * ~~File manager:~~
   * https://github.com/45Drives/cockpit-navigator
+* ~[[megatools]]~ mega.nz support
