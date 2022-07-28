@@ -28,7 +28,9 @@ XLink Kai ui is not a server browser, as such you will not see active games list
 Refer to the [official documentation](https://www.teamxlink.co.uk/wiki/Main_Page) for Console/Game requirements
 
 ## Hosting
-If you have UPNP enabled, XLink will take advantage of this so hosting games should not be an issue.
+If you have UPnP enabled, XLink will take advantage of this so hosting games should not be an issue.
+
+If you do not have UPnP enabled: TBA 
 
 ## Emulation
 XLink was originally built to support hardware based gaming, nowdays some emulators can now be configured and used with XLink as well. See the project pages in references to keep up to date with the current list. We have tested Xemu with Halo 2 on Debian with a bridged adapter under the Network setting successfully
