@@ -171,7 +171,6 @@ One day, pie in the sky stuff. nothing here is a commitment
 
 ## Download tools
 * jDownloader software https://jdownloader.org/
-* megatools https://megous.com/git/megatools/
 
 
 # GUI <a name="gui"></a>
