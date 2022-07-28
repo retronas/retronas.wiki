@@ -46,6 +46,7 @@ Services:
 * [[TCPser]] software Hayes Modem
 * [[BitTorrent]]
 * [[aria2]] lightweight download utility.
+* [[megatools]] mega.nz suite
 * [[XLink Kai]] multi-platform 
 
 Tools:
