@@ -135,3 +135,7 @@ You may view this information again by passing command line options
 ```
 sudo /opt/retronas/retronas.sh -d
 ```
+
+If the default user `pi` and default group `pi` do not exist on first run the system you will be prompted to enter an appropriate user and group for RetroNAS to run services as. The user will need to have `sudo` access, this is the default on rpi installation for the first user. 
+
+If the group is misconfigured some services (e.g Samba for MiSTer, Samba for PS2) will fail to install with `chgrp: failed to lookup group` listed in the red failure text output by ansible.
