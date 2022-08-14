@@ -15,3 +15,17 @@ Additional info [here](https://github.com/sairuk/dreampi/wiki/Notes-on-DreamPi)
 
 # Roadblocks
 This is currently blocked from inclusion in RetroNAS due to additional hardware requirements to initiate the connection to test the code further
+
+Whatever we do will be based on DreamPi and require a VLI as per DreamPi
+
+# Reference
+* [DreamPi](https://blog.kazade.co.uk/p/dreampi.html)
+* [DreamPi GitHub (python2)](https://github.com/kazade/dreampi)
+* [DreamPi GitHub (python3)](https://github.com/sairuk/dreampi) Test only
+* [Dreamcast Wiki](https://dreamcast.wiki/DreamPi)
+* [Dreamcast Wiki Firewall (Pf)](https://dreamcast.wiki/DreamPi_PF_Configuration_Example)
+* [Using a different Ohm resistor](https://www.reddit.com/r/dreamcast/comments/d12fzh/dreampi_resistor_using_390_ohm/) reports of the much more common 470 Ohm resistor
+
+
+# Notes
+Investigate _other_ systems the VLI could be used with
