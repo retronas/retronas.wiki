@@ -39,6 +39,9 @@ One day, pie in the sky stuff. nothing here is a commitment
 * [netdimmutils pypi](https://pypi.org/project/netdimmutils/)
 * [naomiutils pypi](https://pypi.org/project/naomiutils)
 
+## DS/Wii Online
+* [WFC-pi](https://github.com/Ch0wW/WFC-pi)
+
 ## DOS
 * PLIP (IP over Parallel port)
   * https://tldp.org/HOWTO/PLIP-1.html
