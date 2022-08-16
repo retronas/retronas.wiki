@@ -129,6 +129,9 @@ One day, pie in the sky stuff. nothing here is a commitment
 ## Older PC file protocols/services
   * Kermit
 
+## Netlink/XBAND
+* [Netlink](https://github.com/eaudunord/Netlink)
+
 ## IPX / NCPFS / NetWare
 * https://github.com/pasis/ipx
 * https://ftp.disconnected-by-peer.at/ncpfs/
@@ -159,7 +162,6 @@ One day, pie in the sky stuff. nothing here is a commitment
   * Test with null-modem compatible OSes - DOS, Win3.x, Win9x, Amiga, etc
   * RetroPi access over serial
   * Internet access over serial (optionally via WebOne)
-
 
 ## Internet Access proxies
 * [[WebOne]]
@@ -236,6 +238,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 # Work In Progress <a name="wip"></a>
 * [[Netboot Mac]]
 * [[Pi1541]]
+
 ## Dialup modem
 * [[DreamPi]] - https://github.com/Kazade/dreampi || https://github.com/sairuk/dreampi 
   * Test with other devices/OSes that can do dialup
