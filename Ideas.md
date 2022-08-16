@@ -146,6 +146,12 @@ One day, pie in the sky stuff. nothing here is a commitment
   * https://en.wikipedia.org/wiki/DECnet
   * https://www.kernel.org/doc/html/latest/networking/decnet.html
 
+## parport
+* [pi-parport](https://github.com/worlickwerx/pi-parport)
+* [plip2slip](https://lallafa.de/blog/amiga-projects/plip2slip)
+* [plipbox](https://github.com/cnvogelg/plipbox)
+* [plipUltimate](https://github.com/tehKaiN/plipUltimate)
+
 ## Serial port
 * USB to RS232/DB9
 * RPi GPIO to RS232/DB9
