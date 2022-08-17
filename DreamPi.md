@@ -22,6 +22,7 @@ Whatever we do will be based on DreamPi and require a VLI as per DreamPi
 * [DreamPi](https://blog.kazade.co.uk/p/dreampi.html)
 * [DreamPi GitHub (python2)](https://github.com/kazade/dreampi)
 * [DreamPi GitHub (python3)](https://github.com/sairuk/dreampi) Test only
+* [VLI Build](https://dreamcast.onlineconsoles.com/phpBB2/guides_pcdcwin98.php#10)
 * [Dreamcast Wiki](https://dreamcast.wiki/DreamPi)
 * [Dreamcast Wiki Firewall (Pf)](https://dreamcast.wiki/DreamPi_PF_Configuration_Example)
 * [Using a different Ohm resistor](https://www.reddit.com/r/dreamcast/comments/d12fzh/dreampi_resistor_using_390_ohm/) reports of the much more common 470 Ohm resistor
@@ -29,3 +30,4 @@ Whatever we do will be based on DreamPi and require a VLI as per DreamPi
 
 # Notes
 Investigate _other_ systems the VLI could be used with
+
