@@ -54,6 +54,16 @@ root@dreampi:/etc# ls -la /etc/dnsmasq.d/README
 -rw-r--r-- 1 root root 211 Oct  2  2017 /etc/dnsmasq.d/README
 root@dreampi:/etc# 
 ```
+active dnsmasq config options
+```
+bogus-priv
+cache-size=500
+domain-needed
+log-queries
+no-hosts
+no-resolv
+server=46.101.91.123
+```
 
 ## Firewall
 uses iptables for AFO patching
