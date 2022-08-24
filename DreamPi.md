@@ -26,8 +26,11 @@ Whatever we do will be based on DreamPi and require a VLI as per DreamPi
 
 # DreamPi functional review
 probably going to miss a bit but lets see how we go
+
 ## IP
 looks for a free ip address using arp
+
+tries a number of hardcoded well-known servers (DNS) to check for a successful connection
 
 ## DNS
 local dns config, tries to download this config for dnsmasq
@@ -45,6 +48,9 @@ custom resolv.conf is installed point to
 ```
 
 ```
+## Firewall
+uses iptables for AFO patching
+
 ## PPP
 pppd, executed by `dreampi.py`
 ```
@@ -73,6 +79,14 @@ these are for arm only, afaik there is no other platform supported
 * [dc2k2_1.0.deb](https://github.com/sairuk/dreampi/blob/master/arm/dc2k2_1.0.deb)
 * [dcgamespy_1.0-1.deb](https://github.com/sairuk/dreampi/blob/master/arm/dcgamespy_1.0-1.deb)
 * [dcvoip_1.0-1.deb](https://github.com/sairuk/dreampi/blob/master/arm/dcvoip_1.0-1.deb)
+
+## Modem
+Inline modem class default device is `ttyACM0`
+
+leverages `wvdialconf` for modem info
+
+## Wifi
+Theres some wifi hackery in here somewhere, need to look into it
 
 # Notes
 Investigate _other_ systems the VLI could be used with
