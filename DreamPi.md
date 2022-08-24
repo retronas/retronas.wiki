@@ -44,10 +44,17 @@ content-length: 77
 date: Wed, 24 Aug 2022 07:00:39 GMT
 server: Google Frontend
 ```
-custom resolv.conf is installed point to 
+custom resolv.conf is installed (at some point in the flow) points to Slyverant
+
+dnsmasq is installed, main config is symlinked to dreampi dir
+```
+root@dreampi:/etc# ls -la /etc/dnsmasq.conf 
+lrwxrwxrwx 1 root root 33 Apr  4  2018 /etc/dnsmasq.conf -> /home/pi/dreampi/etc/dnsmasq.conf
+root@dreampi:/etc# ls -la /etc/dnsmasq.d/README 
+-rw-r--r-- 1 root root 211 Oct  2  2017 /etc/dnsmasq.d/README
+root@dreampi:/etc# 
 ```
 
-```
 ## Firewall
 uses iptables for AFO patching
 
@@ -85,8 +92,21 @@ Inline modem class default device is `ttyACM0`
 
 leverages `wvdialconf` for modem info
 
+```
+# cat /etc/wvdial.conf
+[Dialer Defaults]
+Phone = 
+Username = 
+Password = 
+New PPPD = yes
+```
+
 ## Wifi
 Theres some wifi hackery in here somewhere, need to look into it
+
+## Misc
+`/root/dreampi.json` exists, establish purpose
+
 
 # Notes
 Investigate _other_ systems the VLI could be used with
