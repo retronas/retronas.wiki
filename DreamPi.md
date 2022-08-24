@@ -3,18 +3,14 @@ Starting to look at DreamPi
 # Issues
 * Project appears abandoned
 * Python2 only, needs to be updated to Python3
-* Depends on ARM only binaries, no source for these
-* No source ties the implementation to a Pi (this is dumb)
+* Depends on ARM only binaries, no source for these :/
+* No source ties the implementation to a Pi
 * Requires netfilter, might break other stuff
-* Code is _interesting_
 
 # Progress
 I have forked it [here](https://github.com/sairuk/dreampi) and begun trying to port it to python3
 
 Additional info [here](https://github.com/sairuk/dreampi/wiki/Notes-on-DreamPi)
-
-# Roadblocks
-This is currently blocked from inclusion in RetroNAS due to additional hardware requirements to initiate the connection to test the code further
 
 Whatever we do will be based on DreamPi and require a VLI as per DreamPi
 
@@ -28,6 +24,60 @@ Whatever we do will be based on DreamPi and require a VLI as per DreamPi
 * [Using a different Ohm resistor](https://www.reddit.com/r/dreamcast/comments/d12fzh/dreampi_resistor_using_390_ohm/) reports of the much more common 470 Ohm resistor
 
 
+# DreamPi functional review
+probably going to miss a bit but lets see how we go
+## IP
+looks for a free ip address using arp
+
+## DNS
+local dns config, tries to download this config for dnsmasq
+```
+$ curl -IL https://dreamcast.online/dreampi/dreampi_dns.conf
+HTTP/2 404 
+vary: Cookie
+content-type: text/html
+x-cloud-trace-context: 899da51499cb924df055128af540f689
+content-length: 77
+date: Wed, 24 Aug 2022 07:00:39 GMT
+server: Google Frontend
+```
+custom resolv.conf is installed point to 
+```
+
+```
+## PPP
+pppd, executed by `dreampi.py`
+```
+$ dpkg -l | grep ppp
+ii  ppp                             2.4.7-1+4+deb9u1                  armhf        Point-to-Point Protocol (PPP) - daemon
+```
+creates
+```
+$ sudo cat /etc/ppp/peers/dreamcast
+ttyACM0
+57600
+192.168.0.99:192.168.0.98
+
+$ sudo cat /etc/ppp/options 
+debug
+ms-dns 192.168.0.99
+proxyarp
+ktune
+```
+
+## AFO Patching
+Need to find out what this is
+
+## Custom DEBs from dreampi
+these are for arm only, afaik there is no other platform supported
+* [dc2k2_1.0.deb](https://github.com/sairuk/dreampi/blob/master/arm/dc2k2_1.0.deb)
+* [dcgamespy_1.0-1.deb](https://github.com/sairuk/dreampi/blob/master/arm/dcgamespy_1.0-1.deb)
+* [dcvoip_1.0-1.deb](https://github.com/sairuk/dreampi/blob/master/arm/dcvoip_1.0-1.deb)
+
 # Notes
 Investigate _other_ systems the VLI could be used with
+
+
+
+
 
