@@ -78,6 +78,7 @@ Advanced storage options:
 
 
 Other:
+* Installation [[Profiles]]
 * [[Generic ROMs folder]]
 * [[Other projects and sites]]
 * [[laptop-ao]]
