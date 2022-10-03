@@ -163,7 +163,7 @@ Note that having these on your NAS will mount them over the top of the same dire
 
 If you have these existing directories on your MicroSD already (say, you've previously run `update_all.sh` to generate them), simply copy them over to your `mister` share on RetroNAS (you can use an SFTP tool like [CyberDuck](https://cyberduck.io/) to log into your MiSTer with its SSH credentials and copy files/folders across to the mounted RetroNAS `mister` share on your computer). 
 
-If you want to use the arcade origanizer script that use symlinks you will need to update you `cifs_mount.ini` to include the following
+If you want to use the arcade origanizer script (or any other scripts that use symlinks to save space) you will need to update your `cifs_mount.ini` to include the following
 
 ```
 ADDITIONAL_MOUNT_OPTIONS="mfsymlinks"
