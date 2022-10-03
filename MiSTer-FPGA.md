@@ -163,6 +163,12 @@ Note that having these on your NAS will mount them over the top of the same dire
 
 If you have these existing directories on your MicroSD already (say, you've previously run `update_all.sh` to generate them), simply copy them over to your `mister` share on RetroNAS (you can use an SFTP tool like [CyberDuck](https://cyberduck.io/) to log into your MiSTer with its SSH credentials and copy files/folders across to the mounted RetroNAS `mister` share on your computer). 
 
+If you want to use the arcade origanizer script that use symlinks you will need to update you `cifs_mount.ini` to include the following
+
+```
+ADDITIONAL_MOUNT_OPTIONS="mfsymlinks"
+```
+
 ## PSX core - Latency performance
 
 Certain cores such as the PSX core require some strict timings for successful reads.  In the PSX core's case, 6.6ms is the maximum latency (i.e.: the total time taken for a single data read to be accessed) for the complete round trip of data from FPGA core, through the ARM CPU, across the storage, and back. It is assumed that the FPGA core itself internally adds 1ms of latency, and the HPS (Hard Processor System, i.e.: the ARM CPU) adds 2ms of latency. So the upper bounds of the storage latency should be somewhere in the order of 3.6ms, with any number lower than that being acceptable.
