@@ -13,7 +13,7 @@ An appropriately installed [Fenrir-ODE](https://www.fenrir-ode.fr/installation/)
 ## Installation
 Install the fenrir-ode-webserver from the Experimental menu
 
-After installation the service will be accessible on http://\<retronas ip address\>:33194
+After installation the service will be accessible on http://\<retronas ip address\>:31994
 
 
 ## Troubleshooting
