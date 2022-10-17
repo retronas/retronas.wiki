@@ -4,7 +4,7 @@
 Host a local package CDN for your PlayStation 4 homebrew
 
 ## Required hardware and software:
-A modded PS4 with the Hombrew Store installed (see [the main project](https://github.com/Gkiokan/hb-store-cdn-cli-server) software configuration
+A modded PS4 with the Hombrew Store installed (see [the main project](https://github.com/Gkiokan/hb-store-cdn-cli-server) software configuration)
 
 ## Installation
 Install the `hb-store-cdn` from the Experimental menu
