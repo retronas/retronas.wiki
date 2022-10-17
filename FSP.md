@@ -104,9 +104,9 @@ Once in the main Swiss menu (which should show the contents of "sda:/", press B 
 
 Navigate to "File Service Protocol".  Note the name - do not get confused with "File Transfer Protocol".  With "File Service Protocol" you should see a note saying "Supports Game Boot".  Press A (green button).   If successful, you should see three folders: `games` (where your games are located, linking back to the [[Generic ROMs folder]]), `swiss` (reserved for internal Swiss configuration), and `tmp` (system reserved for file operations).
 
-## Limits with some games
+## Audio Streaming titles
 
-At time of writing (Swiss 0.6 / r1243) there are limits with some games when it comes to audio streaming.  These are listed here:
+A small number of GameCube titles use a technology called "Audio Streaming" to play music.  These are listed here:
 * https://www.gc-forever.com/wiki/index.php?title=Audio_Streaming
 
-Currently using FSP with network booting games that also have online/netplay functionality is untested. Please report any findings via the "Discussions" button above.
+Swiss added Audio Streaming emulation for FSP support in v0.6r1290, and there are further fixes listed in v0.6r1362.  Please ensure you are running at least this version (the latest version is always recommended) before reporting any bugs with audio.
