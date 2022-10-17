@@ -36,6 +36,7 @@ Specific system configurations:
 * [[3DS QR codes]] Nintendo 3DS and 2DS
 * [[FSP]] Nintendo GameCube
 * [[Fenrir-ODE Webserver]] Sega Saturn
+* [[hb-store-cdn]] PlayStation 4 Homebrew Store CDN
 
 
 Services:
