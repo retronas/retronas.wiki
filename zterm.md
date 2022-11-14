@@ -9,7 +9,9 @@ Navigate to the Experimental menu and install zterm
 
 ## Usage
 
-As mentioned you can use any terminal application to connect so long as it supports zmodem for transfers, we will use however use minicom on a linux client with a usb to serial adapter at `/dev/ttyUSB0`
+As mentioned you can use any terminal application to connect so long as it supports zmodem for transfers, the defaults are 115200,8N1
+
+We will use minicom on a linux client with a usb to serial adapter at `/dev/ttyUSB0`
 
 ### Install minicom
 ```
