@@ -24,6 +24,7 @@ Multi-system protocols:
 * [[Telnet]]
 * [[ZeroConf, Bonjour, Avahi]]
 * [[TNFS]] Atari 8-bit and ZX Spectrum
+* [[zterm]] Serial Comms Zmodem Transfer
 
 Specific system configurations:
 * [[Supported Clients]]
