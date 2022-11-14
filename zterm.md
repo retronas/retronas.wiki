@@ -1,4 +1,4 @@
-# zterm
+## About
 
 zterm is a small terminal program for Zmodem file transfer over a serial connection. This will work with any terminal application that support Zmodem protocol for transfers.
 
