@@ -19,9 +19,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 * A2BOOT (network boot Apple IIGS)
 * MacIP
   * https://www.macip.net/
-* ADTPro style serial boot for Apple II family machines
-  * https://github.com/ADTPro/adtpro
-  * https://www.adtpro.com/
+
 
 ## Commodore 64
 * WiFi access point for C64-WiFi
@@ -270,3 +268,6 @@ One day, pie in the sky stuff. nothing here is a commitment
 * ~~File manager:~~
   * https://github.com/45Drives/cockpit-navigator
 * ~[[megatools]]~ mega.nz support
+* ~* [[ADTPro]] style serial boot for Apple II family machines~
+  * https://github.com/ADTPro/adtpro
+  * https://www.adtpro.com/
