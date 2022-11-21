@@ -25,6 +25,7 @@ Multi-system protocols:
 * [[ZeroConf, Bonjour, Avahi]]
 * [[TNFS]] Atari 8-bit and ZX Spectrum
 * [[zterm]] Serial Comms Zmodem Transfer
+* [[ADTPro]] Apple // era
 
 Specific system configurations:
 * [[Supported Clients]]
