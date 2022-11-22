@@ -1,7 +1,7 @@
 Currently experimental and needs community testing
 
 # About
-Apple Disk Transfer ProDOS (ADTPro) transfers physical/imaged disks between Apple //-era machines and RetroNAS. Additionally you are able to boot a machine from ADTPro. This is a java based tool, you will need to run the client as per the main project documentation.
+Apple Disk Transfer ProDOS (ADTPro) transfers physical/imaged disks between Apple //-era machines and RetroNAS. Additionally you are able to boot a machine from ADTPro. This is a java based tool, you may need to run the client as per the main project documentation.
 
 
 # Implementation
