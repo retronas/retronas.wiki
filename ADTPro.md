@@ -5,11 +5,17 @@ Apple Disk Transfer ProDOS (ADTPro) transfers physical/imaged disks between Appl
 
 
 # Implementation
-Our implementation of ADTPro provides menus to configure serial mode connection properties and the ethernet mode listen port through the tui. Menus to start in the audio and localhost modes are provided although support at this current time is limited
+Our implementation of ADTPro provides menus to configure (serial over ip) localhost mode connection properties. All other functionality is by accessing the GUI available through VNC on <retronas ip>:60000
 
-A systemd instance is generated based on the mode at runtime, we install a generic type of systemd service unit that can be called with arguments to start the service, in the case of ADTPro we use this is to start a service in `serial`, `ethernet`, `audio` or `localhost` modes. Due to the way linux operates with protected port ranges these services run as root.
+A systemd instance is generated based on the mode at runtime, we install a generic type of systemd service unit that can be called with arguments to start the service, in the case of ADTPro we use this is to start a service in `localhost` mode. Due to the way linux operates with protected port ranges these services run as root.
 
 During installation we pull the latest version from github and install it to `/opt/adtpro` at this time we drop a config template for `ADTPro.properties` into the same location. The config template may be edited directly or through the tui
+
+
+# Installation
+1. Install from the Experimental menu
+1. Once installed **configure the VNC password** through the normal Config->Password menu
+
 
 # Troubleshooting
 General systemd troubleshooting applies
@@ -24,3 +30,4 @@ To enable trace logging
 # References
 * [Configurable from headerless mode](https://github.com/ADTPro/adtpro/issues/164)
 * [Main Project](https://adtpro.com/)
+* [Wah!Ki MAME apple2 driver notes](https://wahki.mameau.com/index.php?title=Guides:MAME_-_driver_-_apple2p)
