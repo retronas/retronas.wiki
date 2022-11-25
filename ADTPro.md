@@ -15,10 +15,17 @@ During installation we pull the latest version from github and install it to `/o
 # Installation
 1. Install from the Experimental menu
 1. Once installed **configure the VNC password** through the normal Config->Password menu
+1. Configure the service, note in localhost mode ADTPro is considered to be a client
+1. Start the service
+1. Connect with a VNC client to retronas:60000
+
 
 
 # Troubleshooting
 General systemd troubleshooting applies
+
+## Can't connect to VNC
+Try the retronas device ip address for the connection as <retronas_ip>:60000
 
 ## Trace logging
 To enable trace logging
