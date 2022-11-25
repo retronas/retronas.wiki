@@ -19,6 +19,7 @@ During installation we pull the latest version from github and install it to `/o
 1. Start the service
 1. Connect with a VNC client to retronas:60000
 
+![image](https://user-images.githubusercontent.com/526372/204015645-c8f670d4-b109-49e2-a4dd-2e5bf6b39494.png)
 
 
 # Troubleshooting
@@ -32,7 +33,7 @@ To enable trace logging
 1. stop the service
 1. edit the `ADTPro.properties` setting `TraceEnabled=true`
 1. start the service
-1. check the journals with `journactl`
+1. check the journals with `journalctl -u adtpro@localhost.service`
 
 # References
 * [Configurable from headerless mode](https://github.com/ADTPro/adtpro/issues/164)
