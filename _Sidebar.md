@@ -78,6 +78,7 @@ Advanced storage options:
   * [[NFS Loopback]] Mounting an existing NFS NAS
   * [[MDRAID]] (TBA)
   * [[LVM]] (TBA)
+  * [[iSCSI]] (TBA)
 
 
 Other:
