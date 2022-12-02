@@ -245,7 +245,6 @@ One day, pie in the sky stuff. nothing here is a commitment
 
 
 # Recent systems  <a name="recent"></a>
-* PS4 - [HB-Store CDN Server](https://github.com/Gkiokan/hb-store-cdn-server)
 * Switch -  [Nut server](https://github.com/blawar/nut)
 
 
@@ -271,3 +270,4 @@ One day, pie in the sky stuff. nothing here is a commitment
 * ~* [[ADTPro]] style serial boot for Apple II family machines~
   * https://github.com/ADTPro/adtpro
   * https://www.adtpro.com/
+* ~PS4 - [HB-Store CDN Server](https://github.com/Gkiokan/hb-store-cdn-server)~
