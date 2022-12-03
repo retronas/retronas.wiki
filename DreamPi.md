@@ -58,4 +58,6 @@ Dec 03 07:50:12 raspberrypi dreampi[318]: INFO:dreampi:CONNECT
 Quake will begin to connect, once connected it will  display a list of available servers to join
 
 # Resources
+* http://blog.kazade.co.uk/p/dreampi.html
 * https://dreamcast.wiki/DreamPi
+* https://jackrafter.medium.com/i-made-mistakes-setting-up-a-dreampi-so-that-you-dont-have-to-7acaecf44ae3
