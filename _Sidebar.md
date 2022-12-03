@@ -39,6 +39,7 @@ Specific system configurations:
 * [[FSP]] Nintendo GameCube
 * [[Fenrir-ODE Webserver]] Sega Saturn
 * [[hb-store-cdn]] PlayStation 4 Homebrew Store CDN
+* [[dreampi]] dreampi project for Dreamcast online
 
 
 Services:
