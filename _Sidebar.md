@@ -40,7 +40,7 @@ Specific system configurations:
 * [[Fenrir-ODE Webserver]] Sega Saturn
 * [[hb-store-cdn]] PlayStation 4 Homebrew Store CDN
 * [[dreampi]] dreampi project for Dreamcast online
-* [[netlink]] Sega Saturn Netlink online play
+* [[Netlink]] Sega Saturn Netlink online play
 
 
 Services:
