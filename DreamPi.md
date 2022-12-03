@@ -23,7 +23,7 @@ I have tested this with an "USB 56K External Dial Up Voice Fax Data Modem V.90 V
 ![image](https://user-images.githubusercontent.com/526372/205460894-72dc59ed-a534-4059-9561-c60b0a2f1091.png)
 
 ## VLI
-Built one myself with an old RJ11 cable, 2x9v batteries although there are better solutions out there where the VLI is built into the modem directly.
+Built one myself with an old RJ11 cable, 2x9v batteries although there are better solutions out there where the VLI is built into the modem directly. e.g. https://dreamcastlive.net/shop/ (haven't used them)
 
 # Usage
 ## dreampi
