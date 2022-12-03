@@ -127,9 +127,6 @@ One day, pie in the sky stuff. nothing here is a commitment
 ## Older PC file protocols/services
   * Kermit
 
-## Netlink/XBAND
-* [Netlink](https://github.com/eaudunord/Netlink)
-
 ## IPX / NCPFS / NetWare
 * https://github.com/pasis/ipx
 * https://ftp.disconnected-by-peer.at/ncpfs/
@@ -238,10 +235,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 * [[Pi1541]]
 
 ## Dialup modem
-* [[DreamPi]] - https://github.com/Kazade/dreampi || https://github.com/sairuk/dreampi 
-  * Test with other devices/OSes that can do dialup
-  * RetroNAS access over modem
-  * Internet access over modem (optionally via WebOne)
+
 
 
 # Recent systems  <a name="recent"></a>
@@ -271,3 +265,5 @@ One day, pie in the sky stuff. nothing here is a commitment
   * https://github.com/ADTPro/adtpro
   * https://www.adtpro.com/
 * ~PS4 - [HB-Store CDN Server](https://github.com/Gkiokan/hb-store-cdn-server)~
+* ~[[DreamPi]] - https://github.com/Kazade/dreampi || https://github.com/sairuk/dreampi~
+* ~[[Netlink]](https://github.com/eaudunord/Netlink)~
