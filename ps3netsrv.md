@@ -121,7 +121,7 @@ If you are having issues with ps3netsrv on RetroNAS the best course of action is
 
 \* we may review your information and advise to raise a ticket with the upstream project
 
-## Error 80010007
+### Error 80010007
 May be due to your ps3 failing to decrypt an iso, you can workaround this by first decrypting the iso stored on RetroNAS before trying to load it on the ps3 with a tool like libray
 
 example usage
