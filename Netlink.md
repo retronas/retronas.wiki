@@ -30,3 +30,4 @@ TBA, no hardware to test - refer [[dreampi]]
 # References
 * https://github.com/eaudunord/Netlink
 * https://www.segasaturnshiro.com/2022/05/26/saturn-netlink-tunnels-its-way-online/
+* https://dreamcast-talk.com/forum/viewtopic.php?t=8453 (using a Dreampi for Saturn Online)
