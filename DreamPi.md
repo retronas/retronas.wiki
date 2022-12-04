@@ -2,12 +2,12 @@
 dreampi is a rpi based solution to allow your Dreamcast get online using the build in modem.
 
 
-# Install
+# Installation
 Install the dreampi service from the Install section of RetroNAS. Note dreampi is *only* compatible with arm based platforms due to `.deb` dependencies. You can check the service status from the Services menu after install, it will fail if your modem is not plugged into your RetroNAS at startup.
 
 # Warning
 * If you run your own internal DNS you will need additional configuration to support this
-* You cannot run both dreampi and netlink on the same device
+* You cannot run both dreampi and netlink on the same device without manual configuration
 
 # Requirements
 Requirements vary depending on the type of Dreamcast you own as it may influence the type of modem you have available. At a minimum you will probably need a Voltage Line Inducer (VLI) so the modem will be able to dial the dreampi service successfully.
