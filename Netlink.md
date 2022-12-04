@@ -4,6 +4,10 @@ Sega Saturn online play tunneling service created by eaudunord, some work is bas
 # Installation
 Install from the experimental menu
 
+# Warning
+* If you run your own internal DNS you will need additional configuration to support this
+* You cannot run both dreampi and netlink on the same device without manual configuration
+
 # Usage
 ## RetroNAS
 Make sure the service is running
