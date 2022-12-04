@@ -120,3 +120,17 @@ If you are having issues with ps3netsrv on RetroNAS the best course of action is
 1. Collect as much information about your issue as possible and raise a ticket with us* or the [upstream](https://github.com/aldostools/webMAN-MOD/issues) project. 
 
 \* we may review your information and advise to raise a ticket with the upstream project
+
+## Error 80010007
+May be due to your ps3 failing to decrypt an iso, you can workaround this by first decrypting the iso stored on RetroNAS before trying to load it on the ps3 with a tool like libray
+
+example usage
+```
+libray -i input.iso -o output.iso
+[*] Searching for PARAM.SFO
+[*] PARAM.SFO found
+-- snip --
+100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 10051520/10051520 [03:41<00:00, 45397.40it/s]
+[*] Decryption complete!
+
+```
