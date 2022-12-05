@@ -1,5 +1,5 @@
 # About
-dreampi is a rpi based solution to allow your Dreamcast get online using the build in modem.
+dreampi is a rpi based solution to allow your Dreamcast (and Saturn, etc) get online using the build in modem.
 
 
 # Installation
