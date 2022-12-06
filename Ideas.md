@@ -124,9 +124,6 @@ One day, pie in the sky stuff. nothing here is a commitment
   * GParted
   * Open source games/ROMs ("Bad Apple" demo for various console/computer systems, etc)
 
-## Older PC file protocols/services
-  * [[Kermit]]
-
 ## IPX / NCPFS / NetWare
 * https://github.com/pasis/ipx
 * https://ftp.disconnected-by-peer.at/ncpfs/
@@ -267,3 +264,4 @@ One day, pie in the sky stuff. nothing here is a commitment
 * ~PS4 - [HB-Store CDN Server](https://github.com/Gkiokan/hb-store-cdn-server)~
 * ~[[DreamPi]] - https://github.com/Kazade/dreampi || https://github.com/sairuk/dreampi~
 * ~[[Netlink]](https://github.com/eaudunord/Netlink)~
+* ~[[Kermit]]~
