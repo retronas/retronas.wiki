@@ -5,6 +5,8 @@ RetroNAS runs IKSD the Internet Kermit Service Daemon to provide access to your 
 
 The project itself is too big to cover here, we will include some commands to get you started. If you wish to use Kermit please see the project documentation in the References section.
 
+Note: The default TCP connection type is TELNET
+
 # Usage 
 ## Command help, 
 Type a ? and the available commands will be displayed to the terminal
@@ -55,7 +57,20 @@ Type ? or HELP for help.
 
 ## Telnet connection as client mode (C-Kermit)
 ```
+(~/) C-Kermit>set host <retronas_ip> 1649
+ Trying <retronas_ip>...  Reverse DNS Lookup... (OK)
+ <retronas_hostname> connected on port 1649
+TLS failed:  Disconnecting...
+Reconnecting without TLS.
+ Trying <retronas_ip>...  Reverse DNS Lookup... (OK)
+ <retronas_hostname> connected on port 1649
+Authentication failed: User refused to accept any authentication method
+(~/) C-Kermit>remote login <retronas_user> <retronas_pass>
+Logged in
+(~/) C-Kermit>remote cd
+/home/<retronas_user>
 (~/) C-Kermit>
+
 ```
 
 ## Return to client mode from server mode 
@@ -112,6 +127,11 @@ C-Kermit 9.0.305 OPEN SOURCE: Alpha.02, 19 Sep 2020, lintop.mameau.com [192.168.
 
 X to cancel file, Z to cancel group, <CR> to resend last packet,
 E to send Error packet, ^C to quit immediately, ^L to refresh screen.
+```
+
+## Send (SEND) file to remote
+```
+(~/) C-Kermit>send testfile
 ```
 
 # References
