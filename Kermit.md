@@ -134,6 +134,29 @@ E to send Error packet, ^C to quit immediately, ^L to refresh screen.
 (~/) C-Kermit>send testfile
 ```
 
+## End you session
+```
+(~/) C-Kermit>bye
+```
+
+## Check the connection state
+```
+(~/) C-Kermit>show connection
+
+ Status:       Closed
+ Opened:       20221207 07:58:31
+ User:         <client_user>
+ PID:          1528215
+ Type:         TCP
+ To:           <server_hostname>:1649
+ From:         <client_hostname>
+ Port:         1649
+ Elapsed time: 00:00:00
+ Log:          (none)
+
+(~/) C-Kermit>
+```
+
 # References
 * https://github.com/KermitProject
 * https://www.kermitproject.org/
