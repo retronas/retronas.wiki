@@ -26,6 +26,7 @@ Multi-system protocols:
 * [[TNFS]] Atari 8-bit and ZX Spectrum
 * [[zterm]] Serial Comms Zmodem Transfer
 * [[ADTPro]] Apple // era
+* [[Kermit]]
 
 Specific system configurations:
 * [[Supported Clients]]
