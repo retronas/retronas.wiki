@@ -1,5 +1,7 @@
 # About
-Kermit is a connect to anything from anything project (almost). It supports kermit, telnet, http, ftp, rlogin, ssh etc protocols. Most types of machines will have a kermit client available the most common being Kermit95 and C-Kermit. RetroNAS runs IKSD the Internet Kermit Service Daemon to provide access to your RetroNAS.
+Kermit is a connect to anything from anything project (almost). It supports kermit, telnet, http, ftp, rlogin, ssh etc protocols. Kermit clients are available for a number of environments or you can access it with telnet. Serial comms, modem etc. are also supported. The most common kermit clients being Kermit95 and C-Kermit. 
+
+RetroNAS runs IKSD the Internet Kermit Service Daemon to provide access to your RetroNAS.
 
 The project itself is too big to cover here, we will include some commands to get you started. If you wish to use Kermit please see the project documentation in the References section.
 
@@ -110,10 +112,6 @@ C-Kermit 9.0.305 OPEN SOURCE: Alpha.02, 19 Sep 2020, lintop.mameau.com [192.168.
 
 X to cancel file, Z to cancel group, <CR> to resend last packet,
 E to send Error packet, ^C to quit immediately, ^L to refresh screen.
-```
-
-## Send (SEND) a file
-```
 ```
 
 # References
