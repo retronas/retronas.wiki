@@ -125,7 +125,7 @@ One day, pie in the sky stuff. nothing here is a commitment
   * Open source games/ROMs ("Bad Apple" demo for various console/computer systems, etc)
 
 ## Older PC file protocols/services
-  * Kermit
+  * [Kermit]
 
 ## IPX / NCPFS / NetWare
 * https://github.com/pasis/ipx
