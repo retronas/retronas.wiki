@@ -219,7 +219,6 @@ One day, pie in the sky stuff. nothing here is a commitment
 
 # Work In Progress <a name="wip"></a>
 * [[Netboot Mac]]
-* [[Pi1541]]
 
 # Recent systems  <a name="recent"></a>
 * Switch -  [Nut server](https://github.com/blawar/nut)
@@ -255,3 +254,4 @@ One day, pie in the sky stuff. nothing here is a commitment
 * ~ZFS manager https://github.com/45Drives/cockpit-zfs-manager~
 * ~VNC access for tools that don't have web interfaces~
 * ~SMB https://github.com/enira/cockpit-smb-plugin~ Using SMB 45Drives package
+* ~[[Pi1541]]~
