@@ -38,6 +38,7 @@ Specific system configurations:
 * [[FSP]] Nintendo GameCube
 * [[Fenrir-ODE Webserver]] Sega Saturn
 * [[MiSTer FPGA]]
+* [[NABU]] Internet Adapter 
 * [[Netlink]] Sega Saturn Netlink online play
 * [[OpenPS2Loader]] PlayStation 2
 * [[XBox360]]
