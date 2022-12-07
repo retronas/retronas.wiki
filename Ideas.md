@@ -42,8 +42,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 ## DOS
 * [[PLIP]] (IP over Parallel port)
   * https://tldp.org/HOWTO/PLIP-1.html
-* [[ethflop]], floppy block device over L2 ethernet
-  * http://ethflop.sourceforge.net/
+
 
 # Media <a name="media"></a>
 
@@ -254,3 +253,4 @@ One day, pie in the sky stuff. nothing here is a commitment
 * ~VNC access for tools that don't have web interfaces~
 * ~SMB https://github.com/enira/cockpit-smb-plugin~ Using SMB 45Drives package
 * ~[[Pi1541]]~
+* ~[[ethflop]], floppy block device over L2 ethernet http://ethflop.sourceforge.net/~
