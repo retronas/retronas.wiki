@@ -16,6 +16,7 @@ Contributing
 Multi-system protocols:
 * [[ADTPro]] Apple // era 
 * [[EtherDFS]] MS-DOS/FreeDOS
+* [[ethflopd]] MS-DOS/FreeDOS L2 floppy emulator
 * [[FTP]]
 * [[HTTP]]
 * [[Kermit]]
