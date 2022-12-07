@@ -70,7 +70,7 @@ On-Device Management:
 * [[pfsshell]] PFS shell / PFS fuse
 * [[ucon64]] A multi-purpose copier device tool
 * [xboxmanager](https://github.com/sairuk/cockpit-xboxmanager) An experimental XBOX Manager
-* [[pi1541]] set a pi1541 compatible device
+* [[pi1541]] setup a pi1541 compatible device
 
 Advanced storage options:
 * [[BtrFS]] RAID, Snapshots, Compression, Deduplication
