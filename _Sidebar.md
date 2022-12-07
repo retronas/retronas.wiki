@@ -14,34 +14,36 @@ Contributing
 * [[Ideas]] potential future state stuff
 
 Multi-system protocols:
+* [[ADTPro]] Apple // era 
 * [[EtherDFS]] MS-DOS/FreeDOS
+* [[FTP]]
+* [[HTTP]]
+* [[Kermit]]
+* [[NFS]]
 * [[Netatalk]] AppleTalk/AFP
 * [[Samba]] SMB/CIFS
-* [[NFS]]
-* [[pyGopherd]] a HTTP alternative
-* [[HTTP]]
-* [[FTP]]
+* [[TNFS]] Atari 8-bit and ZX Spectrum
 * [[Telnet]]
 * [[ZeroConf, Bonjour, Avahi]]
-* [[TNFS]] Atari 8-bit and ZX Spectrum
+* [[pyGopherd]] a HTTP alternative
 * [[zterm]] Serial Comms Zmodem Transfer
-* [[ADTPro]] Apple // era
-* [[Kermit]]
+
 
 Specific system configurations:
 * [[Supported Clients]]
-* [[OpenPS2Loader]] PlayStation 2
-* [[ps3netsrv]] PlayStation 3
-* [[XBox360]]
-* [[MiSTer FPGA]]
+* [[3DS QR codes]] Nintendo 3DS and 2DS
 * [[Batocera]]
 * [[EmuELEC]] and derivatives
-* [[3DS QR codes]] Nintendo 3DS and 2DS
 * [[FSP]] Nintendo GameCube
 * [[Fenrir-ODE Webserver]] Sega Saturn
-* [[hb-store-cdn]] PlayStation 4 Homebrew Store CDN
-* [[dreampi]] dreampi project for Dreamcast online
+* [[MiSTer FPGA]]
 * [[Netlink]] Sega Saturn Netlink online play
+* [[OpenPS2Loader]] PlayStation 2
+* [[XBox360]]
+* [[dreampi]] dreampi project for Dreamcast (and others) online
+* [[hb-store-cdn]] PlayStation 4 Homebrew Store CDN
+* [[ps3netsrv]] PlayStation 3
+
 
 
 Services:
@@ -63,13 +65,14 @@ Physical Media:
 * [[DiscImageCreator]] dump redump.org compatible images
 
 On-Device Management:
-* [[ucon64]] A multi-purpose copier device tool
+* [[cue2pops]] BIN/CUE to VCD conversion
 * [[extract-xiso]] Manage XISOs
 * [[hdl-dump]] PS2 HDD device management
 * [[nbd-client]] Network Block Device
-* [[pfsshell]] PFS shell / PFS fuse 
+* [[pfsshell]] PFS shell / PFS fuse
+* [[ucon64]] A multi-purpose copier device tool
 * [xboxmanager](https://github.com/sairuk/cockpit-xboxmanager) An experimental XBOX Manager
-* [[cue2pops]] BIN/CUE to VCD conversion
+
 
 Advanced storage options:
 * [[BtrFS]] RAID, Snapshots, Compression, Deduplication
