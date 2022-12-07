@@ -24,7 +24,6 @@ One day, pie in the sky stuff. nothing here is a commitment
 ## Commodore 64
 * WiFi access point for C64-WiFi
 * Tape emulator
-* Disk emulator
 
 ## Netboot - Arcade
 * [[PiForce]] - https://github.com/travistyoj/piforcetools
