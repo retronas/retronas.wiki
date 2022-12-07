@@ -44,8 +44,6 @@ Specific system configurations:
 * [[hb-store-cdn]] PlayStation 4 Homebrew Store CDN
 * [[ps3netsrv]] PlayStation 3
 
-
-
 Services:
 * [[WebOne]] Web Proxy
 * [[Cockpit]] Web management
@@ -72,7 +70,7 @@ On-Device Management:
 * [[pfsshell]] PFS shell / PFS fuse
 * [[ucon64]] A multi-purpose copier device tool
 * [xboxmanager](https://github.com/sairuk/cockpit-xboxmanager) An experimental XBOX Manager
-
+* [[pi1541]] set a pi1541 compatible device
 
 Advanced storage options:
 * [[BtrFS]] RAID, Snapshots, Compression, Deduplication
