@@ -40,9 +40,9 @@ One day, pie in the sky stuff. nothing here is a commitment
 * [WFC-pi](https://github.com/Ch0wW/WFC-pi)
 
 ## DOS
-* PLIP (IP over Parallel port)
+* [[PLIP]] (IP over Parallel port)
   * https://tldp.org/HOWTO/PLIP-1.html
-* ethflop, floppy block device over L2 ethernet
+* [[ethflop]], floppy block device over L2 ethernet
   * http://ethflop.sourceforge.net/
 
 # Media <a name="media"></a>
