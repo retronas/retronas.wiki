@@ -72,6 +72,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 * Linux mpd + web interface to play audio files (mobile compatible), e.g.:
   * https://github.com/jcorporation/myMPD
   * https://github.com/rain0r/ampd 
+
 ## Floppy disk manager
 * Build a floppy builder
   * Take ideas from ISOify - https://github.com/danmons/isoify
@@ -182,19 +183,8 @@ One day, pie in the sky stuff. nothing here is a commitment
 ## GUI remote access
 * Non-crap GUI / web interface (mobile compatible)
   * https://github.com/danmons/cockpit-retronas
-* VNC and RDP access for tools that don't have web interfaces
-  * ~~FileZilla (FTP push to devices like classic XBox)~~
-  * ADT Pro for Linux (Apple II serial boot)
 * aria2 webui
   * https://github.com/ziahamza/webui-aria2
-
-## Cockpit extensions
-* SMB
-  * https://github.com/enira/cockpit-smb-plugin
-  * https://github.com/45Drives/cockpit-file-sharing
-
-* ZFS manager
-  * https://github.com/45Drives/cockpit-zfs-manager
 
 * Custom Web/Text UI Opportunities
   * XBOX Manager
@@ -231,10 +221,6 @@ One day, pie in the sky stuff. nothing here is a commitment
 * [[Netboot Mac]]
 * [[Pi1541]]
 
-## Dialup modem
-
-
-
 # Recent systems  <a name="recent"></a>
 * Switch -  [Nut server](https://github.com/blawar/nut)
 
@@ -265,3 +251,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 * ~[[DreamPi]] - https://github.com/Kazade/dreampi || https://github.com/sairuk/dreampi~
 * ~[[Netlink]](https://github.com/eaudunord/Netlink)~
 * ~[[Kermit]]~
+* ~SMB https://github.com/45Drives/cockpit-file-sharing~
+* ~ZFS manager https://github.com/45Drives/cockpit-zfs-manager~
+* ~VNC access for tools that don't have web interfaces~
+* ~SMB https://github.com/enira/cockpit-smb-plugin~ Using SMB 45Drives package
