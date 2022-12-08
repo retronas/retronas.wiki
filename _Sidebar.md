@@ -60,6 +60,7 @@ Services:
 Tools:
 * [[gogrepo]] Sync your GOG installers
 * [[SabreTools]] DAT management tool
+* [[mc]] Midnight Commander (Norton clone)
 
 Physical Media:
 * [[DiscImageCreator]] dump redump.org compatible images
