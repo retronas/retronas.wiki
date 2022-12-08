@@ -1,5 +1,5 @@
 # About
-NABU Network was a Canadian entertainment network with dedicated hardware user could rent and connect
+NABU Network was a Canadian entertainment network with dedicated hardware a user could rent and connect with. Titles were downloaded and used.
 
 
 # Setup
