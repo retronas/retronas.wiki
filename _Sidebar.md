@@ -61,6 +61,8 @@ Tools:
 * [[gogrepo]] Sync your GOG installers
 * [[SabreTools]] DAT management tool
 * [[mc]] Midnight Commander (Norton clone)
+* [[ytree]] filemanger XTree clone
+* [[far2l]] far2l filemanager
 
 Physical Media:
 * [[DiscImageCreator]] dump redump.org compatible images
