@@ -112,3 +112,4 @@ The rest is still too come, exciting right ... this is as far as I've gotten
 * https://github.com/wdas/reposado
 * https://grahamgilbert.com/blog/2015/04/13/more-fun-with-autonbi/
 * https://static.afp548.com/mactips/netboot.html
+* https://dnsmasq-discuss.thekelleys.org.narkive.com/vcvtBaJF/help-translating-dnsmasq-options-for-netboot-mac
