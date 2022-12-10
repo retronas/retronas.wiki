@@ -113,3 +113,6 @@ The rest is still too come, exciting right ... this is as far as I've gotten
 * https://grahamgilbert.com/blog/2015/04/13/more-fun-with-autonbi/
 * https://static.afp548.com/mactips/netboot.html
 * https://dnsmasq-discuss.thekelleys.org.narkive.com/vcvtBaJF/help-translating-dnsmasq-options-for-netboot-mac
+* https://web.archive.org/web/20070609102336/http://www.bombich.com/mactips/netboot.html
+* https://web.archive.org/web/20080706145146/http://developer.apple.com/documentation/MacOSX/Conceptual/BPSystemStartup/Articles/BootProcess.html
+* https://www.linuxquestions.org/questions/linux-server-73/netatalk-on-debian-linux-2-6-18-for-mac-os9-netboot-726535-print/
