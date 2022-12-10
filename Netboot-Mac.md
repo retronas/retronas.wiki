@@ -116,3 +116,11 @@ The rest is still too come, exciting right ... this is as far as I've gotten
 * https://web.archive.org/web/20070609102336/http://www.bombich.com/mactips/netboot.html
 * https://web.archive.org/web/20080706145146/http://developer.apple.com/documentation/MacOSX/Conceptual/BPSystemStartup/Articles/BootProcess.html
 * https://www.linuxquestions.org/questions/linux-server-73/netatalk-on-debian-linux-2-6-18-for-mac-os9-netboot-726535-print/
+
+
+
+* https://mac-classic.com/articles/open-firmware-basics/
+* https://www.u58733p55594.web0093.zxcs-klant.nl/community/general-knowledge/a-guide-to-open-firmware-the-apple-bios/
+* https://people.redhat.com/~thuth/blog/slof/2016/10/26/grub-netboot.html
+* https://web.archive.org/web/20110610141437/http://playground.sun.com/1275/home.html
+* https://en.wikipedia.org/wiki/Open_Firmware
