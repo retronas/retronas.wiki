@@ -24,7 +24,12 @@ One day, pie in the sky stuff. nothing here is a commitment
 ## Commodore 64
 * WiFi access point for C64-WiFi
 * Tape emulator
-* netbooting https://netboot65.sourceforge.net/
+* rr-net bits
+  * netbooting https://netboot65.sourceforge.net/
+  * udpslave https://automac.se/paradroid/udpslave/
+  * netdrive https://csdb.dk/release/?id=83066&show=summary#summary
+  * 64net/2 https://sourceforge.net/projects/c64net/
+  * test webserver (lighttpd) is compatible with http-load2
 
 ## Netboot - Arcade
 * [[PiForce]] - https://github.com/travistyoj/piforcetools
