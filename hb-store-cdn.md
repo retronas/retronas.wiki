@@ -11,10 +11,10 @@ Install the `hb-store-cdn` from the Experimental menu
 
 After installation the service will be accessible on `http://<retronas ip address>:6449`
 
-You ini on your PS4 should look something like this
+The `settings.ini` on your PS4 should look something like this
 ```
 [Settings]
-CDN=http://192.168.4.99:6449
+CDN=http://<retronas_ip>:6449
 Secure_Boot=1
 temppath=/user/app/NPXS39041/downloads
 TTF_Font=/system_ex/app/NPXS20113/bdjstack/lib/fonts/SCE-PS3-RD-R-LATIN.TTF
