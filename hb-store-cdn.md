@@ -54,15 +54,15 @@ http://<retronas_ip>:6449/store.db
 
 ### PS4 Side
 #### Settings
-Check you settings.ini file on the PS4 it is located in `/user/app/NPXS39041`
+Check you `settings.ini` file on the PS4 it is located in `/user/app/NPXS39041`
 
 #### Logs
 Check the logs on the PS4 there are two `log.txt` and `loader.log` located in `/user/app/NPXS39041`
 
-### store.db file
+#### The store.db file
 
 #### Check the store.db file is valid
-store.db file is an sqlite3 db, check it on your RetroNAS
+`store.db` file is an sqlite3 db, check it on your RetroNAS
 ```
 # file /opt/retronas/bin/hb-store-cdn/bin/store.db 
 /opt/retronas/bin/hb-store-cdn/bin/store.db: SQLite 3.x database, last written using SQLite version 3034001
@@ -78,4 +78,4 @@ sqlite> select id,package from homebrews;
 PFBN00001|http://192.168.0.123:6449/IV0001-PFBN00001_00-PFBN000016050000.pkg
 sqlite> .quit
 ```
-
+the url listed here should be `http://<retronas_ip>:6449/<pkg_filename`
