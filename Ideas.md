@@ -85,6 +85,8 @@ One day, pie in the sky stuff. nothing here is a commitment
 * Add USB floppy disk support
   * Mount real floppy disks
   * Copy from RetroNAS to Floppy (individual files or raw image)
+  * https://gitlab.com/rreiner/usbfd-tools/
+
 
 ## macproxy
 * https://github.com/rdmark/macproxy
