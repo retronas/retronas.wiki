@@ -76,6 +76,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 * Linux mpd + web interface to play audio files (mobile compatible), e.g.:
   * https://github.com/jcorporation/myMPD
   * https://github.com/rain0r/ampd 
+* https://github.com/8bitkick/PlayUEF
 
 ## Floppy disk manager
 * Build a floppy builder
