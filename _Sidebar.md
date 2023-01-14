@@ -64,6 +64,7 @@ Tools:
 * [[mc]] Midnight Commander (Norton clone)
 * [[ytree]] filemanger XTree clone
 * [[far2l]] far2l filemanager
+* [[Gadgets]] Linux gadgets (OTG) mode
 
 Physical Media:
 * [[DiscImageCreator]] dump redump.org compatible images
@@ -88,7 +89,7 @@ Advanced storage options:
   * [[NFS Loopback]] Mounting an existing NFS NAS
   * [[MDRAID]] (TBA)
   * [[LVM]] (TBA)
-  * [[iSCSI]] (TBA)
+  * [[iSCSI]] Configuring iSCSI
 
 
 Other:
