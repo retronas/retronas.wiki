@@ -6,7 +6,7 @@ The device with RetroNAS will need to support OTG mode, refer to the Vendor docu
 # Usage
 Gadget support is generally baked into linux, so there is not additional installation to use the functionality. RetroNAS provides some script to easy setup of gadgets and these script do need to be installed; Use the Install options from the `linux-gadgets` menu item
 
-Run the Mass Storage option, you will be presented with a listing of available disks (block devices) on the system.
+Run the Mass Storage option, you will be presented with a listing of available disks (block devices), partitions and roms on the system.
 
 **WARNING** selecting the wrong disk here may nuke your installation on reboot **WARNING**
 
