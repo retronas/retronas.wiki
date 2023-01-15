@@ -205,6 +205,11 @@ One day, pie in the sky stuff. nothing here is a commitment
   * sabretools
   * mpf dumping
   
+# Manage external devices
+* iSCSI Target mode (on RetroNAS)
+* OTG setup external device
+* A general sd card imager menu
+
 # General stuff <a name="general"></a>
 * Deployment
   * Extend ansible playbooks for other distros (not just Debian 11 Bullseye)
