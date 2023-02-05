@@ -6,7 +6,7 @@ Install from the experimental menu
 
 # Warning
 * If you run your own internal DNS/DHCP/dual nics you will need additional configuration to support this
-* You cannot run both dreampi and netlink on the same device without manual configuration
+* You cannot run both dreampi and netlink on the same device without manual configuration (it is technically possible, our installers don't support it, so you need to do it manually, see project page)
 
 # Usage
 ## RetroNAS
