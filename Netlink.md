@@ -24,6 +24,11 @@ Make sure the service is running
 Dec 03 23:24:47 raspberrypi systemd[1]: Started netlink for Sega Saturn.
 ```
 
+## Port Forwards
+65432 TCP
+20001 UDP
+20002 UDP
+
 ## Saturn
 TBA, no hardware to test - refer [[dreampi]]
 
