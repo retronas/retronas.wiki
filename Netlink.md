@@ -32,7 +32,20 @@ Dec 03 23:24:47 raspberrypi systemd[1]: Started netlink for Sega Saturn.
 ## Saturn
 TBA, no hardware to test - refer [[dreampi]]
 
+## From the Readme 
+submitted as part of the 28th Anniversary Game Competition
+
+```
+To set up a game:
+-----------------
+For xband games, you need two player ids,  sp and mp#opponentipaddress#. sp for slave, or wait side. mp#opponentipaddress# for master or dial side where opponent IP address is zero padded to three characters in each group and no decimals e.g. 192168007055 for 192.168.7.55 
+
+In Netlink games you either select wait, or dial #ipaddress# in the same format just described. It's possible to use * in place of decimals on Netlink, so #127*0*0*1# is also valid.
+```
+ 
+
 # References
 * https://github.com/eaudunord/Netlink
 * https://www.segasaturnshiro.com/2022/05/26/saturn-netlink-tunnels-its-way-online/
 * https://dreamcast-talk.com/forum/viewtopic.php?t=8453 (using a Dreampi for Saturn Online)
+* https://segaxtreme.net/threads/sega-saturn-28th-anniversary-game-competition.25278/post-183522
