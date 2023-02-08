@@ -63,6 +63,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 ## Carts
 * Retrode Symlinks for MiSTer as per https://www.youtube.com/watch?v=pyLp56LpfoM
 * GB Cart dumper https://github.com/Palmr/cart-dumper
+* MegaWiFi cart loader https://gitlab.com/doragasu/mw . specifically . https://gitlab.com/doragasu/mw-wf-cli
 
 # Tools <a name="tools"></a>
 
