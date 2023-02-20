@@ -20,6 +20,8 @@ One day, pie in the sky stuff. nothing here is a commitment
 * MacIP
   * https://www.macip.net/
 
+## Coco
+* Drivewire / pyDriveWire https://github.com/n6il/pyDriveWire
 
 ## Commodore 64
 * WiFi access point for C64-WiFi
