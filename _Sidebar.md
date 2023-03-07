@@ -35,6 +35,7 @@ Specific system configurations:
 * [[3DS QR codes]] Nintendo 3DS and 2DS
 * [[Batocera]]
 * [[EmuELEC]] and derivatives
+* [[RecalBox]]
 * [[FSP]] Nintendo GameCube
 * [[Fenrir-ODE Webserver]] Sega Saturn
 * [[MiSTer FPGA]]
