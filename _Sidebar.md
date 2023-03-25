@@ -49,6 +49,7 @@ Specific system configurations:
 * [[linux-dexdrive]] Dump/Write PS1 memory card images
 
 Services:
+* [[WaybackProxy]] Web Proxy through the Wayback Machine
 * [[WebOne]] Web Proxy
 * [[Cockpit]] Web management
 * [[Syncthing]] file synchronization
