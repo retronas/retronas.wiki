@@ -62,6 +62,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 * MPF - Redump BIN/CUE optical drive ripper
   * http://wiki.redump.org/index.php?title=Dumping_Guides
   * https://github.com/SabreTools/MPF/
+* Redumper (replacing DiscImageCreator) https://github.com/superg/redumper
 
 ## Carts
 * Retrode Symlinks for MiSTer as per https://www.youtube.com/watch?v=pyLp56LpfoM
