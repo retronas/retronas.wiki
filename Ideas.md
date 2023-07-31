@@ -183,6 +183,10 @@ One day, pie in the sky stuff. nothing here is a commitment
   * iSCSI support
   * Floppy imager to build iPXE floppy
 
+## IPv4-only clients to IPv6-only hosts
+ * socat configured as a service
+ * Optional relay to WebOne or Squid
+
 ## Torrent server with client install instructions
 * Tracker Instructions (Local)
 
