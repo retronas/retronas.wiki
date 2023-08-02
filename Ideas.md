@@ -226,6 +226,7 @@ One day, pie in the sky stuff. nothing here is a commitment
   * Flashable image for RPi
   * Docker container
     * Target UnRAID, TruNAS/FreeNAS, etc
+    * macvlan config for unique MAC, IPv4 and IPv6 addresses
   * Pre-baked VM images for popular VM tools (VirtualBox, VMWare, QEmu, etc) 
   * WSL2 distribution for Windows10/11 users
     * "debian" distro exists, confirmed Debian 11 Bullseye
