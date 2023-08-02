@@ -184,8 +184,9 @@ One day, pie in the sky stuff. nothing here is a commitment
   * Floppy imager to build iPXE floppy
 
 ## IPv4-only clients to IPv6-only hosts
- * socat configured as a service
- * Optional relay to WebOne or Squid
+ * socat configured as a service - test with WebOne
+ * Squid already works as an IPv4-to-IPv6 proxy.  Need to build simple non-caching service/config for this.
+ * Combine with dnsmasq stuff for dual stack config on the RetroNAS server itself. 
 
 ## Torrent server with client install instructions
 * Tracker Instructions (Local)
