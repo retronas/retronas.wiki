@@ -194,6 +194,12 @@ One day, pie in the sky stuff. nothing here is a commitment
 ## Download tools
 * jDownloader software https://jdownloader.org/
 
+## WS-Discovery
+* WS-Discovery protocol / wsdd daemon
+* Enables "people near me" features in certain legacy Windows builds
+* https://github.com/KoynovStas/wsdd
+* https://en.wikipedia.org/wiki/WS-Discovery
+
 
 # GUI <a name="gui"></a>
 
