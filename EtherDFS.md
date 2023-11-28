@@ -27,15 +27,15 @@ See the [[FAT]] guide of the wiki for more information.
 
 EtherDFS is a very lightweight protocol, and exists in Layer 2 of the [OSI model](https://en.wikipedia.org/wiki/OSI_model).  This has no concept of things like TCP, UDP or even IP, and communicates directly between devices identified by MAC address.
 
-For best results, ensure your Raspberry Pi and MS-DOS/FreeDOS machine are both on physically wired Ethernet, and are connected to the same network switch / hub / bridge. 
+For best results, ensure your RetroNAS device (whether physical device or VM) and MS-DOS/FreeDOS machine are both on physically wired Ethernet, and are connected to the same network switch / hub / bridge. 
 
-WiFi connections (either Ethernet to WiFi bridges from your client, Virtual Machines bridging to your host machine's WiFi adaptor, or WiFi on your Raspberry Pi) will very likely NOT work, due to the nature of how this software is designed.  Physical cabling to a single network hub/switch (or even crossover directly between the Pi and client if you like) is highly recommended. 
+WiFi connections (either Ethernet to WiFi bridges from your client, Virtual Machines bridging to your host machine's WiFi adaptor, or WiFi on your RetroNAS device for things like Raspberry Pis, SBCs, NUCs, MiniPCs, laptops, etc) will very likely NOT work, due to the nature of how this software is designed.  Physical cabling to a single network hub/switch (or even crossover directly between the RetroNAS device and client if you like) is highly recommended. 
 
 ## Installation
 
 RetroNAS provides the EtherDFS Server component of EtherDFS.  
 
-To configure it, navigate to "Global configuration" and choose "Set EtherDFS network interface".  Choose the interface of your RetroNAS system that will serve out EtherDFS (typically `eth0` if on a Raspberry Pi with wired Ethernet).  If you change this after a previous EtherDFS install, re-run the installer to update the configuration. 
+To configure it, navigate to "Global configuration" and choose "Set EtherDFS network interface".  Choose the interface of your RetroNAS system that will serve out EtherDFS (typically `eth0` if on a Raspberry Pi with wired Ethernet, may be a different name on other hardware).  If you change this after a previous EtherDFS install, re-run the installer to update the configuration. 
 
 To install it, navigate to the "Install things" menu in RetroNAS, and choose "EtherDFS".
 
@@ -65,7 +65,7 @@ The EtherDFS Client can then map this as a virtual drive letter.  You will need 
 * https://packetdriversdos.net/
 * http://www.georgpotthast.de/sioux/packet.htm
 
-You may need to know your RPi's Ethernet MAC address, which can either be found in [Cockpit](Cockpit) or by running `ip a` from the command line, and looking for the "link/ether" section of your matching interface. Your MAC address will look something like this (this is mine, yours will be different) - "dc:a6:32:cc:2b:28"
+You may need to know your RetroNAS device's Ethernet MAC address, which can either be found in [Cockpit](Cockpit) or by running `ip a` from the command line, and looking for the "link/ether" section of your matching interface. Your MAC address will look something like this (this is mine, yours will be different) - "dc:a6:32:cc:2b:28"
 
 From your MS-DOS/FreeDOS machine, use the ETHERDFS.EXE client to map a drive.  For example, I can run:
 
