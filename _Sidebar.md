@@ -69,6 +69,8 @@ Tools:
 * [[ytree]] filemanger XTree clone
 * [[far2l]] far2l filemanager
 * [[Gadgets]] Linux gadgets (OTG) mode
+* [[affstools]]
+* [[amitools]]
 
 Physical Media:
 * [[DiscImageCreator]] dump redump.org compatible images
