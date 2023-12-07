@@ -53,6 +53,7 @@ Specific system configurations:
 Services:
 * [[WaybackProxy]] Web Proxy through the Wayback Machine
 * [[WebOne]] Web Proxy
+* [[macproxy]] Web Proxy
 * [[Cockpit]] Web management
 * [[Syncthing]] file synchronization
 * [[ROM import]] Smokemonsters SMDB
