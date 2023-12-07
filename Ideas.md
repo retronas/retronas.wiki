@@ -96,12 +96,6 @@ One day, pie in the sky stuff. nothing here is a commitment
   * https://gitlab.com/rreiner/usbfd-tools/
 
 
-## macproxy
-* https://github.com/rdmark/macproxy
-* Legacy proxy for old browsers, similar to WebOne, but another option
-* Not Mac specific, despite name
-* listens on TCP/5000 by default, no conflicts
-
 ## wrp
 * https://github.com/tenox7/wrp
 * Web Rendering Proxy. Another retro focused proxy that uses Chromium to render pages to static images. 
@@ -288,3 +282,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 * ~[[Pi1541]]~
 * ~[[ethflop]], floppy block device over L2 ethernet http://ethflop.sourceforge.net/~
 * ~Redumper (replacing DiscImageCreator) https://github.com/superg/redumper~
+* ~macproxy https://github.com/rdmark/macproxy~
+  * Legacy proxy for old browsers, similar to WebOne, but another option
+  * Not Mac specific, despite name
+  * listens on TCP/5000 by default, no conflicts
