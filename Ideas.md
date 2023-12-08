@@ -23,7 +23,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 ## Coco
 * Drivewire / pyDriveWire https://github.com/n6il/pyDriveWire
   * [Good video going through setup and use with MAME ](https://www.youtube.com/watch?v=_irvmqQxRww)
-  * when python3 port is finished
+  * **when python3 port is finished**
 
 ## Commodore 64
 * WiFi access point for C64-WiFi
@@ -62,10 +62,6 @@ One day, pie in the sky stuff. nothing here is a commitment
 * ISO checksum tool
 * ISO <-> CHD converter (MAME chdman)
 * ISO CD/DVD burner (via USB CD-R/DVD-R)
-* MPF - Redump BIN/CUE optical drive ripper
-  * http://wiki.redump.org/index.php?title=Dumping_Guides
-  * https://github.com/SabreTools/MPF/
-
 
 ## Carts
 * Retrode Symlinks for MiSTer as per https://www.youtube.com/watch?v=pyLp56LpfoM
@@ -282,3 +278,6 @@ One day, pie in the sky stuff. nothing here is a commitment
   * listens on TCP/5000 by default, no conflicts
 * ~wrp https://github.com/tenox7/wrp~
   * Web Rendering Proxy. Another retro focused proxy that uses Chromium to render pages to static images. 
+* ~DIC - Redump BIN/CUE optical drive ripper (was MPF, MPF is a frontend)~
+  * http://wiki.redump.org/index.php?title=Dumping_Guides
+  * https://github.com/SabreTools/MPF/
