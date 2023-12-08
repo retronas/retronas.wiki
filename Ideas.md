@@ -23,6 +23,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 ## Coco
 * Drivewire / pyDriveWire https://github.com/n6il/pyDriveWire
   * [Good video going through setup and use with MAME ](https://www.youtube.com/watch?v=_irvmqQxRww)
+  * when python3 port is finished
 
 ## Commodore 64
 * WiFi access point for C64-WiFi
