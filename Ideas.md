@@ -161,9 +161,7 @@ One day, pie in the sky stuff. nothing here is a commitment
   * Internet access over serial (optionally via WebOne)
 
 ## Internet Access proxies
-* [[WebOne]]
 * [Browservice](https://github.com/ttalvitie/browservice/blob/master/BUILD.md)
-* [macproxy](https://github.com/rdmark/macproxy)
 
 ## DHCP / DNS / PXE
 * dnsmasq or something similar and simple
