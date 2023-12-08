@@ -96,11 +96,6 @@ One day, pie in the sky stuff. nothing here is a commitment
   * Copy from RetroNAS to Floppy (individual files or raw image)
   * https://gitlab.com/rreiner/usbfd-tools/
 
-
-## wrp
-* https://github.com/tenox7/wrp
-* Web Rendering Proxy. Another retro focused proxy that uses Chromium to render pages to static images. 
-
 ## GOG sync
 * Sync all GOG purchases to NAS
   * https://github.com/eddie3/gogrepo
@@ -287,3 +282,5 @@ One day, pie in the sky stuff. nothing here is a commitment
   * Legacy proxy for old browsers, similar to WebOne, but another option
   * Not Mac specific, despite name
   * listens on TCP/5000 by default, no conflicts
+* ~wrp https://github.com/tenox7/wrp~
+  * Web Rendering Proxy. Another retro focused proxy that uses Chromium to render pages to static images. 
