@@ -29,5 +29,5 @@ You may wish to configure a DNS record locally to point sidecart.* to your Retro
 
 | Option        | Setting |
 |---------------|-----------|
-| FLOPPY_DB_URL | http://sidecart.<yourdomain>/      |
-| ROM_YAML_URL  | http://sidecart.<yourdomain>/roms.json  |
+| FLOPPY_DB_URL | http://sidecart.yourdomain/      |
+| ROM_YAML_URL  | http://sidecart.yourdomain/roms.json  |
