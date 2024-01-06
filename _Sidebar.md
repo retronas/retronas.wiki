@@ -49,6 +49,7 @@ Specific system configurations:
 * [[hb-store-cdn]] PlayStation 4 Homebrew Store CDN
 * [[ps3netsrv]] PlayStation 3
 * [[linux-dexdrive]] Dump/Write PS1 memory card images
+* [[sidecart]] Atari ST Sidecart
 
 Services:
 * [[WaybackProxy]] Web Proxy through the Wayback Machine
