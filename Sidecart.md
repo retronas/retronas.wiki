@@ -23,3 +23,11 @@ After installation select `Mirror` from the menu to download the db, floppy and 
 |---------------|-----------|
 | FLOPPY_DB_URL | http://retronas/files/atarist/sidecart      |
 | ROM_YAML_URL  | http://retronas/files/atarist/sidecart/roms.json  |
+
+## DNS
+You may wish to configure a DNS record locally to point sidecart.* to your RetroNAS device if done you can update your configuration to match the below
+
+| Option        | Setting |
+|---------------|-----------|
+| FLOPPY_DB_URL | http://sidecart.<yourdomain>/      |
+| ROM_YAML_URL  | http://sidecart.<yourdomain>/roms.json  |
