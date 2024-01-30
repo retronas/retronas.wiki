@@ -70,6 +70,6 @@ XLink Kai functions by capturing and inspecting packets on your network, we sugg
 A default installation of XLink Kai will start the service immediately post install and enable the service to run on boot.
 
 ## Reference
-* [RetroNAS XLink Discussion](https://github.com/danmons/retronas/discussions/215)
+* [RetroNAS XLink Discussion](https://github.com/retronas/retronas/discussions/215)
 * [TeamXLink](https://www.teamxlink.co.uk/)
 * [Xemu Networking](https://xemu.app/docs/networking/)

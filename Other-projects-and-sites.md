@@ -21,7 +21,7 @@ Here's a very small list of a few interesting ones:
 
 # Community Discussions
 This is not a definitive listing, but you might find helpful info from the community in any of the below
-* RetroNAS [GitHub Discussions](https://github.com/danmons/retronas/discussions)
+* RetroNAS [GitHub Discussions](https://github.com/retronas/retronas/discussions)
 * VOGONs [RetroNAS thread](https://www.vogons.org/viewtopic.php?f=24&t=86056)
 * OCAU [RetroNAS thread](https://forums.overclockers.com.au/threads/retronas.1311331/)
 

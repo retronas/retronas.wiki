@@ -91,11 +91,11 @@ Using the CD-ROM speed measurement tool included with the game "Dune", the follo
 
 * greencamel65's 486 DX2/66 with 10baseT network card: 341 KB/s
 
-![etherdfs_greencamel65_486dx266.jpg](https://raw.githubusercontent.com/wiki/danmons/retronas/images/etherdfs_greencamel65_486dx266.jpg)
+![etherdfs_greencamel65_486dx266.jpg](https://raw.githubusercontent.com/wiki/retronas/retronas/images/etherdfs_greencamel65_486dx266.jpg)
 
 * Grant's Pentium 200MMX with Intel Pro 100Mbit/s PCI NIC: 2253 KB/s
 
-![etherdfs_grant_pentium200mmx.jpg](https://raw.githubusercontent.com/wiki/danmons/retronas/images/etherdfs_grant_pentium200mmx.jpg)
+![etherdfs_grant_pentium200mmx.jpg](https://raw.githubusercontent.com/wiki/retronas/retronas/images/etherdfs_grant_pentium200mmx.jpg)
 
 ## Further reading
 

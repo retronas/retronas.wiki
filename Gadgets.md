@@ -31,5 +31,5 @@ Known devices with OTG support
 * https://matt.olan.me/making-a-piscsi-usb-drive-part-1/
 * https://matt.olan.me/making-a-piscsi-usb-drive-part-2/
 * https://gist.github.com/gbaman/50b6cca61dd1c3f88f41
-* https://github.com/danmons/retronas/discussions/287
-* https://github.com/danmons/retronas/issues/288
+* https://github.com/retronas/retronas/discussions/287
+* https://github.com/retronas/retronas/issues/288

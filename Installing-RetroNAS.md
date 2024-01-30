@@ -93,7 +93,7 @@ Once Raspberry Pi OS is installed and configured, download the RetroNAS installe
 
 ```
 sudo apt install -y curl
-curl -O https://raw.githubusercontent.com/danmons/retronas/main/install_retronas.sh
+curl -O https://raw.githubusercontent.com/retronas/retronas/main/install_retronas.sh
 ```
 
 Once downloaded, make the script executable:
@@ -128,7 +128,7 @@ On first run you will be presented with a screen communicating security and lice
           RetroNAS is a compilation of existing opensource products. 
 
               RetroNAS is made available under the MIT license
-            https://github.com/danmons/retronas/blob/main/LICENSE
+            https://github.com/retronas/retronas/blob/main/LICENSE
 ```
 
 You may view this information again by passing command line options

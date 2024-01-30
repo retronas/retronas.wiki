@@ -48,6 +48,6 @@ Use these tools to query/manage the images on Linux (not sure about Windows, sor
 * [psx_mc_cli](https://github.com/G4Vi/psx_mc_cli)
 
 ## References
-* [Retronas Log](https://github.com/danmons/retronas/issues/282)
+* [Retronas Log](https://github.com/retronas/retronas/issues/282)
 * [linux-dexdrive](https://github.com/fbriere/linux-dexdrive)
 

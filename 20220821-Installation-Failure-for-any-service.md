@@ -1,4 +1,4 @@
-There is a known issue with the commit [872d2bf3](https://github.com/danmons/retronas/commit/872d2bf3de0092be0bd52b7531ee14e966872e39), A fix was pushed in commit [be9fcb4a](https://github.com/danmons/retronas/commit/be9fcb4a19ceb38958e0fd0c6712e1e9d64d9c6d)
+There is a known issue with the commit [872d2bf3](https://github.com/retronas/retronas/commit/872d2bf3de0092be0bd52b7531ee14e966872e39), A fix was pushed in commit [be9fcb4a](https://github.com/retronas/retronas/commit/be9fcb4a19ceb38958e0fd0c6712e1e9d64d9c6d)
 
 Installation of services may fail with:
 ```
