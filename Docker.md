@@ -36,3 +36,7 @@ Docker offers other network "drivers" such as [ipvlan](https://docs.docker.com/n
 * Direct storage mapping may work, however permission management then becomes tricky. 
 
 The desire for a Docker container is often to "simplify the install process", however with all of this extra complex configuration required, the end result is often more complex than the alternative (a virtual machine, old computer, Raspberry Pi, etc). 
+
+## Further discussion
+
+See the [RetroNAS Discussions](https://github.com/orgs/retronas/discussions?discussions_q=docker) section for more information on Docker, progress towards offering it, and if you wish to help the development. 
