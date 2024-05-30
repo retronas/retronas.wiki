@@ -108,4 +108,4 @@ Other:
 * [[Other projects and sites]]
 * [[laptop-ao]]
 * [[Local Module]]
-* [[Docker]] and why we aren't doing it yet
+* [[Docker]] and why it's not optimal for a network storage system
