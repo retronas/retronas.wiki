@@ -6,7 +6,7 @@ A cartridge, floppy emulation device for the Atari ST. It can load files off of 
 NOTE: currently considered experimental as I don't have one to test with
 
 ## Minimal
-1. Select Sidecar from the Experimental menua
+1. Select Sidecar from the Experimental menu
 2. Install
 3. Update the roms list
 
