@@ -20,5 +20,5 @@ In a terminal type (and press enter)
 |Query status|`nbd-client -s /dev/nbd(n)`|
 
 ## References
-* https://mameau.com/gaming/ps1onps2/
-* https://mameau.com/gaming/ps2hdd/
+* https://mameau.com/notes/gaming/ps1onps2/
+* https://mameau.com/notes/gaming/ps2hdd/
