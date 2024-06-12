@@ -206,7 +206,8 @@ One day, pie in the sky stuff. nothing here is a commitment
   * Scheduled tool downloader (toggled)
   * sabretools
   * mpf dumping
-  
+
+ 
 # Manage external devices
 * iSCSI Target mode (on RetroNAS)
 * OTG setup external device
@@ -231,6 +232,13 @@ One day, pie in the sky stuff. nothing here is a commitment
       * https://github.com/markfasheh/duperemove
   * Addition single drive mounting
     * Data path per system as this [request](https://github.com/retronas/retronas/discussions/114#discussioncomment-2268347)
+* Javascript/WASM Emulation
+  * Emularity / emularity-wrapper
+    * https://github.com/db48x/emularity
+    * https://github.com/mameau/emularity-wrapper
+  * EmulatorJS
+    * https://emulatorjs.org/docs/getting-started
+    * https://github.com/EmulatorJS/EmulatorJS/tree/main/data
 
 # Work In Progress <a name="wip"></a>
 * [[Netboot Mac]]
