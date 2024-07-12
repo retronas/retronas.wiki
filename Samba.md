@@ -119,7 +119,9 @@ RetroNAS enables the following protocols, algorithms, tools and APIs, many of wh
 * LANMAN (LAN Manager) hash, a password hashing algorithm used in much older versions of Windows.  Very weak and easily broken. 
   * https://en.wikipedia.org/wiki/LAN_Manager
 
-## Further reading
+## Timeouts
+Default samba `deadtime` is 168h, retronas was configured for a deadtime of 20m but as of commit [b2195cd9](https://github.com/retronas/retronas/commit/b2195cd970da126ee9967e2722b1758efdffcf54) this has been increased to 26h. See: https://github.com/orgs/retronas/discussions/117 for why
 
-See Pierre32's excellent Medium blog for interesting things to do with EtherDFS and Samba on DOS and Windows:
-* https://pierre32.medium.com/
+## Further reading
+* smb.conf: https://linux.die.net/man/5/smb.conf
+* See Pierre32's excellent Medium blog for interesting things to do with EtherDFS and Samba on DOS and Windows: https://pierre32.medium.com/
