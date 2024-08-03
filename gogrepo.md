@@ -36,13 +36,37 @@ Navigate to "Run Tools and Scripts", then "GOG - Download your GOG installers an
 
 ### Log in to your GOG account
 
-Choose "Configure my GOG credentials".  Have your GOG username and password ready to enter.  These are not stored directly - he details are used to simulate a browser login and generate a cookie to store on-disk to allow you to download games.
+Choose "Authentication".  
 
-Enter in your username/email-address when prompted, and your password.  The software will initiate a secure connection with the GOG servers, and store a login cookie in the home directory of the RetroNAS users (defaults to `/home/pi/.gogrepo`).
+There are two methods for authentication supported by the script
+
+#### Login
+
+Have your GOG username and password ready to enter.  These are not stored directly - he details are used to simulate a browser login and generate a cookie to store on-disk to allow you to download games.
+
+Enter in your username/email-address when prompted, and your password.  The software will initiate a secure connection with the GOG servers, and store a login cookie in the home directory of the RetroNAS users (defaults to `/home/<retronas_user>/.gogrepo`).
+
+NOTE: If GOG changes their login flow and/or 2fa is enabled this method may break, as an alternative login option see "Import a cookies file"
+
+#### Import a cookies file
+This option depends on an exported session cookie from an alternate source, generally a web browser (Firefox). Using an addon you are able to export site cookies to a Netscape formatted cookies file which can be imported by the gogrepo script to authenticate you with GOG. This is the most reliable authentication method as the "login flow" from the script is bypassed so any changes GOG do to the flow have zero impact.
+
+gogrepo supports Netscape or LWP formatted cookies, the former will be converted to the latter on first use.
+
+The firefox addon I have used for this purpose is https://addons.mozilla.org/en-US/firefox/addon/export-cookies-txt however you are advised to vet this addon yourself before use.
+
+1. Login to your gog account using Firefox
+1. Export the cookies for `gog.com` to `gog-cookies.dat` using the addon
+1. Place `gog-cookies.dat` in the `<retronas_path>/config` folder (can use the samba share)
+1. From the GOG menu run an `Import` operation to import the `gog-cookies.dat` to the correct place for the script
+
 
 ### Choose your Operating System
 
-Select "Change my GOG operating system".  Select any combination of Windows, Linux and Mac.  This will control which versions of games get downloaded.
+Select "Select OS".  Select any combination of Windows, Linux and Mac.  This will control which versions of games get downloaded.
+
+### Choose your preferred language
+Select "Select Lang".  Select you preferred language, default is English `en`.  This will control which region of games get downloaded.
 
 ### Sync your games list
 
