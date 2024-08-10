@@ -2,7 +2,7 @@
 
 ## About
 
-This tool uses [Frédéric Mahé's](https://github.com/frederic-mahe) python scripts, which in turn use [Smokemonster's](https://github.com/SmokeMonsterPacks) SMBD ("Source Material DataBase") files.  See the project here:
+This tool uses [Frédéric Mahé's](https://github.com/frederic-mahe) python scripts, which in turn use [Smokemonster's](https://github.com/SmokeMonsterPacks) SMDB ("Source Material DataBase") files.  See the project here:
 * https://github.com/frederic-mahe/Hardware-Target-Game-Database
 
 See the currently supported SMDBs here (although not all of these are used by RetroNAS yet. These will be added as more testing continues):
@@ -48,3 +48,4 @@ The tool will never over-write existing games.  If you find some of the ROMs are
 
 3) The version of the game you have is a bad dump or corrupt file.  This is more likely than you'd think, with a lot of very poor quality ROM collections floating around the Internet, which is why tools like these are so valuable.
 
+* Note: all references to `roms` is intended to mean software as is located in the `<retronas_path>/roms` folder. importing to the `bios` path is not supported, this is an intentional limitation. The underlying project SMDBs do not have dedicated bios DBs for us to use.
