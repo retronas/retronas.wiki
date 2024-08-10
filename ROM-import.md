@@ -48,4 +48,5 @@ The tool will never over-write existing games.  If you find some of the ROMs are
 
 3) The version of the game you have is a bad dump or corrupt file.  This is more likely than you'd think, with a lot of very poor quality ROM collections floating around the Internet, which is why tools like these are so valuable.
 
-* Note: all references to `roms` is intended to mean software as is located in the `<retronas_path>/roms` folder. importing to the `bios` path is not supported, this is an intentional limitation. The underlying project SMDBs do not have dedicated bios DBs for us to use.
+# Limitations
+All references to `roms` is intended to mean software as is located in the generic `<retronas_path>/roms` path. Importing to the `bios` path is not supported, this is an intentional limitation. The underlying project SMDBs do not have dedicated bios DBs for us to use.
