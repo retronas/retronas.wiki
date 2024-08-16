@@ -89,18 +89,22 @@ On-Device Management:
 * [xboxmanager](https://github.com/sairuk/cockpit-xboxmanager) An experimental XBOX Manager
 * [[pi1541]] setup a pi1541 compatible device
 
-Advanced storage options:
-* [[BtrFS]] RAID, Snapshots, Compression, Deduplication
-* [[FAT]] Advanced guide to using FAT loopback mounts for EtherDFS
-* TBA
-  * SMR Shingled Magnetic Recording hard drives (TBA)
-  * [[NTFS]] Advanced guide for NTFS formatted disks
-  * [[SMB Loopback]] Mounting an existing SMB NAS
-  * [[NFS Loopback]] Mounting an existing NFS NAS
-  * [[MDRAID]] (TBA)
-  * [[LVM]] (TBA)
-  * [[iSCSI]] Configuring iSCSI
-
+Advanced Topics:
+* Storage
+  * [[BtrFS]] RAID, Snapshots, Compression, Deduplication
+  * [[FAT]] Advanced guide to using FAT loopback mounts for EtherDFS
+  * TBA
+    * SMR Shingled Magnetic Recording hard drives (TBA)
+    * [[NTFS]] Advanced guide for NTFS formatted disks
+    * [[SMB Loopback]] Mounting an existing SMB NAS
+    * [[NFS Loopback]] Mounting an existing NFS NAS
+    * [[MDRAID]] (TBA)
+    * [[LVM]] (TBA)
+    * [[iSCSI]] Configuring iSCSI
+* Networking
+  * [[Standalone]] Independent standalone network
+  * [[Zoned]] Firewall zones for retro and modern networks
+  * [[DHCP]] Basic DHCP on the Ethernet device
 
 Other:
 * Installation [[Profiles]]
