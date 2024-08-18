@@ -82,9 +82,9 @@ To extend this for XBox360, choose "Microsoft XBox 360 SMB config". This will cr
 
 ## Usernames and passwords
 
-The default username for all RetroNAS shares is "pi", which is the default username for RPiOS.  It is recommended to keep this as default, however if required you can change it in RetroNAS by following the menus to "Global Configuration" -> "Configure RetroNAS User".  If this is changed, you will also need to run the "Fix on-disk permissions" item, as well as re-install most of your services.
+The default username for all RetroNAS shares is "pi", which was the default username for RPiOS.  It is recommended to keep this as default, however if required you can change it in RetroNAS by following the menus to "Global Configuration" -> "Configure RetroNAS User".  If this is changed, you will also need to run the "Fix on-disk permissions" item, as well as re-install most of your services.
 
-It's advised to manually sync the user that all RetroNAS shares are exported as (defaulted to "pi", the default RPiOS user) so that RPiOS/Llinux and Samba match.  You can use either the `passwd` command from the RPiOS command line, or [Cockpit](Cockpit) to set the Linux password, and browse to "Global Configuration" -> "Configure RetroNAS Password" to set the SMB password.
+It's advised to manually sync the user that all RetroNAS shares are exported as so that RPiOS/Linux and Samba match. Use "Global Configuration" -> "Configure RetroNAS Password" to set the passwords.
 
 ## Security
 
@@ -121,6 +121,18 @@ RetroNAS enables the following protocols, algorithms, tools and APIs, many of wh
 
 ## Timeouts
 Default samba `deadtime` is 168h, retronas was configured for a deadtime of 20m but as of commit [b2195cd9](https://github.com/retronas/retronas/commit/b2195cd970da126ee9967e2722b1758efdffcf54) this has been increased to 26h. See: https://github.com/orgs/retronas/discussions/117 for why
+
+## Troubleshooting
+- Ensure you have set the username and password after installing a samba service for the first time
+- Look for bad password attempts `pdbedit -L -v`
+- Test the share is functional directly from the retronas server
+```
+## install smbclient
+# apt-get install smbclient
+# smbclient -U pi //retronas/mister
+Enter WORKGROUP\pi's password:
+```
+
 
 ## Further reading
 * smb.conf: https://linux.die.net/man/5/smb.conf
