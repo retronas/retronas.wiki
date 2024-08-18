@@ -132,7 +132,7 @@ Default samba `deadtime` is 168h, retronas was configured for a deadtime of 20m 
 # smbclient -U pi //retronas/mister
 Enter WORKGROUP\pi's password:
 ```
-
+- try using the .\ sequence before the username to auth on the remote
 
 ## Further reading
 * smb.conf: https://linux.die.net/man/5/smb.conf
