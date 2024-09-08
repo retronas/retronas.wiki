@@ -215,7 +215,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 
 # General stuff <a name="general"></a>
 * Deployment
-  * Extend ansible playbooks for other distros (not just Debian 11 Bullseye)
+  * Extend ansible playbooks for other distros (not just Debian)
   * Flashable image for RPi
   * Docker container
     * Target UnRAID, TruNAS/FreeNAS, etc
