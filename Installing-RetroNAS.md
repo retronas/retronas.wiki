@@ -23,7 +23,7 @@ The entire playlist of all RetroNAS videos is available here:
 
 ## Install Rasberry Pi OS
 
-See [Supported hardware](Supported-hardware) for a list of supported Raspberry Pi devices and operating systems. 
+See [Supported Configurations](Supported Configuration) for a list of supported Raspberry Pi devices and operating systems. 
 
 Install Raspberry Pi OS (RPiOS) as per the official RPi Foundation guides:
 * [https://www.raspberrypi.com/documentation/computers/getting-started.html](https://www.raspberrypi.com/documentation/computers/getting-started.html)
@@ -46,22 +46,6 @@ If you are going to use the web based tool [[Cockpit]], you will need to enable 
 
 ```
 sudo passwd root
-```
-
-Currently RetroNAS only supports Debian 12 "Bookworm".  You can verify your release with the following command:
-
-```
-lsb_release -a
-```
-
-And should see output like such:
-
-```
-No LSB modules are available.
-Distributor ID: Debian
-Description:    Debian GNU/Linux 12 (bookworm)
-Release:        12
-Codename:       bookworm
 ```
 
 RetroNAS is strongly recommended to be run on 64bit hardware and software.  You can find out what your install is with the following command:
