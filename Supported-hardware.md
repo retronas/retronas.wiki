@@ -2,7 +2,7 @@
 
 ## Raspberry Pi models and RPiOS
 
-RetroNAS currently supports any Raspberry Pi that runs Raspberry Pi OS 11, based on Debian 11 "Bullseye", initially released October 2021. 64bit RPiOS is recommended for better support with very large hard drives.
+RetroNAS currently supports any Raspberry Pi that runs Raspberry Pi OS 12, based on Debian 12 "Bookworm". 64bit RPiOS is recommended for better support with very large hard drives.
 
 You can find Raspberry Pi OS ("RPiOS") downloads on the Raspberry Pi foundation's official website:
 * https://www.raspberrypi.com/software/operating-systems/
