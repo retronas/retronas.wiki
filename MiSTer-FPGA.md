@@ -177,7 +177,7 @@ This is a very different measurement to bandwidth, where we normally measure thi
 
 We can test that latency with a handy tool called "ioping".  Similar to a regular network ping, this will measure how long a total round trip for the system to request and receive a 4KB block of data and have it ready for the FPGA core to access.
 
-We can download the Debian Bullseye armhf binary of ioping and use that directly on MiSTer.  To do so
+We can download the Debian armhf binary of ioping and use that directly on MiSTer.  To do so
 
 * Ensure you've run cifs_mount.sh and that the CIFS share from RetroNAS is mounted.  You can verify this with the command `mount | grep cifs`
 * Run the following commands to download ioping:
