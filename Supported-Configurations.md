@@ -1,21 +1,41 @@
+# Supported Operating System(s)
+
+RetroNAS supports Debian 12 "Bookworm" and Raspberry Pi OS 12 based on the same. 
+
+You can verify your release with the following command:
+```
+lsb_release -a
+```
+
+And should see output like such:
+
+```
+No LSB modules are available.
+Distributor ID: Debian
+Description:    Debian GNU/Linux 12 (bookworm)
+Release:        12
+Codename:       bookworm
+```
+
+64bit is recommended for better support with very large hard drives
+
+Download OSes here: 
+* https://www.debian.org/
+* https://www.raspberrypi.com/software/operating-systems/
+
 # Supported hardware
 
 ## Raspberry Pi models and RPiOS
 
-RetroNAS currently supports any Raspberry Pi that runs Raspberry Pi OS 12, based on Debian 12 "Bookworm". 64bit RPiOS is recommended for better support with very large hard drives.
+RetroNAS currently supports any Raspberry Pi that runs Raspberry Pi OS. 64bit RPiOS is recommended for better support with very large hard drives.
 
-You can find Raspberry Pi OS ("RPiOS") downloads on the Raspberry Pi foundation's official website:
-* https://www.raspberrypi.com/software/operating-systems/
-
-Older versions (10 Buster, aka "Raspberry Pi OS Legacy", etc) may work for certain features, however they remain untested and unsupported. Similarly OSes such as Ubuntu may work for some items, but also remain untested and unsupported. Please do not submit bugs/issues for anything that isn't Debian 12.
+Older versions (e.g "Raspberry Pi OS Legacy") may work for certain features, however they remain unsupported, fixes are welcomed. Similarly OSes such as Ubuntu may work for some items, but also remain unsupported. Please do not submit bugs/issues for anything that isn't considered supported however fixes are welcomed
 
 ## x86, x86_64, Intel and AMD CPUs
 
-RetroNAS is supported on all PC hardware that supports Debian 12.  That includes modern Intel and AMD CPUs, as well as virtual machines that run on them (e.g.: Intel or AMD based PCs and Macs running Debian VMs).  64bit is recommended for better support with very large hard drives.  Also see the notes below about VMs and networking requirements.
+RetroNAS is supported on all PC hardware as supported by the target distros. That includes modern Intel and AMD CPUs, as well as virtual machines that run on them (e.g.: Intel or AMD based PCs and Macs running Debian VMs).  .  Also see the notes below about VMs and networking requirements.
 
 Note that the official name for x86_64 (sometimes referred to as "x64") is "AMD64".  When this is listed on a Linux distribution it doesn't refer to the CPU brand (i.e.: it's not "AMD only"). The official CPU architecture is named AMD64, and supports all Intel and AMD 64bit x86 CPUs. 
-
-Download Debian here: https://www.debian.org/
 
 ## Network hardware and WiFi
 
