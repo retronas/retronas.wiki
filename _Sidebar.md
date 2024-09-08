@@ -17,11 +17,12 @@ Multi-system protocols:
 * [[ADTPro]] Apple // era 
 * [[EtherDFS]] MS-DOS/FreeDOS
 * [[ethflop]] MS-DOS/FreeDOS L2 floppy emulator
-* [[FTP]]
-* [[HTTP]]
+* [[FTP]] File Transfer Protocol
+* [[HTTP]] Hyper Text Transfer Protocol
 * [[Kermit]]
-* [[NFS]]
+* [[NFS]] UNIX Network File system
 * [[Netatalk]] AppleTalk/AFP
+* [[PiSCSi]] Convert RPI to SCSI device (RASCSI)
 * [[Samba]] SMB/CIFS
 * [[TNFS]] Atari 8-bit and ZX Spectrum
 * [[Telnet]]
