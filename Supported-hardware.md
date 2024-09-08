@@ -7,16 +7,15 @@ RetroNAS currently supports any Raspberry Pi that runs Raspberry Pi OS 12, based
 You can find Raspberry Pi OS ("RPiOS") downloads on the Raspberry Pi foundation's official website:
 * https://www.raspberrypi.com/software/operating-systems/
 
-Older versions (10 Buster, aka "Raspberry Pi OS Legacy", etc) may work for certain features, however they remain untested and unsupported. Similarly OSes such as Ubuntu may work for some items, but also remain untested and unsupported. Please do not submit bugs/issues for anything that isn't Debian 11.
+Older versions (10 Buster, aka "Raspberry Pi OS Legacy", etc) may work for certain features, however they remain untested and unsupported. Similarly OSes such as Ubuntu may work for some items, but also remain untested and unsupported. Please do not submit bugs/issues for anything that isn't Debian 12.
 
 ## x86, x86_64, Intel and AMD CPUs
 
-RetroNAS is supported on all PC hardware that supports Debian 11 Bullseye.  That includes modern Intel and AMD CPUs, as well as virtual machines that run on them (e.g.: Intel or AMD based PCs and Macs running Debian 11 VMs).  64bit is recommended for better support with very large hard drives.  Also see the notes below about VMs and networking requirements.
+RetroNAS is supported on all PC hardware that supports Debian 12.  That includes modern Intel and AMD CPUs, as well as virtual machines that run on them (e.g.: Intel or AMD based PCs and Macs running Debian VMs).  64bit is recommended for better support with very large hard drives.  Also see the notes below about VMs and networking requirements.
 
 Note that the official name for x86_64 (sometimes referred to as "x64") is "AMD64".  When this is listed on a Linux distribution it doesn't refer to the CPU brand (i.e.: it's not "AMD only"). The official CPU architecture is named AMD64, and supports all Intel and AMD 64bit x86 CPUs. 
 
-Download Debian 11 Bullseye here:
-* https://www.debian.org/releases/bullseye/debian-installer/
+Download Debian here: https://www.debian.org/
 
 ## Network hardware and WiFi
 
@@ -48,11 +47,11 @@ Note that 64bit Raspberry Pi OS will only work on models that come with 64bit CP
 
 For PC or VM hardware, likewise 64bit builds are recommended where possible. 
 
-Older x86 hardware may require 32bit, and Debian 11 will support 32bit x86 as far back as the "i686" architecture, including Intel Pentium Pro, Intel Pentium II, AMD K6-III+ and AMD K7.
+Older x86 hardware may require 32bit, and Debian may support 32bit x86 as far back as the "i686" architecture, including Intel Pentium Pro, Intel Pentium II, AMD K6-III+ and AMD K7.
 
-When downloading Debian 11 for PC/x86 architecture, 32bit is referred to as "i386", and 64bit (both AMD and Intel) is referred to as "AMD64". 
+When downloading Debian for PC/x86 architecture, 32bit is referred to as "i386", and 64bit (both AMD and Intel) is referred to as "AMD64". 
 
-When downloading Debian 11 for ARM architecture (including Raspberry Pi) architecture, 32bit is referred to as "armhf", and 64bit is referred to as "aarch64" or sometimes "ARM64". 
+When downloading Debian for ARM architecture (including Raspberry Pi) architecture, 32bit is referred to as "armhf", and 64bit is referred to as "aarch64" or sometimes "ARM64". 
 
 ## Memory requirements
 
@@ -60,14 +59,13 @@ RetroNAS testing has shown that even with all features enabled on top of a full 
 
 ## PC hardware and Virtual Machines
 
-If you don't have a Raspberry Pi, you can test it in a VM.  Install Debian 11 "Bullseye".  Here's an example guide:
+If you don't have a Raspberry Pi, you can test it in a VM.  Install Debian.  Here's an example guide:
 
 [![Watch the video](https://img.youtube.com/vi/i5VgHflLHNE/hqdefault.jpg)](https://youtu.be/i5VgHflLHNE)
 
-RetroNAS targets Raspberry Pi OS currently based on Debian 11 "Bullseye". There's nothing specific about Raspberry Pi hardware that makes it preferable, so if you wish you can install RetroNAS on any Debian 11 "Bullseye" system, physical or virtual. 
+RetroNAS targets Raspberry Pi OS currently based on Debian. There's nothing specific about Raspberry Pi hardware that makes it preferable, so if you wish you can install RetroNAS on any Debian 12 system, physical or virtual. 
 
-Downloads and machine architectures available here:
-* https://www.debian.org/releases/bullseye/debian-installer/
+Downloads and machine architectures available here: https://www.debian.org/
 
 For virtualised setups, ensure you've bridged your Virtual Machine's network interface with the rest of your network (don't use "NAT" style virtual networking), and everything else should work identically.
 
@@ -75,8 +73,8 @@ For virtualised setups, ensure you've bridged your Virtual Machine's network int
 
 Like the Raspberry Pi, RAM depends entirely on how many services you have enabled.  For a simple 1-service system with no desktop GUI, as low as 512MB RAM should work fine.  Add a desktop GUI and a few more services, and 1-2GB is recommended. 
 
-Many home/personal NAS devices offer VM support these days, and again can install RetroNAS within a Debian 11 VM with the above networking requirements met. 
+Many home/personal NAS devices offer VM support these days, and again can install RetroNAS within a Debian VM with the above networking requirements met. 
 
 ## Apple M1
 
-The Apple M1 CPU is an aarch64 based architecture CPU (ARM 64bit), and somewhat similar to the Raspberry Pi 4.  macOS is NOT supported, however a VM running on macOS running Debian 11's "aarch64" (aka "ARM64") build will work.  See the notes above about networking and memory requirements. 
+The Apple M1 CPU is an aarch64 based architecture CPU (ARM 64bit), and somewhat similar to the Raspberry Pi 4.  macOS is NOT supported, however a VM running on macOS running Debian's "aarch64" (aka "ARM64") build will work.  See the notes above about networking and memory requirements. 
