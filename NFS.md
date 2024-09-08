@@ -27,7 +27,7 @@ Take note of your RetroNAS IP address and top level directory, as you'll need th
 
 Currently RetroNAS installs NFS with protocol support as low as version 2 (NFSv2) and as high as NFSv4.2.  
 
-Currently RetroNAS squashes all NFS permissions to the numerical UID "1000" (typically the first user on a Debian 11 install, which is also the Raspberry Pi OS default user "pi").  In future updates there will be an option to configure this.
+Currently RetroNAS squashes all NFS permissions to the numerical UID "1000" (typically the first user on a Debian install, which is also the Raspberry Pi OS default user "pi").  In future updates there will be an option to configure this.
 
 ## Client side usage
 
