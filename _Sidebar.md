@@ -106,8 +106,6 @@ Advanced Topics:
   * [[Standalone]] Independent standalone network
   * [[Zoned]] Firewall zones for retro and modern networks
   * [[DHCP]] Basic DHCP on the Ethernet device
-
-Other:
 * Installation [[Profiles]]
 * [[Generic ROMs folder]]
 * [[Other projects and sites]]
