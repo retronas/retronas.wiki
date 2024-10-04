@@ -35,7 +35,7 @@ One day, pie in the sky stuff. nothing here is a commitment
   * 64net/2 https://sourceforge.net/projects/c64net/
   * test webserver (lighttpd) is compatible with http-load2
 
-## OpenBoot Netboot (Sun Sparc)
+## OpenBoot Netboot (e.g. Sun Sparc)
 * assumes a /24 net
 * rarpd - Reverse ARP
 * tftpd
