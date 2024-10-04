@@ -35,6 +35,14 @@ One day, pie in the sky stuff. nothing here is a commitment
   * 64net/2 https://sourceforge.net/projects/c64net/
   * test webserver (lighttpd) is compatible with http-load2
 
+## OpenBoot Netboot (Sun Sparc)
+* assumes a /24 net
+* rarpd - Reverse ARP
+* tftpd
+* nfsd
+* bootparamd
+* reference: https://www.youtube.com/watch?v=O3iUmhkP10k
+
 ## Netboot - Arcade
 * [[PiForce]] - https://github.com/travistyoj/piforcetools
   * Supports Sega NAOMI, Chihiro, Triforce arcade hardware
