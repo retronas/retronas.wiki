@@ -20,6 +20,8 @@ If you entered matching passwords into both inputs your password will pass the c
 ## When to ask for Support
 If you have confirmed your password entry is correct and are still hitting an error, raise and issue referencing this Notice
 
+We have identified a bug that may occur depending on terminal size. It has been fixed in testing branch commit [d336866](https://github.com/retronas/retronas/commit/d336866e2389c24e21a339c7ae895bcdd4bcf9a5). For more information see https://github.com/retronas/retronas/issues/422
+
 ## References:
 * https://github.com/retronas/retronas/issues/407
 * https://github.com/retronas/retronas/issues/418
