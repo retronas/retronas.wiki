@@ -14,11 +14,13 @@ Swiss allows booting of GameCube ISO images via FSP using a Nintendo GameCube Br
 
 ## Required hardware and software:
 
-For this to work, you will need a Nintendo Gamecube, configured to be able to boot Swiss. For more information (including how to boot Swiss), please see the Swiss project page:
+For this to work, you will need a Nintendo GameCube, configured to be able to boot Swiss. For more information (including how to boot Swiss), please see the Swiss project page:
 * https://github.com/emukidid/swiss-gc
 
 You will need a Nintendo GameCube Broadband Adapter (the Ethernet version, product number DOL-015). The Nintendo GameCube Modem Adapter (phone/dial-up, product number DOL-012) will not work.  For more information on that device, see this page:
 * https://www.gc-forever.com/wiki/index.php?title=Broadband_Adapter
+
+The open source ETH2GC Ethernet Adaptor for GameCube and Swiss will not work well with FSP, as it's currently too slow.  See the notes below.  For now, a genuine GameCube Broadband Adapter is required. 
 
 Swiss sees frequent updates from its authors, with constant improvements to features and game compatibility.  Always ensure you are running the latest release to ensure all features work, and that you have the most recent fixes to all parts of Swiss, including the most recent fixes for FSP support as well as general game compatibility. You can always find the latest release via this link (it will redirect you to the numbered release):
 * https://github.com/emukidid/swiss-gc/releases/latest
@@ -110,3 +112,16 @@ A small number of GameCube titles use a technology called "Audio Streaming" to p
 * https://www.gc-forever.com/wiki/index.php?title=Audio_Streaming
 
 Swiss added Audio Streaming emulation for FSP support in v0.6r1290, and there are further fixes listed in v0.6r1362.  Please ensure you are running at least this version (the latest version is always recommended) before reporting any bugs with audio.
+
+## ETH2GC
+
+ETH2GC is an exciting new open source hardware project that aims to build a clone Ethernet device compatible with the GameCube and Swiss.  The project is hosted here:
+* https://github.com/webhdx/ETH2GC
+
+This device uses a ENC28J60 chip as its Ethernet controller, which is a 10Mbit/s (around 1MB/s) controller.  
+
+The GameCube's optical drive can transfer data at 16 to 25Mbit/s, and its serial ports operate at a maximum speed of 27Mbit/s.
+
+A genuine GameCube Broadband Adapter connects at 100Mbit/s to a capable switch, and is able to transfer data via FSP at speeds that can accurately simulate an optical drive via the 27Mbit/s serial port it connects to on the GameCube.  Similarly SD card storage devices for GameCube can all operate at serial port speeds, delivering 27Mbit/s speeds required for accurate optical drive speed simulation. 
+
+ETH2GC's 10Mbit/s limitation means that this device isn't well suited for network game loading.  It is of course excellent for online play of compatible games, which is its design intent.  Hopefully future projects will see the inclusion of a 100Mbit/s Ethernet controller in future revisions as the price of components drops. 
