@@ -2,6 +2,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 
 # Table of Contents
 1. [Systems](#systems)
+1. [Community](#community)
 1. [Media](#media)
 1. [Tools](#tools)
 1. [GUI](#gui)
@@ -62,6 +63,18 @@ One day, pie in the sky stuff. nothing here is a commitment
   * https://tldp.org/HOWTO/PLIP-1.html
 * mTCP Netdrive (in development)
   * https://www.youtube.com/watch?v=ZMd2NTow1oE
+
+# Community <a name="community"></a>
+## AIM / ICQ
+* [retro-aim-server](https://github.com/mk6i/retro-aim-server
+## America Online
+* [p3ol](https://github.com/irBags/Project-P3OL-compatible-software)
+## Bulletin Board / BBS tools
+* Native Hosted, DOS VM maybe, expose local file system for file downloads
+* Dialup integration via [[DreamPi]]
+* IP based for ppp connections. telnet connections
+## IRC
+* UnrealIRCd etc
 
 
 # Media <a name="media"></a>
@@ -140,10 +153,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 * https://github.com/davidrg/mars_nwe
 * https://github.com/fragglet/ipxbox
 
-## Bulletin Board / BBS tools
-* Native Hosted, DOS VM maybe, expose local file system for file downloads
-* Dialup integration via [[DreamPi]]
-* IP based for ppp connections. telnet connections
+
 
 ## DECnet
 * [[DECnet]] PDP-11 / DEC / OpenVMS network sharing
