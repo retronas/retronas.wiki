@@ -65,6 +65,7 @@ Services:
 * [[aria2]] lightweight download utility.
 * [[megatools]] mega.nz suite
 * [[XLink Kai]] multi-platform 
+* [[Mystic-BBS]] BBS software
 
 Tools:
 * [[gogrepo]] Sync your GOG installers
