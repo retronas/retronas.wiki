@@ -66,6 +66,8 @@ Services:
 * [[megatools]] mega.nz suite
 * [[XLink Kai]] multi-platform 
 * [[Mystic-BBS]] BBS software
+* [[retro-aim-server]] Aim/ICQ Server
+* [[mTCP Netdrive]] DOS Remote Storage
 
 Tools:
 * [[gogrepo]] Sync your GOG installers
