@@ -1,3 +1,6 @@
+NOTE: this documentation is now out of date and needs to be reviewed as of 2025-03
+
+
 # General
 Menus is RetroNAS are driven from multiple JSON config files stored in `config/menu/<menuname>.json`, it is intended to back both a Text User Interface (TUI) and Web User Interface (WUI). This document is intended to outline the implementation. 
 
