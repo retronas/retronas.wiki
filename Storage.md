@@ -4,7 +4,7 @@
 
 If installed on a Raspberry Pi on a MicroSD card, RetroNAS can simply export a folder directly.
 
-Optionally, external storage can be connected.  Most Raspberry Pi devices have spare USB ports that storage can be plugged in to (please see the notes in [[Supported hardware]] about USB2 vs USB3 performance).  Raspberry Pi 4 devices can have the OS installed on a USB thumbdrive and an SD card used as separate storage, or even network booted.
+Optionally, external storage can be connected.  Most Raspberry Pi devices have spare USB ports that storage can be plugged in to (please see the notes in [[Supported Configurations]] about USB2 vs USB3 performance).  Raspberry Pi 4 devices can have the OS installed on a USB thumbdrive and an SD card used as separate storage, or even network booted.
 
 Advanced users can mount external network storage, and then re-export that via RetroNAS.  Useful to use your RetroNAS device as a "storage proxy" between your old/vintage/retro computers and consoles, and your modern NAS or desktop computer, without needing to invest in new storage.
 
