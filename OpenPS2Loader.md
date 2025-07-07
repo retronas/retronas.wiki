@@ -7,6 +7,9 @@ OpenPS2Loader ("OPL2") is an open source homebrew application for the Sony PlayS
 The project is available here. It is in active development, so please ensure you are using the latest version:
 * [https://github.com/ps2homebrew/Open-PS2-Loader](https://github.com/ps2homebrew/Open-PS2-Loader)
 
+Latest builds (including pre-release and betas):
+* https://github.com/ps2homebrew/Open-PS2-Loader/releases
+
 ## Video guide
 
 To see a complete video guide covering the entire process of converting a disc game to ISO and launching it on a real PS2 over SMB, click the video link below:
