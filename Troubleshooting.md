@@ -1,0 +1,11 @@
+# Troubleshooting
+
+Before asking for help online, please try the following basic tests.  For this, you will need to know the IP address your RetroNAS device is using. 
+
+* Try to ping the RetroNAS device by IP.  This at least lets you know if access by IP is working, and the problem is not somewhere on your network.  If you cannot ping by IP address, check your network settings, firewalls (whether these are physical devices, or software firewalls on Windows or Mac machines).  If you have installed RetroNAS in a VM, ensure it is on the same IP subnet as your other systems (typically this requires a "network bridge" setup, and not a "NAT" setup inside your VM software). 
+* Try to ping the RetroNAS device by name.
+  * If you have installed the [[Samba]] module (or any module that installs samba, such as [[OpenPS2Loader]], RetroNAS will install and configure both NetBIOS-NS and mDNS/Avahi/Bonjour and advertise itself as `retrosmb` on the network.  Ping the short name `retrosmb` to see if that resolves and responds.
+  * If you have installed any of the [[Netatalk]] modules for old Apple AFP shares, RetroNAS will announce itself as `retroafp` via both the AppleTalk protocol and mDNS/Avahi/Bonjour.  Ping the short name `retroafp` to see if that resolves and responds. 
+* Try to connect to services directly by IP
+  * If you have installed the [[Samba]] module (or any module that installs samba, such as [[OpenPS2Loader]], Samba exposes shares. You can connect to these from Windows based hosts using UNC (Universal Naming Convention) paths.  In Windows Explorer, you can try to manually connect to the path `\\retrosmb`.  If that fails, try the same but replace the word `retrosmb` with the IP address of your RetroNAS device.
+* If ping tests and connection tests work, but you are told that passwords or authentication fails, launch the RetroNAS menu and navigate to "Global Configuration" -> "Configure RetroNAS Password".  This tool will set passwords of both the RetroNAS Linux user, as well as any installed services to ensure that the various account and password databases of all configured services are all set to match.  After doing so, try your connections again. 
