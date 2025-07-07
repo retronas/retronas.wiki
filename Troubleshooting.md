@@ -8,7 +8,7 @@ Before asking for help online, please try the following basic tests.  For this, 
   * IP addresses are handed out by a DHCP server (typically on a home router), and can sometimes change on reboot if not configured to be static. 
   * IP addresses are broken into four "octets", which are numbers separated by a period or dot `.` symbol. These numbers can range from `0` to `255`.  
   * Your RetroNAS IP address and your client device IP address should look similar, except with the far-right octet (number between the dots) being unique to each device. 
-  * So for example, your RetroNAS device might be `192.168.0.10` and your client device might be `192.168.0.25`.
+  * So for example, your RetroNAS device might be `192.168.0.10` and your client device might be `192.168.0.25`. But other combinations can exist (network ranges starting with `10.` and `172.` are common in private/home networks too). 
   * Again, this is general advice only, and home networks can be configured quite differently depending on your specific setup, and the configuration of the router you use in your home network.  Please become familiar with your network, and how it is configured. 
 * Try to ping the RetroNAS device by IP.  This at least lets you know if access by IP is working, and the problem is not somewhere on your network.  If you cannot ping by IP address, check your network settings, firewalls (whether these are physical devices, or software firewalls on Windows or Mac machines).  If you have installed RetroNAS in a VM, ensure it is on the same IP subnet as your other systems (typically this requires a "network bridge" setup, and not a "NAT" setup inside your VM software). 
 * Try to ping the RetroNAS device by name.
