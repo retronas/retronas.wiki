@@ -7,6 +7,9 @@ Getting started:
 * [[Storage]]
 * [[Notices]]
 
+Help
+* [[Troubleshooting]]
+
 Contributing
 * [[Bugs]]
 * [[Structure]]
