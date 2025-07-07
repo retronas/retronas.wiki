@@ -16,6 +16,9 @@ Before asking for help online, please try the following basic tests.  For this, 
 
 * Try to ping the RetroNAS device by IP.  This at least lets you know if access by IP is working, and the problem is not somewhere else on your network.  If you cannot ping by IP address, check your network settings and firewalls (whether these are physical devices, or software firewalls on Windows or Mac systems).  If you have installed RetroNAS in a VM, ensure it is on the same IP subnet as your other systems (typically this requires a "network bridge" setup, and not a "NAT" setup inside your VM software). 
 
+* Windows 11 can set networks to be either "Private" (trusted, like a private home network), or "Public" (untrusted, like hotel or cafe free public WiFi). If for some reason Windows 11 has set your home network to "Public", many network auto-discovery services won't work.  Try setting it back to "Private" following Microsoft's guide here:
+  * https://support.microsoft.com/en-au/windows/essential-network-settings-and-tasks-in-windows-f21a9bbc-c582-55cd-35e0-73431160a1b9
+
 * Try to ping the RetroNAS device by name.
   * If you have installed the [[Samba]] module (or any module that installs samba, such as [[OpenPS2Loader]], RetroNAS will install and configure both NetBIOS-NS and mDNS/Avahi/Bonjour and advertise itself as `retrosmb` on the network.  Ping the short name `retrosmb` to see if that resolves and responds.
   * If you have installed any of the [[Netatalk]] modules for old Apple AFP shares, RetroNAS will announce itself as `retroafp` via both the AppleTalk protocol and mDNS/Avahi/Bonjour.  Ping the short name `retroafp` to see if that resolves and responds. 
