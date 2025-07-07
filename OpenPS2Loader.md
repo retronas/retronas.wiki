@@ -122,3 +122,13 @@ Notes on each interface:
   * In practice, rates of up to 40MB/s can be achieved
   * IDE/SATA makes no difference.  SATA HDD adapters merely have a SATA to IDE converter built in, and are still connecting at IDE ATA-66 data rates
   * HDD latency is far lower than DVD-ROM, making data lookups quicker, similar to Ethernet. 
+
+## OpenPS2Loader Game Compatibility Modes
+
+OpenPS2Loader includes several options to tweak settings if games exhibit problems during loading, FMV/audio playback, etc. Refer to the following guides for more information:
+* https://www.ps2homebrew.org/Open-PS2-Loader-User-Guide/game-settings.html
+* https://www.ps2-home.com/forum/app.php/page/opl_modes
+
+For individual game compatibility notes and suggested settings, check the following forum threads and compatibility databases:
+* https://www.psx-place.com/threads/open-ps2-loader-game-bug-reports.19401/
+* http://sx.sytes.net/oplcl/game.aspx
