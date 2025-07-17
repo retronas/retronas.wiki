@@ -110,10 +110,7 @@ Advanced Topics:
     * [[MDRAID]] (TBA)
     * [[LVM]] (TBA)
     * [[iSCSI]] Configuring iSCSI
-* Networking
-  * [[Standalone]] Independent standalone network
-  * [[Zoned]] Firewall zones for retro and modern networks
-  * [[DHCP]] Basic DHCP on the Ethernet device
+* [[Networking]]
 * Installation [[Profiles]]
 * [[Generic ROMs folder]]
 * [[Other projects and sites]]
