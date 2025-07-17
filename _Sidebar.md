@@ -2,9 +2,13 @@
 
 Getting started:
 * [[SECURITY WARNING]]
+* [[About]]
+* [[Status]]
+* [[Contributing]]
 * [[Supported Configurations]]
 * [[Installing RetroNAS]]
 * [[Notices]]
+* [[Credits]]
 
 Help
 * [[Troubleshooting]]
