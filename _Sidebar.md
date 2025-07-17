@@ -83,6 +83,7 @@ Tools:
 * [[affstools]]
 * [[amitools]]
 * [[minicom]]
+* [[NTP]] Network Time Server
 
 Physical Media:
 * [[DiscImageCreator]] dump redump.org compatible images
