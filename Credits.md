@@ -4,7 +4,7 @@ RetroNAS is set of scripts that utilise Ansible to install and configure a wide 
 
 See the [Wiki](https://github.com/retronas/retronas/wiki) section for a list of all the tools included, and acknowledgement of the individual authors behind them. Without these people, this project could not exist.
 
-Thanks to Dan of [StickFreaks](https://stickfreaks.com/) for putting together the initial versions of RetroNAS
+Thanks to [Dan](https://twitter.com/_daemons) of [StickFreaks](https://stickfreaks.com/) for putting together the initial versions of RetroNAS
 
 Thanks to the kind humans on the [OCAU](https://forums.overclockers.com.au/forums/retro-arcade.92/) (Overclockers Australia) forums Retro section who have been brave enough to test this in early alpha stages, give feedback on things, recommend packages, and be generally enthusiastic.
 
