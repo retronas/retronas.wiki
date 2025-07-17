@@ -15,6 +15,7 @@ Help
 * [[Troubleshooting]]
 
 Community
+* [Discussions](https://github.com/orgs/retronas/discussions) 
 * [[Guides]]
 * [[Coverage]]
 * [[Other projects and sites]]
