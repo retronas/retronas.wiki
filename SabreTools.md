@@ -30,5 +30,3 @@ For information on available flags, put the option name after help
 Press enter to continue...
 ```
 
-It's packaged as x86_64 but appears to run at some level on rpi
-
