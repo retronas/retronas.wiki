@@ -82,6 +82,7 @@ Tools:
 * [[Gadgets]] Linux gadgets (OTG) mode
 * [[affstools]]
 * [[amitools]]
+* [[minicom]]
 
 Physical Media:
 * [[DiscImageCreator]] dump redump.org compatible images
