@@ -32,7 +32,10 @@ Multi-system protocols:
 * [[ZeroConf, Bonjour, Avahi]]
 * [[pyGopherd]] a HTTP alternative
 * [[zterm]] Serial Comms Zmodem Transfer
-
+* [[NTP]] Network Time Server
+* [[ssh]] Secure Shell
+* [[seaweedfs]] S3 storage on RetroNAS
+* [[tftp]] TFTP Server
 
 Specific system configurations:
 * [[Supported Clients]]
@@ -73,10 +76,6 @@ Services:
 * [[Mystic-BBS]] BBS software
 * [[retro-aim-server]] Aim/ICQ Server
 * [[mTCP Netdrive]] DOS Remote Storage
-* [[NTP]] Network Time Server
-* [[ssh]] Secure Shell
-* [[seaweedfs]] S3 storage on RetroNAS
-* [[tftpd-hpa]] TFTP Server
 
 Tools:
 * [[gogrepo]] Sync your GOG installers
