@@ -90,7 +90,7 @@ Tools:
 
 Physical Media:
 * [[DiscImageCreator]] dump redump.org compatible images
-* [[Redumper]] advance disc dumper
+* [[Redumper]] advanced disc dumper for redump.org
 
 On-Device Management:
 * [[cue2pops]] BIN/CUE to VCD conversion
