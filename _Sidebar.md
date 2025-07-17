@@ -4,7 +4,6 @@ Getting started:
 * [[SECURITY WARNING]]
 * [[Supported Configurations]]
 * [[Installing RetroNAS]]
-* [[Storage]]
 * [[Notices]]
 
 Help
@@ -103,7 +102,7 @@ On-Device Management:
 * [[pi1541]] setup a pi1541 compatible device
 
 Advanced Topics:
-* Storage
+* [[Storage]]
   * [[BtrFS]] RAID, Snapshots, Compression, Deduplication
   * [[FAT]] Advanced guide to using FAT loopback mounts for EtherDFS
   * TBA
