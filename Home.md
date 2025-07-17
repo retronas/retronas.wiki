@@ -4,7 +4,7 @@ Welcome to the RetroNAS Wiki.  Please select a documentation link from the sideb
 
 ## Project status
 
-This project is currently in alpha status. Things are changing rapidly, and likely to break currently. By all means use it, but if you're not an intermediate to advanced user, check back in about a month when the major framework has settled down and it's ready for beta status, and more user friendly.
+This project is continually in an alpha status. We run multiple feature branches for users to opt into new feature, the 'stable' branch is called 'main' while the active development branch is called 'testing', other feature branches may exist however if you opt-in to any branch outside of main you should expect broken or incomplete features. By all means use any branch that suites your needs with the aforementioned caveat.
 
 ## About
 
@@ -23,7 +23,7 @@ Have an old/vintage/retro computer and wondering how this project can help you?
 
 RetroNAS authors are entirely grateful to the wider open source computer and console development, preservation and hacking communities, all of whom constantly give away their hard work for free so that we can keep our old hardware alive, and preserve their contents. 
 
-## Video blah blah
+## Video
 
 In mid 2025, Tito from Macho Nacho Productions took a look at RetroNAS as a storage device for PlayStation 2 games accessed via OpenPS2Loader:
 
