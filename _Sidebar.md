@@ -11,6 +11,7 @@ Getting started:
 * [[Credits]]
 
 Help
+* [[Filenames]]
 * [[Troubleshooting]]
 
 Contributing
