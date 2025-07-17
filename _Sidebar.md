@@ -15,6 +15,7 @@ Help
 * [[Troubleshooting]]
 
 Community
+* [[Guides]]
 * [[Coverage]]
 * [[Other projects and sites]]
 
