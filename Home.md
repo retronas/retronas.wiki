@@ -5,7 +5,6 @@ Welcome to the RetroNAS Wiki.  Please select a documentation link from the sideb
 Project Information
 * [[Status]]
 * [[About]]
-* [[HowTo]]
 * [[Contributing]]
 * [[Credits]]
 
@@ -16,4 +15,4 @@ WARNINGS
 Community
 * [[Guides]]
 * [[Coverage]]
-* [[Other Projects]]
+* [[Other projects and sites]]
