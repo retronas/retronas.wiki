@@ -126,7 +126,6 @@ Advanced Topics:
 * [[Networking]]
 * Installation [[Profiles]]
 * [[Generic ROMs folder]]
-
 * [[laptop-ao]]
 * [[Local Module]]
 * [[Docker]] and why it's not optimal for a network storage system
