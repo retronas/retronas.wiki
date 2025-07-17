@@ -54,7 +54,8 @@ Specific system configurations:
 * [[ps3netsrv]] PlayStation 3
 * [[linux-dexdrive]] Dump/Write PS1 memory card images
 * [[sidecart]] Atari ST Sidecart
-* [[assembly64]]
+* [[assembly64]] C64 Artifact downloader
+* [[UDPDP]] PS2 UDP block storage
 
 Services:
 * [[WaybackProxy]] Web Proxy through the Wayback Machine
@@ -72,6 +73,10 @@ Services:
 * [[Mystic-BBS]] BBS software
 * [[retro-aim-server]] Aim/ICQ Server
 * [[mTCP Netdrive]] DOS Remote Storage
+* [[NTP]] Network Time Server
+* [[ssh]] Secure Shell
+* [[seaweedfs]] S3 storage on RetroNAS
+* [[tftpd-hpa]] TFTP Server
 
 Tools:
 * [[gogrepo]] Sync your GOG installers
@@ -83,7 +88,6 @@ Tools:
 * [[affstools]]
 * [[amitools]]
 * [[minicom]]
-* [[NTP]] Network Time Server
 
 Physical Media:
 * [[DiscImageCreator]] dump redump.org compatible images
@@ -118,3 +122,4 @@ Advanced Topics:
 * [[laptop-ao]]
 * [[Local Module]]
 * [[Docker]] and why it's not optimal for a network storage system
+* [[SSL]] SSL Certificates
