@@ -14,6 +14,10 @@ Help
 * [[Filenames]]
 * [[Troubleshooting]]
 
+Community
+* [[Coverage]]
+* [[Other projects and sites]]
+
 Contributing
 * [[Bugs]]
 * [[Structure]]
@@ -121,8 +125,9 @@ Advanced Topics:
 * [[Networking]]
 * Installation [[Profiles]]
 * [[Generic ROMs folder]]
-* [[Other projects and sites]]
+
 * [[laptop-ao]]
 * [[Local Module]]
 * [[Docker]] and why it's not optimal for a network storage system
 * [[SSL]] SSL Certificates
+
