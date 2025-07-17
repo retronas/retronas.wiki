@@ -55,7 +55,7 @@ Specific system configurations:
 * [[linux-dexdrive]] Dump/Write PS1 memory card images
 * [[sidecart]] Atari ST Sidecart
 * [[assembly64]] C64 Artifact downloader
-* [[UDPDP]] PS2 UDP block storage
+* [[UDPBD]] PS2 UDP block storage
 
 Services:
 * [[WaybackProxy]] Web Proxy through the Wayback Machine
