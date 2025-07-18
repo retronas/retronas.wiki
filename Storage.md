@@ -63,4 +63,15 @@ RetroNAS supports BtrFS, an advanced Linux filesystem that offers very interesti
 * Block level checksums - mathematical fingerprinting, verification (and optional automatic repair) of every chunk of data read and written
 * Automatic optimisations for spindle or SSD drives
 
-More documentation will be added for BtrFS into the future. 
+
+# Storage
+  * [[BtrFS]] RAID, Snapshots, Compression, Deduplication
+  * [[FAT]] Advanced guide to using FAT loopback mounts for EtherDFS
+  * TBA
+    * SMR Shingled Magnetic Recording hard drives (TBA)
+    * [[NTFS]] Advanced guide for NTFS formatted disks
+    * [[SMB Loopback]] Mounting an existing SMB NAS
+    * [[NFS Loopback]] Mounting an existing NFS NAS
+    * [[MDRAID]] (TBA)
+    * [[LVM]] (TBA)
+    * [[iSCSI]] Configuring iSCSI
