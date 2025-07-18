@@ -61,12 +61,8 @@ One day, pie in the sky stuff. nothing here is a commitment
 ## DOS
 * [[PLIP]] (IP over Parallel port)
   * https://tldp.org/HOWTO/PLIP-1.html
-* mTCP Netdrive (in development)
-  * https://www.youtube.com/watch?v=ZMd2NTow1oE
 
 # Community <a name="community"></a>
-## AIM / ICQ
-* [retro-aim-server](https://github.com/mk6i/retro-aim-server
 ## America Online
 * [p3ol](https://github.com/irBags/Project-P3OL-compatible-software)
 ## Bulletin Board / BBS tools
@@ -225,7 +221,7 @@ One day, pie in the sky stuff. nothing here is a commitment
   * sabretools
   * mpf dumping
 
- 
+
 # Manage external devices
 * iSCSI Target mode (on RetroNAS)
 * OTG setup external device
@@ -261,49 +257,5 @@ One day, pie in the sky stuff. nothing here is a commitment
 # Work In Progress <a name="wip"></a>
 * [[Netboot Mac]]
 
-# Recent systems  <a name="recent"></a>
+# Recent systems <a name="recent"></a>
 * Switch -  [Nut server](https://github.com/blawar/nut)
-
-
-# Added <a name="added"></a>
-* ~[[Aria2]]~
-* ~[[XLINK Kai]]~ (multisystem) - https://www.teamxlink.co.uk/
-* ~[[CUE2POPS]] / POP2CUE - on device conversion~
-  * ~POPS on SMB - https://bitbucket.org/ShaolinAssassin/popstarter-documentation-stuff/wiki/smb-mode~
-* ~~[[Fenrir-ode Webserver]]~~
-* ~~[[TCPSer]] Hayes compatible software mode~~
-* ~~[[Netatalk]]~~
-* ~~[[FSP]] + Swiss~~
-* ~~[[TNFS]] / Fujinet~~
-* ~[[uCON64]] dumping / launching~
-* ~~[[ROM-import]] SmokeMonster SMDB https://github.com/frederic-mahe/Hardware-Target-Game-Database~~
-* ~~[[SabreTools]] https://github.com/SabreTools/SabreTools~~
-* ~~[[Cockpit]] Good file copy/management tool see: cockpit-navigator~~
-* ~~[[pyGopherd]] Gopher~~
-* ~[[BitTorrent]] deluge-web https://deluge-torrent.org/~
-* ~~File manager:~~
-  * https://github.com/45Drives/cockpit-navigator
-* ~[[megatools]]~ mega.nz support
-* ~* [[ADTPro]] style serial boot for Apple II family machines~
-  * https://github.com/ADTPro/adtpro
-  * https://www.adtpro.com/
-* ~PS4 - [HB-Store CDN Server](https://github.com/Gkiokan/hb-store-cdn-server)~
-* ~[[DreamPi]] - https://github.com/Kazade/dreampi || https://github.com/sairuk/dreampi~
-* ~[[Netlink]](https://github.com/eaudunord/Netlink)~
-* ~[[Kermit]]~
-* ~SMB https://github.com/45Drives/cockpit-file-sharing~
-* ~ZFS manager https://github.com/45Drives/cockpit-zfs-manager~
-* ~VNC access for tools that don't have web interfaces~
-* ~SMB https://github.com/enira/cockpit-smb-plugin~ Using SMB 45Drives package
-* ~[[Pi1541]]~
-* ~[[ethflop]], floppy block device over L2 ethernet http://ethflop.sourceforge.net/~
-* ~Redumper (replacing DiscImageCreator) https://github.com/superg/redumper~
-* ~macproxy https://github.com/rdmark/macproxy~
-  * Legacy proxy for old browsers, similar to WebOne, but another option
-  * Not Mac specific, despite name
-  * listens on TCP/5000 by default, no conflicts
-* ~wrp https://github.com/tenox7/wrp~
-  * Web Rendering Proxy. Another retro focused proxy that uses Chromium to render pages to static images. 
-* ~DIC - Redump BIN/CUE optical drive ripper (was MPF, MPF is a frontend)~
-  * http://wiki.redump.org/index.php?title=Dumping_Guides
-  * https://github.com/SabreTools/MPF/
