@@ -11,6 +11,7 @@ Getting started:
 * [[Credits]]
 
 Help
+* What is [[Retro]]?
 * [[Filenames]]
 * [[Troubleshooting]]
 
