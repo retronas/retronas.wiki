@@ -115,16 +115,6 @@ On-Device Management:
 
 Advanced Topics:
 * [[Storage]]
-  * [[BtrFS]] RAID, Snapshots, Compression, Deduplication
-  * [[FAT]] Advanced guide to using FAT loopback mounts for EtherDFS
-  * TBA
-    * SMR Shingled Magnetic Recording hard drives (TBA)
-    * [[NTFS]] Advanced guide for NTFS formatted disks
-    * [[SMB Loopback]] Mounting an existing SMB NAS
-    * [[NFS Loopback]] Mounting an existing NFS NAS
-    * [[MDRAID]] (TBA)
-    * [[LVM]] (TBA)
-    * [[iSCSI]] Configuring iSCSI
 * [[Networking]]
 * Installation [[Profiles]]
 * [[Generic ROMs folder]]
