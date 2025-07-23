@@ -31,6 +31,7 @@ Multi-system protocols:
 * [[ADTPro]] Apple // era 
 * [[EtherDFS]] MS-DOS/FreeDOS
 * [[ethflop]] MS-DOS/FreeDOS L2 floppy emulator
+* [[mTCP Netdrive]] DOS Remote Storage
 * [[FTP]] File Transfer Protocol
 * [[HTTP]] Hyper Text Transfer Protocol
 * [[Kermit]]
@@ -80,21 +81,21 @@ Services:
 * [[Syncthing]] file synchronization
 * [[ROM import]] Smokemonsters SMDB
 * [[TCPser]] software Hayes Modem
-* [[BitTorrent]]
-* [[aria2]] lightweight download utility.
-* [[megatools]] mega.nz suite
-* [[XLink Kai]] multi-platform 
+* [[XLink Kai]] multi-platform
 * [[Mystic-BBS]] BBS software
 * [[retro-aim-server]] Aim/ICQ Server
-* [[mTCP Netdrive]] DOS Remote Storage
+* [[Gadgets]] Linux gadgets (OTG) mode
 
 Tools:
+* [[BitTorrent]]
+* [[rclone]] cloning/cloud storage tool
+* [[aria2]] lightweight download utility.
+* [[megatools]] mega.nz suite
 * [[gogrepo]] Sync your GOG installers
 * [[SabreTools]] DAT management tool
 * [[mc]] Midnight Commander (Norton clone)
 * [[ytree]] filemanger XTree clone
 * [[far2l]] far2l filemanager
-* [[Gadgets]] Linux gadgets (OTG) mode
 * [[affstools]]
 * [[amitools]]
 * [[minicom]]
