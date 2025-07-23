@@ -202,6 +202,7 @@ One day, pie in the sky stuff. nothing here is a commitment
   * https://github.com/danmons/cockpit-retronas
 * aria2 webui
   * https://github.com/ziahamza/webui-aria2
+  * https://github.com/mayswind/AriaNg
 
 * Custom Web/Text UI Opportunities
   * XBOX Manager
