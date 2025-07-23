@@ -125,12 +125,6 @@ One day, pie in the sky stuff. nothing here is a commitment
   * https://github.com/markfasheh/duperemov
 * ROM Verify SmokeMonster SMDB `verify-pack` support
 
-## Cloud drives, cloud sync
-* rclone cloud sync / cloud drive mount
-  * https://rclone.org/docs/
-* Test stability/performance of cloud drives accessed from retro systems 
-* Backup tools to push from RetroNAS to cloud
-
 ## Speed test
 * https://github.com/librespeed/speedtest
 * Something for disk too
