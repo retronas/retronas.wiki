@@ -187,6 +187,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 
 ## Download tools
 * jDownloader software https://jdownloader.org/
+* copyparty https://github.com/9001/copyparty/
 
 ## WS-Discovery
 * WS-Discovery protocol / wsdd daemon
