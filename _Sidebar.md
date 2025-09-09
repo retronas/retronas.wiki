@@ -71,6 +71,7 @@ Specific system configurations:
 * [[sidecart]] Atari ST Sidecart
 * [[assembly64]] C64 Artifact downloader
 * [[UDPBD]] PS2 UDP block storage
+* [[Flippydrive]] ODE networking support
 
 Services:
 * [[WaybackProxy]] Web Proxy through the Wayback Machine
