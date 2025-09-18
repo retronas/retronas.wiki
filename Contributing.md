@@ -7,3 +7,5 @@ We have [Discussions](https://github.com/orgs/retronas/discussions) open for gen
 Client-side documentation is also quite limited currently. Making videos showing how to use RetroNAS with retro computers and consoles is time consuming, so if you have done so, please let everyone know about your videos in the "Discussion" pages.
 
 A number of people have asked for it to be available as a Docker container for Synology/QNAP/UnRAID style setups, however there will be limitations with this method (e.g. port conflicts with internal SMB/CIFS, non-IP traffic like AppleTalk/EtherDFS probably won't work, etc, and likewise managing the numerous services that all need to start and currently rely on systemd). For simple SMB/CIFS things like MiSTer and OpenPS2Loader, it may be possible to integrate with these devices.
+
+For code submissions, Pull Requests must be based off the `testing` branch before they will be considered
