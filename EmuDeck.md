@@ -3,10 +3,13 @@
 ## About
 [EmuDeck](https://www.emudeck.com/) basic rom folder support is available
 
+We do not support a saves folder for EmuDeck as the saves are stored by emulator not system, making it incompatible with our directory approach.
 
 ## Generic ROMs folder
 
 Please see the notes about the [[Generic ROMs folder]] in RetroNAS. 
+
+
 
 ## Install RetroNAS Services
 
