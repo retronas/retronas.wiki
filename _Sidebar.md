@@ -72,6 +72,7 @@ Specific system configurations:
 * [[assembly64]] C64 Artifact downloader
 * [[UDPBD]] PS2 UDP block storage
 * [[Flippydrive]] ODE networking support
+* [[ROMM]] cifs share
 
 Services:
 * [[WaybackProxy]] Web Proxy through the Wayback Machine
@@ -81,6 +82,7 @@ Services:
 * [[Cockpit]] Web management
 * [[Syncthing]] file synchronization
 * [[ROM import]] Smokemonsters SMDB
+* [[MiSTer-Organize]] Project
 * [[TCPser]] software Hayes Modem
 * [[XLink Kai]] multi-platform
 * [[Mystic-BBS]] BBS software
