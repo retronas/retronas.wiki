@@ -73,6 +73,7 @@ Specific system configurations:
 * [[UDPBD]] PS2 UDP block storage
 * [[Flippydrive]] ODE networking support
 * [[ROMM]] cifs share
+* [[NetISO]] Xbox360 NetISO server
 
 Services:
 * [[WaybackProxy]] Web Proxy through the Wayback Machine
@@ -102,6 +103,7 @@ Tools:
 * [[affstools]]
 * [[amitools]]
 * [[minicom]]
+* [[sit]] Mac sit archiver for *nix
 
 Physical Media:
 * [[DiscImageCreator]] dump redump.org compatible images
