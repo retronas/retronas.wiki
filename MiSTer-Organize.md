@@ -28,6 +28,9 @@ Unknown files will be moved to the `ToSort` folder and rebuilt to the `RomRoot` 
 └── ToSort -> ../romimport
 ```
 
+# GUI Version
+The Windows GUI version is compatible with `mono` however in testing it was remarkably unstable in a simple xvfb/mono environment. As a result we do not offer the GUI version at the moment. You can however run your own GUI version locally and use the RetroNAS share to access the applicable directories, performance and reliability is dependent on your network however this may be useful for some as the Linux `RomVaultCmd` tool does not support scan statistics in any great depth.
+
 # References
 * https://github.com/MiSTerOrganize/MiSTerOrganize
 * https://www.romvault.com/
