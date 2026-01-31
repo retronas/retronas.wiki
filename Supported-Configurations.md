@@ -1,6 +1,6 @@
 # Supported Operating System(s)
 
-RetroNAS supports Debian 12 "Bookworm" and Raspberry Pi OS 12 based on the same. 
+RetroNAS supports Debian 13 "Trixie" and Raspberry Pi OS based on the same. 
 
 You can verify your release with the following command:
 ```
@@ -14,7 +14,7 @@ No LSB modules are available.
 Distributor ID: Debian
 Description:    Debian GNU/Linux 13 (trixie)
 Release:        13
-Codename:       bookworm
+Codename:       trixie
 ```
 
 64bit is recommended for better support with very large hard drives
