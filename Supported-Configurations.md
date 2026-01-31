@@ -12,8 +12,8 @@ And should see output like such:
 ```
 No LSB modules are available.
 Distributor ID: Debian
-Description:    Debian GNU/Linux 12 (bookworm)
-Release:        12
+Description:    Debian GNU/Linux 13 (trixie)
+Release:        13
 Codename:       bookworm
 ```
 
@@ -83,7 +83,7 @@ If you don't have a Raspberry Pi, you can test it in a VM.  Install Debian.  Her
 
 [![Watch the video](https://img.youtube.com/vi/i5VgHflLHNE/hqdefault.jpg)](https://youtu.be/i5VgHflLHNE)
 
-RetroNAS targets Raspberry Pi OS currently based on Debian. There's nothing specific about Raspberry Pi hardware that makes it preferable, so if you wish you can install RetroNAS on any Debian 12 system, physical or virtual. 
+RetroNAS targets Raspberry Pi OS currently based on Debian. There's nothing specific about Raspberry Pi hardware that makes it preferable, so if you wish you can install RetroNAS on any supported Debian system, physical or virtual. 
 
 Downloads and machine architectures available here: https://www.debian.org/
 
