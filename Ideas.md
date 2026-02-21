@@ -223,6 +223,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 
 # Manage external devices
 * iSCSI Target mode (on RetroNAS)
+* NVMe over TCP
 * OTG setup external device
 * A general sd card imager menu
 
