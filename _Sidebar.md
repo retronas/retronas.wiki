@@ -9,7 +9,7 @@ Getting started:
 * [[Installing RetroNAS]]
 * [[Notices]]
 * [[Credits]]
-* [[Ai Submissions]]
+* [[AI Contributions]]
 
 Help
 * What is [[Retro]]?
