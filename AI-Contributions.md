@@ -1,4 +1,4 @@
-This is a hobby project focusing on retro hardware when hacker culture/mentality was rife, that do it yourself mentality is something i'd hope to capture as much as possible as such it is expected contributors participate in kind.
+This is a hobby project focusing on retro hardware when hacker culture/mentality was rife, that "do it yourself" mentality is something i'd hope to capture as much as possible in the community as such it is expected contributors participate in kind.
 
 You should not expect us to intentionally accept AI contributions, automated or otherwise. However we do acknowledge there are many different views on the topic and it is becoming more difficult to distinguish between RP and AI submissions.
 
