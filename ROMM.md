@@ -10,5 +10,5 @@ The by-product of this support is that uploading through the RomM cifs share doe
 Once uploaded using the RetroNAS share a process runs daily (or can be manually run from the menu) to hardlink the new software back to the RomM structure.
 
 
-# references
+# References
 * https://romm.app/
