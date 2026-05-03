@@ -6,6 +6,7 @@ Contents:
 * [Generic ROMs folder](#Generic-ROMs-folder)
 * [Install RetroNAS Services](#Install-RetroNAS-Services)
 * [File paths on RetroNAS](#File-paths-in-RetroNAS)
+* [Auto Updater Service](#Auto-Updater-Service)
 * [MiSTer FPGA configuration](#MiSTer-FPGA-configuration)
 * [MiSTer changes and new cores](#MiSTer-changes-and-new-cores)
 * [A note about MiSTer updates](#A-note-about-MiSTer-updates)
@@ -57,6 +58,13 @@ You can copy your ROM, ISO, CHD, VHD, IMG images or other content needed for spe
 
 Documentation per-core is available at the MiSTer wiki:
 * https://github.com/MiSTer-devel/Main_MiSTer/wiki
+
+## Auto Updater Service
+An optional service is available that will run an update process in the background. This will keep the MiSTer symlinks layout up to date with the latest known RetroNAS configuration. As this is an optional service you will need to enable it if you want it to run on your RetroNAS, otherwise you can choose to run this manually form the menu.
+
+You should get into the habit of having this run on RetroNAS before running `update_all.sh` on MiSTer otherwise the `update_script.sh` script will create missing directories on your RetroNAS but they will not be symlinked back to the generic rom dirs used by RetroNAS.
+
+We attempt to keep the RetroNAS information up to date with MiSTer updates however this best effort. If a system needs an update create and issue or pull request to get it updated.
 
 ## MiSTer FPGA configuration
 
