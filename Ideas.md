@@ -167,6 +167,9 @@ One day, pie in the sky stuff. nothing here is a commitment
   * Test with null-modem compatible OSes - DOS, Win3.x, Win9x, Amiga, etc
   * RetroPi access over serial
   * Internet access over serial (optionally via WebOne)
+* USB to serial mouse
+  * https://github.com/mborjesson/USB-Mouse-to-Serial
+  * https://github.com/orgs/retronas/discussions/160
 
 ## Internet Access proxies
 * [Browservice](https://github.com/ttalvitie/browservice/blob/master/BUILD.md)
