@@ -82,6 +82,8 @@ One day, pie in the sky stuff. nothing here is a commitment
 * ISO checksum tool
 * ISO <-> CHD converter (MAME chdman)
 * ISO CD/DVD burner (via USB CD-R/DVD-R)
+* CD/DVD emulation 
+  * https://github.com/orgs/retronas/discussions/163
 
 ## Carts
 * Retrode Symlinks for MiSTer as per https://www.youtube.com/watch?v=pyLp56LpfoM
@@ -146,8 +148,6 @@ One day, pie in the sky stuff. nothing here is a commitment
 * https://github.com/davidrg/mars_nwe
 * https://github.com/fragglet/ipxbox
 
-
-
 ## DECnet
 * [[DECnet]] PDP-11 / DEC / OpenVMS network sharing
   * https://en.wikipedia.org/wiki/DECnet
@@ -158,6 +158,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 * [plip2slip](https://lallafa.de/blog/amiga-projects/plip2slip)
 * [plipbox](https://github.com/cnvogelg/plipbox)
 * [plipUltimate](https://github.com/tehKaiN/plipUltimate)
+* Printing + HATs e.g. https://github.com/orgs/retronas/discussions/164
 
 ## Serial port
 * USB to RS232/DB9
@@ -198,6 +199,8 @@ One day, pie in the sky stuff. nothing here is a commitment
 * https://github.com/KoynovStas/wsdd
 * https://en.wikipedia.org/wiki/WS-Discovery
 
+# MT32
+* https://sourceforge.net/projects/munt/
 
 # GUI <a name="gui"></a>
 
