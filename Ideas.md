@@ -6,6 +6,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 1. [Media](#media)
 1. [Tools](#tools)
 1. [GUI](#gui)
+1. [Audio](#audio)
 1. [General](#general)
 1. [Work In Progress](#wip)
 1. [Recent Systems](#recent)
@@ -62,6 +63,9 @@ One day, pie in the sky stuff. nothing here is a commitment
 ## DOS
 * [[PLIP]] (IP over Parallel port)
   * https://tldp.org/HOWTO/PLIP-1.html
+* Netware
+  * https://gitea.disconnected-by-peer.at/mars_nwe/mars-nwe
+  * https://github.com/orgs/retronas/discussions/159
 
 # Community <a name="community"></a>
 ## America Online
@@ -202,7 +206,9 @@ One day, pie in the sky stuff. nothing here is a commitment
 * https://github.com/KoynovStas/wsdd
 * https://en.wikipedia.org/wiki/WS-Discovery
 
-# MT32
+# Audio <a name="audio"></a>
+
+## MT32
 * https://sourceforge.net/projects/munt/
 
 # GUI <a name="gui"></a>
