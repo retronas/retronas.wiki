@@ -5,7 +5,7 @@ Apple Disk Transfer ProDOS (ADTPro) transfers physical/imaged disks between Appl
 
 
 # Implementation
-Our implementation of ADTPro provides menus to configure (serial over ip) localhost mode connection properties. All other functionality is by accessing the GUI available through VNC on <retronas ip>:60000
+Our implementation of ADTPro provides menus to configure (serial over ip) localhost mode connection properties. All other functionality is by accessing the [[Desktop]] Mode
 
 A systemd instance is generated based on the mode at runtime, we install a generic type of systemd service unit that can be called with arguments to start the service, in the case of ADTPro we use this is to start a service in `localhost` mode. Due to the way linux operates with protected port ranges these services run as root.
 
@@ -17,7 +17,7 @@ During installation we pull the latest version from github and install it to `/o
 1. Once installed **configure the VNC password** through the normal Config->Password menu
 1. Configure the service, note in localhost mode ADTPro is considered to be a client
 1. Start the service
-1. Connect with a VNC client to retronas:60000
+1. Connect to the RetroNAS [[Desktop]]
 
 ![image](https://user-images.githubusercontent.com/526372/204015645-c8f670d4-b109-49e2-a4dd-2e5bf6b39494.png)
 

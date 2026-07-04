@@ -129,4 +129,5 @@ Advanced Topics:
 * [[Local Module]]
 * [[Docker]] and why it's not optimal for a network storage system
 * [[SSL]] SSL Certificates
+* [[Desktop]] Fluxbox Desktop
 
