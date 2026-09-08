@@ -132,7 +132,7 @@ One day, pie in the sky stuff. nothing here is a commitment
 ## ROM auditing
 * Symlinks/Hardlinks for deduplication (filesystem specific)
   * https://github.com/markfasheh/duperemov
-* ROM Verify SmokeMonster SMDB `verify-pack` support
+
 
 ## Speed test
 * https://github.com/librespeed/speedtest
